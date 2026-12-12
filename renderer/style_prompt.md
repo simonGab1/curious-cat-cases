@@ -1,5 +1,27 @@
 # Curious Cat Cases: painted scene template
 
+**Default is element by element (see CLAUDE.md):** order a scene as separate layers (sky, far,
+ground, near) plus transparent cutouts for every object or character that moves. The full-scene
+template below is the fallback.
+
+## Element templates
+Shared style line for every element:
+`Painted storybook illustration, rich gouache and digital painting texture, soft visible brush
+strokes, warm gold accents against cool teal and indigo shadows, {LIGHT}. No text, no lettering.`
+
+- **Sky** (9:16, opaque): `Sky only for a vertical 9:16 animated short backdrop: {SKY}. Horizon line at
+  {HZ}% from the top, nothing below it but soft haze. No land, no buildings, no objects, no people.`
+- **Far / ground / near** (9:16, transparent background): `{ELEMENT} only, isolated on a fully transparent
+  background, placed as it would sit in a vertical 9:16 frame with the horizon at {HZ}% from the top,
+  camera at {CAM} height. Nothing else in the image.`
+- **Prop or cast cutout** (3:4 or 1:1, transparent): `{SUBJECT}, isolated on a fully transparent
+  background with no ground and no shadow, three-quarter view.`
+
+Use the scene's sky (or another approved element of the scene) as the reference image, and keep
+{LIGHT}, {HZ} and {CAM} identical across all elements of one scene.
+
+## Full-scene fallback
+
 Fill {SCENE} with one or two sentences: place, time, the 3-5 objects that matter. Everything
 else stays fixed so every episode shares one look and every plate splits cleanly.
 

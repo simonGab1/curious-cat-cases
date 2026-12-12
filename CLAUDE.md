@@ -1,0 +1,51 @@
+# Curious Cat Cases: project rules
+
+Read this before writing scripts, ordering art, building shots or changing the renderer.
+
+## Art direction (decided by the channel owner, 2026-12-12)
+
+**Paint element by element, never one finished picture per scene.** Every scene is a stack of
+separately painted layers, composed in the renderer:
+
+1. **Sky**: full-frame 9:16 backdrop, sky only (clouds, stars, haze). No land, no objects.
+2. **Far**: distant land, skyline or island, transparent background.
+3. **Ground / mid**: the floor of the scene (sea, street, room floor and back walls), transparent.
+4. **Near**: foreground framing (railing, desk edge, doorway, window frame), transparent.
+5. **Objects, props, cast**: each its own transparent cutout.
+
+Rules that follow from it:
+- **Anything that moves or acts is never painted into a background.** Ships, vehicles, doors that
+  open, falling objects, light beams, characters, animals: always separate cutouts, so they can be
+  animated. A background with a frozen copy of something that should move looks wrong.
+- Water, fog, rain, stars, lamp glow and light beams are animated by the renderer (shaders and
+  overlay layers) on top of plain painted layers.
+- **Reuse first.** Before ordering new art, look in `bank/index.json` for a matching sky, ground,
+  near frame, prop or cast member. One night sky or one harbour can serve many episodes.
+- Every bank element is tagged with: kind (sky / far / ground / near / prop / cast), time of day,
+  light direction (e.g. "warm key from upper right, cool fill"), horizon height (% from top) and
+  camera height ("eye level", "low", "high"). Only combine layers whose tags agree, so perspective
+  and light match.
+- To keep separately painted layers consistent, pass the scene's sky (or an approved element of the
+  same scene) to Seedream as a reference image, and state the horizon height and light direction in
+  every prompt of that scene.
+- Whole-picture paintings split by depth (`renderer/split_auto.py`) are the fallback, not the default.
+
+## Look
+- Painted storybook 2.5D: gouache texture, soft brush strokes, warm gold accents on cool teal and
+  indigo. Style template: `renderer/style_prompt.md`.
+- Painter: Seedream 5.5 on BytePlus ModelArk, about $0.02 per image at 1.5K.
+- Smooth eased camera moves, motion blur (2 sub-frames), bloom, light grain and vignette.
+- Hex: painted cat in a blue wizard hat (no moon on the hat), rigged in `renderer/assets/hexp`
+  (blink, wide eyes, two mouth shapes, hat-tip sway). Smug, dark-humor cozy detective.
+
+## Format
+- Ricks Clips 7-beat structure, about 60-70 s, hard cuts every 2-4 s, big centered captions
+  (Archivo Black, gold keywords). Captions must not cover Hex's face.
+- Original fiction mysteries only, in English.
+
+## Budget and running
+- Total under about $30/month: Seedream ~$7, ElevenLabs Creator $22, GitHub Actions / R2 free tiers.
+- Two episodes a day, posted at 12:00 and 19:00 ET (pending owner confirmation).
+- Keys live only in GitHub Actions secrets: ARK_API_KEY, ELEVENLABS_API_KEY, R2_ACCESS_KEY_ID,
+  R2_SECRET_ACCESS_KEY. Never commit or print them.
+- Renders must be resumable (chunked), since the environment can stop mid-job.
