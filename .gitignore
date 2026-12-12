@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.pyc
+models/
+# derived from bank/locations/*/source.png by split_auto.py
+bank/locations/*/layer*.png
+bank/locations/*/depth*.png
+bank/locations/*/layers.json
+bank/locations/*/preview.jpg
+# render outputs
+episodes/*/*_chunks/
+episodes/*/*_stills/
+episodes/*/*.mp4
+episodes/*/audio/
+.env

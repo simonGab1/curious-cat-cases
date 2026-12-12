@@ -1,0 +1,145 @@
+{
+ "locations": {
+  "lighthouse_coast": {
+   "dir": "locations/lighthouse_coast",
+   "tags": [
+    "night",
+    "exterior",
+    "sea",
+    "lighthouse",
+    "island",
+    "pier"
+   ],
+   "source": "locations/lighthouse_coast/source.png"
+  },
+  "lamp_room": {
+   "dir": "locations/lamp_room",
+   "tags": [
+    "night",
+    "interior",
+    "lighthouse",
+    "lens",
+    "windows",
+    "sea view"
+   ],
+   "source": "locations/lamp_room/source.png"
+  },
+  "radio_office": {
+   "dir": "locations/radio_office",
+   "tags": [
+    "night",
+    "interior",
+    "radio",
+    "desk",
+    "rain",
+    "1950s"
+   ],
+   "source": "locations/radio_office/source.png"
+  },
+  "coastguard_office": {
+   "dir": "locations/coastguard_office",
+   "tags": [
+    "day",
+    "interior",
+    "office",
+    "harbor",
+    "1950s",
+    "desk"
+   ],
+   "source": "locations/coastguard_office/source.png"
+  },
+  "spiral_stairs": {
+   "dir": "locations/spiral_stairs",
+   "tags": [
+    "night",
+    "interior",
+    "lighthouse",
+    "stairs",
+    "stone"
+   ],
+   "source": "locations/spiral_stairs/source.png"
+  },
+  "dark_freighter": {
+   "dir": "locations/dark_freighter",
+   "tags": [
+    "night",
+    "exterior",
+    "sea",
+    "ship",
+    "freighter",
+    "moon"
+   ],
+   "source": "locations/dark_freighter/source.png"
+  }
+ },
+ "cast": {
+  "inspector": {
+   "file": "cast/inspector.png",
+   "w": 579,
+   "h": 1676,
+   "tags": [
+    "young man",
+    "coast guard",
+    "uniform",
+    "thermos",
+    "smug"
+   ]
+  },
+  "keeper": {
+   "file": "cast/keeper.png",
+   "w": 749,
+   "h": 1589,
+   "tags": [
+    "old man",
+    "lighthouse keeper",
+    "beard",
+    "logbook"
+   ]
+  },
+  "officer_laughing": {
+   "file": "cast/officer_laughing.png",
+   "w": 1219,
+   "h": 1713,
+   "tags": [
+    "coast guard",
+    "officer",
+    "laughing",
+    "1950s"
+   ]
+  }
+ },
+ "props": {
+  "coffee_mug": {
+   "file": "props/coffee_mug.png",
+   "w": 1095,
+   "h": 1315,
+   "tags": [
+    "mug",
+    "coffee",
+    "enamel",
+    "steam"
+   ]
+  },
+  "logbook": {
+   "file": "props/logbook.png",
+   "w": 1513,
+   "h": 1183,
+   "tags": [
+    "book",
+    "log",
+    "open",
+    "pen"
+   ]
+  },
+  "wall_clock": {
+   "file": "props/wall_clock.png",
+   "w": 1226,
+   "h": 1326,
+   "tags": [
+    "clock",
+    "brass",
+    "2:15"
+   ]
+  }
+ }
+}

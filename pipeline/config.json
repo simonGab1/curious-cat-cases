@@ -1,0 +1,14 @@
+{
+  "channel": "Curious Cat Cases",
+  "r2_public_base": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev",
+  "r2_bucket": "curious-cat-cases-videos",
+  "r2_account_id": "6b812757644c963dd028e0da68807cbb",
+  "seedream_model": null,
+  "elevenlabs_voice": null,
+  "windsor_account": "177103",
+  "post_times_et": [
+    "12:00",
+    "19:00"
+  ],
+  "max_images_per_run": 14
+}

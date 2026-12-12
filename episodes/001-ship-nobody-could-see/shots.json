@@ -1,0 +1,22 @@
+[
+ {"scene": "lighthouse", "cue": "Every night", "cam": "pushHex", "beat": "hook"},
+ {"scene": "logbook", "cue": "ship passing", "cam": "topdown"},
+ {"scene": "island", "cue": "You see, he's", "cam": "slowPull"},
+ {"scene": "office", "cue": "and every Monday the", "cam": "pushIn"},
+ {"scene": "officer", "cue": "And every Monday, they", "cam": "laugh"},
+ {"scene": "officer", "cue": "No ships out", "cam": "closeMock"},
+ {"scene": "stairs", "cue": "So they send", "cam": "climb"},
+ {"scene": "clock", "cue": "Two a.m. Nothing.", "cam": "clock", "clock": [2, 0]},
+ {"scene": "clock", "cue": "Two-ten. Nothing.", "cam": "clock", "clock": [2, 10]},
+ {"scene": "cup", "cue": "At two-fifteen,", "cam": "macro"},
+ {"scene": "lamproom", "cue": "Then the windows", "cam": "shake"},
+ {"scene": "lamproom", "cue": "hard enough to", "cam": "bookfall"},
+ {"scene": "sea", "cue": "And outside?", "cam": "wideSea"},
+ {"scene": "radio", "cue": "Next morning,", "cam": "pushIn"},
+ {"scene": "hex", "cue": "Wait. Then", "cam": "hexStare"},
+ {"scene": "cross", "cue": "You see, a ship", "cam": "crossDown"},
+ {"scene": "cross", "cue": "But nothing that big", "cam": "engine"},
+ {"scene": "freighter", "cue": "For eleven years,", "cam": "trackShip"},
+ {"scene": "keeper", "cue": "And the only witness", "cam": "pushIn"},
+ {"scene": "keeper", "cue": "and wrote it down,", "cam": "closeLog"}
+]
