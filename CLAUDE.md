@@ -41,6 +41,13 @@ Rules that follow from it:
 ## Format
 - Ricks Clips 7-beat structure, about 60-70 s, hard cuts every 2-4 s, big centered captions
   (Archivo Black, gold keywords). Captions must not cover Hex's face.
+- **Picture follows the words.** Each shot shows what the narration says during it (say "the keeper
+  wrote in his log" -> keeper with logbook on screen; "two a.m." -> clock reading two). Plan shots
+  phrase by phrase from the script, not from a fixed list of scenes.
+- **Cut slightly before the word**: start each shot about 0.15 s (4-5 frames) before its cue word, the
+  way editors do. Cutting exactly on the word reads as late.
+- Changing details (clock hands, a door, a light switching on) are separate elements so they can show
+  the right state for each line.
 - Original fiction mysteries only, in English.
 
 ## Budget and running
