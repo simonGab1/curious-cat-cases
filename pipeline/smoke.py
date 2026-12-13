@@ -16,7 +16,7 @@ def get(url, headers):
 try:
     vs = get('https://api.elevenlabs.io/v1/voices', {'xi-api-key': os.environ['ELEVENLABS_API_KEY']})['voices']
     print('ElevenLabs voices on the account:', [(v['name'], v['voice_id']) for v in vs if v.get('category') != 'premade'])
-    hex_v = next((v for v in vs if 'hex' in v['name'].lower()), None)
+    hex_v = next((v for v in vs if v['voice_id'] == cfg.get('elevenlabs_voice')), None) or next((v for v in vs if 'hex' in v['name'].lower()), None)
     if hex_v:
         os.environ['ELEVENLABS_VOICE'] = hex_v['voice_id']
         apis.elevenlabs_tts("Hex here. If you can hear this, the pipeline can talk.", 'smoke_out/hex.mp3', 'smoke_out/hex_alignment.json')
@@ -33,7 +33,7 @@ try:
         print('Seedream models visible:', [m.get('id') for m in ms.get('data', []) if 'seedream' in str(m.get('id', '')).lower()])
     except Exception as e:
         print('model list not available:', e)
-    cands = [m for m in [os.environ.get('SEEDREAM_MODEL'), cfg.get('seedream_model'), 'seedream-5-5-261028'] if m]
+    cands = [m for m in [os.environ.get('SEEDREAM_MODEL'), cfg.get('seedream_model')] if m]
     last = None
     for m in cands:
         try:
@@ -53,9 +53,17 @@ try:
     os.environ.setdefault('R2_BUCKET', cfg['r2_bucket'])
     os.environ.setdefault('R2_PUBLIC_BASE', cfg['r2_public_base'])
     open('smoke_out/r2.txt', 'w').write(f'curious cat cases smoke test {time.time()}\n')
-    url = apis.r2_upload('smoke_out/r2.txt', 'smoke/r2.txt', 'text/plain')
-    time.sleep(2)
-    body = urllib.request.urlopen(url, timeout=30).read().decode()
+    try:
+        url = apis.r2_upload('smoke_out/r2.txt', 'smoke/r2.txt', 'text/plain')
+    except Exception as e:
+        raise RuntimeError(f'upload step: {e}')
+    print('R2 upload OK')
+    time.sleep(3)
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (curious-cat-cases smoke test)'})
+        body = urllib.request.urlopen(req, timeout=30).read().decode()
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f'upload OK, but public link {url} returned HTTP {e.code}: {e.read()[:200]!r}')
     ok['r2'] = f'upload + public read OK ({url})' if 'smoke test' in body else f'uploaded, but public link returned: {body[:80]}'
 except Exception as e:
     ok['r2'] = f'FAILED: {e}'

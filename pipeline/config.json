@@ -3,8 +3,8 @@
   "r2_public_base": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev",
   "r2_bucket": "curious-cat-cases-videos",
   "r2_account_id": "6b812757644c963dd028e0da68807cbb",
-  "seedream_model": null,
-  "elevenlabs_voice": null,
+  "seedream_model": "dola-seedream-5-5-261028",
+  "elevenlabs_voice": "IXDpvmfGjv1vjh8ReJKf",
   "windsor_account": "177103",
   "post_times_et": [
     "12:00",
