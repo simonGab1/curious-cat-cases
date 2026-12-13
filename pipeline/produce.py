@@ -160,6 +160,38 @@ def paint_detail(E):
         return None
 
 
+SIGNOFF = 'Case closed. Hex out.'
+MAX_ZOOMS, MAX_ZOOM = 3, 1.35
+
+
+def normalize(ep, E):
+    """House rules enforced on every episode, whoever wrote it:
+    - the script ends with Hex's sign-off, on a final shot with Hex on screen, smug
+    - close-ups only on something named (a cast member or prop in the shot), at most 3, no deeper than 1.35x"""
+    changed = False
+    if not E['script'].rstrip().endswith(SIGNOFF):
+        E['script'] = E['script'].rstrip() + ' ' + SIGNOFF; changed = True
+    if not any(norm_cue(s['cue']).startswith('case closed') for s in E['shots']):
+        hexed = [s for s in E['shots'] if s.get('hex') and not s['scene'].startswith('insert:')]
+        scene = hexed[-1]['scene'] if hexed else E['shots'][0]['scene']
+        E['shots'].append({'cue': 'Case closed', 'scene': scene, 'move': 'hold', 'hex': {'mood': 'smug'}}); changed = True
+    zooms = 0
+    for s in E['shots']:
+        if s.get('zoom', 1) <= 1: continue
+        if not (s.get('cast') or s.get('prop')) or zooms >= MAX_ZOOMS:
+            s.pop('zoom', None); s.pop('focus', None); changed = True; continue
+        if s['zoom'] > MAX_ZOOM: s['zoom'] = MAX_ZOOM; changed = True
+        zooms += 1
+    if changed:
+        json.dump(E, open(os.path.join(ep, 'episode.json'), 'w'), indent=1)
+        log('house rules applied (sign-off / close-ups)')
+    return E
+
+
+def norm_cue(t):
+    return ''.join(c for c in t.lower() if c.isalnum() or c == ' ').strip()
+
+
 def produce(ep):
     E = json.load(open(os.path.join(ep, 'episode.json')))
     sp = os.path.join(ep, 'status.json')
@@ -170,6 +202,7 @@ def produce(ep):
     eid = os.path.basename(os.path.normpath(ep))
     base = {'title': E.get('title', eid), 'test': bool(E.get('test')), 'attempt': st['attempts'], 'state': 'producing'}
     try:
+        E = normalize(ep, E)
         report(eid, stage='painting', progress=0.0, detail=paint_detail(E), **base); paint_missing(E)
         report(eid, stage='composing', progress=0.0, detail=f"{len(E.get('scenes', {}))} scenes", **base); compose_scenes(ep, E)
         report(eid, stage='voice', progress=0.0, detail=f"{len(E.get('script', '').split())} words", **base); voice(ep, E)

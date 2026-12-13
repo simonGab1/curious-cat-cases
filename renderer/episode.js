@@ -93,7 +93,23 @@ async function loadLocation(id) {
       const p = world(u, v, z); pos.setXYZ(k, p.x, p.y, p.z);
     }
     pos.needsUpdate = true;
-    layers.push({ geo, map, range: L.range, water: L.water != null ? L.water : (meta.water && i < meta.layers.length - 1 && !isSky) });
+    // border vertices, used to keep the layer's edges out of the frame whatever the camera does
+    const edge = [], img = map.image, cv = document.createElement('canvas');
+    cv.width = 192; cv.height = 340; const cx = cv.getContext('2d', { willReadFrequently: true }); cx.drawImage(img, 0, 0, 192, 340);
+    const A = cx.getImageData(0, 0, 192, 340).data;
+    const painted = (u, v) => {        // any visible paint within ~3% of this border point?
+      for (let dy = -6; dy <= 6; dy += 3) for (let dx = -6; dx <= 6; dx += 3) {
+        const x = Math.min(191, Math.max(0, Math.round(u * 191) + dx)), y = Math.min(339, Math.max(0, Math.round((1 - v) * 339) + dy));
+        if (A[(y * 192 + x) * 4 + 3] > 24) return true;
+      }
+      return false;
+    };
+    for (let k = 0; k < pos.count; k++) {
+      const u = uv.getX(k), v = uv.getY(k), ix = Math.round(u * NX), iy = Math.round(v * NY);
+      const side = u < 1e-4 ? 'l' : u > 1 - 1e-4 ? 'r' : v < 1e-4 ? 'b' : v > 1 - 1e-4 ? 't' : null;
+      if (side && ((side === 'l' || side === 'r') ? iy % 19 === 0 : ix % 15 === 0) && painted(u, v)) edge.push([new THREE.Vector3(pos.getX(k), pos.getY(k), pos.getZ(k)), side]);
+    }
+    layers.push({ geo, map, edge, range: L.range, water: L.water != null ? L.water : (meta.water && i < meta.layers.length - 1 && !isSky) });
   }
   const nearZ = zOf(meta.layers[meta.layers.length - 1].range[0] + 0.15);
   return (LOC[id] = { id, meta, layers, full, nearZ });
@@ -280,10 +296,10 @@ const MOVES = {
   push: (e, z) => [[-0.01 * z + 0.03 * z * e, 0.005 * z * e, -0.14 * z * e], 0.35],
   pushFast: (e, z) => [[0, 0.004 * z * e, -0.2 * z * e], 0.35],
   pull: (e, z) => [[0.02 * z - 0.03 * z * e, 0.004 * z * (1 - e), -0.14 * z * (1 - e)], 0.35],
-  panL: (e, z) => [[0.06 * z - 0.12 * z * e, 0, -0.06 * z], 0.15],
-  panR: (e, z) => [[-0.06 * z + 0.12 * z * e, 0, -0.06 * z], 0.15],
-  rise: (e, z) => [[0, -0.05 * z + 0.1 * z * e, -0.08 * z], 0.3],
-  drop: (e, z) => [[0, 0.05 * z - 0.1 * z * e, -0.08 * z], 0.3],
+  panL: (e, z) => [[0.04 * z - 0.08 * z * e, 0, -0.06 * z], 0.15],
+  panR: (e, z) => [[-0.04 * z + 0.08 * z * e, 0, -0.06 * z], 0.15],
+  rise: (e, z) => [[0, -0.035 * z + 0.07 * z * e, -0.08 * z], 0.3],
+  drop: (e, z) => [[0, 0.035 * z - 0.07 * z * e, -0.08 * z], 0.3],
   hold: (e, z) => [[0, 0, -0.04 * z * e], 0.3],
 };
 
@@ -297,10 +313,8 @@ async function build(edit) {
   VIG.position.z = -1; VIG.renderOrder = 999; VIG.frustumCulled = false; cam.add(VIG);
 }
 
-function renderAt(T) {
-  U.time.value = T;
-  let s = SHOTS.find(x => T >= x.start && T < x.end) || SHOTS[SHOTS.length - 1];
-  const t = T - s.start, dur = s.end - s.start;
+const _v = new THREE.Vector3();
+function placeCam(s, T, t, dur) {
   const e = ease(Math.min(1, Math.max(0, t / dur)));
   const z = s.nearZ * (s.moveScale || 1);
   const [p, look] = (MOVES[s.move] || MOVES.push)(e, z);
@@ -312,11 +326,36 @@ function renderAt(T) {
   cam.position.set(p[0] + sx + Math.sin(T * 0.9) * 0.0009 * z, p[1] + sy + Math.sin(T * 1.3) * 0.0007 * z, p[2]);
   cam.lookAt(cam.position.x * look, cam.position.y * look, -100);
   cam.rotation.z += sr;
-  // framing: crop into the painting for close-ups (keeps the parallax)
+}
+function safeCrop(s) {
+  if (s.safe) return s.safe;
+  const dur = s.end - s.start; let k = 1;
+  if (!s.insert && s.loc && s.loc.layers) {
+    cam.clearViewOffset(); cam.updateProjectionMatrix();
+    for (let i = 0; i <= 24; i++) {
+      const t = dur * i / 24; placeCam(s, s.start + t, t, dur); cam.updateMatrixWorld();
+      for (const L of s.loc.layers) for (const [p, side] of L.edge) {
+        _v.copy(p).project(cam);
+        if (_v.z > 1) continue;                       // behind the camera
+        const c = side === 'l' ? -_v.x : side === 'r' ? _v.x : side === 'b' ? -_v.y : _v.y;   // >= 1 means outside the frame
+        if (c > 0.05 && c < 1) k = Math.max(k, 1 / c);
+      }
+    }
+  }
+  return (s.safe = Math.min(1.35, k * 1.01));
+}
+function renderAt(T) {
+  U.time.value = T;
+  let s = SHOTS.find(x => T >= x.start && T < x.end) || SHOTS[SHOTS.length - 1];
+  const t = T - s.start, dur = s.end - s.start;
+  const k = safeCrop(s);
+  placeCam(s, T, t, dur);
+  // framing: a centred safety crop (k) so no layer edge shows, then an optional close-up inside it
   const zoom = s.zoom || 1;
-  if (zoom > 1) {
-    const fw = W / zoom, fh = H / zoom, f = s.focus || [0.5, 0.5];
-    cam.setViewOffset(W, H, Math.min(W - fw, Math.max(0, f[0] * W - fw / 2)), Math.min(H - fh, Math.max(0, f[1] * H - fh / 2)), fw, fh);
+  if (zoom > 1 || k > 1) {
+    const bw = W / k, bh = H / k, bx = (W - bw) / 2, by = (H - bh) / 2;
+    const fw = bw / zoom, fh = bh / zoom, f = s.focus || [0.5, 0.5];
+    cam.setViewOffset(W, H, bx + Math.min(bw - fw, Math.max(0, f[0] * bw - fw / 2)), by + Math.min(bh - fh, Math.max(0, f[1] * bh - fh / 2)), fw, fh);
   } else cam.clearViewOffset();
   cam.updateMatrixWorld();
   s.anims.forEach(a => a(t, T));

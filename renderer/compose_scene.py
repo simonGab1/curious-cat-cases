@@ -66,10 +66,14 @@ def main():
         if kind == 'sky':
             dep = np.zeros((H, W), np.float32); rng = [0.0, 0.05]
         else:
-            core = cv2.erode(own.astype(np.uint8), np.ones((7, 7), np.uint8)) > 0
+            # depth near an element's outline is blended with whatever is behind it (the estimator blurs edges),
+            # so take depth only from well inside the element and spread it out to the outline
+            kk = max(7, W // 60) | 1
+            core = cv2.erode(own.astype(np.uint8), np.ones((kk, kk), np.uint8)) > 0
+            if core.sum() < 200: core = cv2.erode(own.astype(np.uint8), np.ones((7, 7), np.uint8)) > 0
             if core.sum() < 50: core = own
             dep = spread(d, core, ~core)
-            lo, hi = np.percentile(dep[alphas[i] > 0.5], [2, 98]) if (alphas[i] > 0.5).any() else (0.3, 0.6)
+            lo, hi = np.percentile(d[core], [5, 95]) if core.any() else (0.3, 0.6)
             lo = max(lo, prev_hi * 0.6, 0.06); hi = max(hi, lo + 0.05)
             dep = np.clip(dep, lo, hi); rng = [float(lo), float(hi)]; prev_hi = hi
         dep = cv2.GaussianBlur(dep.astype(np.float32), (0, 0), 2.0)

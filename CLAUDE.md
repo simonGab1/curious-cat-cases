@@ -48,8 +48,17 @@ Rules that follow from it:
   way editors do. Cutting exactly on the word reads as late.
 - Changing details (clock hands, a door, a light switching on) are separate elements so they can show
   the right state for each line.
+- **Camera: calm by default.** Most shots are a slow push, pull or hold. Close-ups (`zoom`) only when the
+  line names something on screen (a cast member or prop in that shot): at most 3 per episode, at most 1.35x.
+  `pipeline/produce.py` (normalize) enforces this and drops any other zoom. Use pans, rises and fast pushes
+  sparingly, for a reason in the words.
+- **No visible layer edges.** The renderer crops each shot just enough that no painted layer's border comes
+  into view during its move (`safeCrop` in `renderer/episode.js`), and element depth is taken from well
+  inside each element (`compose_scene.py`) so outlines don't stretch. Near frames (railings, desks) should
+  still be painted edge to edge.
 - **Sign-off**: every script ends with Hex's line "Case closed. Hex out." (after the last story line),
-  with Hex on screen, smug. The channel description names him as Hex.
+  with Hex on screen, smug. The channel description names him as Hex. `normalize` adds the line and a final
+  Hex shot if a script forgets it.
 - Original fiction mysteries only, in English.
 
 ## Budget and running
