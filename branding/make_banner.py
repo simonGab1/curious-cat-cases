@@ -15,45 +15,68 @@ band = np.exp(-((yy - H / 2) / 260) ** 2) * np.exp(-((xx - (W / 2 - 160)) / 900)
 a *= (1 - 0.42 * band)[..., None]
 img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert('RGBA')
 
-TITLE = ImageFont.truetype('/home/claude/curious-cat-cases/renderer/fonts/ArchivoBlack-Regular.ttf', 100)
+import os
+FONT = os.environ.get('TITLE_FONT', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', 'CinzelDecorative-Black.ttf'))
+OUT = os.environ.get('OUT', 'banner_2560x1440.jpg')
 TAG = ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf', 40)
 words = [('CURIOUS ', (243, 234, 215)), ('CAT ', (255, 181, 71)), ('CASES', (243, 234, 215))]
 d = ImageDraw.Draw(img)
-tw = sum(d.textlength(w, font=TITLE) for w, _ in words)
-tag = 'Strange cases, solved by a cat in a hat'
-gw = d.textlength(tag, font=TAG)
-hex_h = 400
-hexim = Image.open(HEX).convert('RGBA'); hexim = hexim.resize((round(hexim.width * hex_h / hexim.height), hex_h), Image.LANCZOS)
-gap = 34
-block = tw + gap + hexim.width
+LINES = [[('CURIOUS ', 0), ('CAT ', 1), ('CASES', 0)]] if os.environ.get('LINES', '2') == '1' else [[('CURIOUS', 0)], [('CAT ', 1), ('CASES', 0)]]
+hex_h = int(os.environ.get('HEX_H', 410)); gap = 40
+hex_w = round(Image.open(HEX).width * hex_h / Image.open(HEX).height)
+size = 260
+while True:   # largest title that, with Hex beside it, fits the 1546 x 423 safe strip
+    TITLE = ImageFont.truetype(FONT, size)
+    asc, desc = TITLE.getmetrics(); lh = int((asc + desc) * 0.9)
+    widths = [sum(d.textlength(w, font=TITLE) for w, _ in ln) for ln in LINES]
+    tw = max(widths); th = lh * len(LINES)
+    if tw + gap + hex_w <= 1510 and th <= 400: break
+    size -= 2
+hexim = Image.open(HEX).convert('RGBA'); hexim = hexim.resize((hex_w, hex_h), Image.LANCZOS)
+block = tw + gap + hex_w
 x0 = W // 2 - block // 2
-ty = H // 2 - 92
-# title with a painted-poster shadow and outline
-shadow = Image.new('RGBA', img.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(shadow)
-x = x0
-for w, col in words:
-    sd.text((x + 8, ty + 10), w, font=TITLE, fill=(4, 10, 22, 200)); x += d.textlength(w, font=TITLE)
-img.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(10)))
-d = ImageDraw.Draw(img)
-x = x0
-for w, col in words:
-    d.text((x, ty), w, font=TITLE, fill=col, stroke_width=6, stroke_fill=(10, 22, 40)); x += d.textlength(w, font=TITLE)
-# warm glow under CAT
-glow = Image.new('RGBA', img.size, (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
-cx = x0 + d.textlength('CURIOUS ', font=TITLE)
-gd.text((cx, ty), 'CAT', font=TITLE, fill=(255, 170, 60, 150))
-img = Image.alpha_composite(glow.filter(ImageFilter.GaussianBlur(18)), img)
-d = ImageDraw.Draw(img)
-d.text((x0 + (tw - gw) / 2, ty + 138), tag, font=TAG, fill=(207, 230, 223), stroke_width=3, stroke_fill=(10, 22, 40))
+ty0 = H // 2 - th // 2 - int(desc * 0.25)
+M = Image.new('L', img.size, 0); md = ImageDraw.Draw(M)
+hot = Image.new('L', img.size, 0); hd = ImageDraw.Draw(hot)
+for li, ln in enumerate(LINES):
+    x = x0 + (tw - widths[li]) / 2; y = ty0 + li * lh
+    for w, accent in ln:
+        md.text((x, y), w, font=TITLE, fill=255)
+        if accent: hd.text((x, y), w, font=TITLE, fill=255)
+        x += d.textlength(w, font=TITLE)
+mA = np.array(M).astype(np.float32) / 255; hA = np.array(hot).astype(np.float32) / 255
+base = np.array(img).astype(np.float32)
+ys = np.arange(H)[:, None].astype(np.float32)
+# gradient runs top->bottom within each line
+k = np.zeros((H, 1), np.float32)
+for li in range(len(LINES)):
+    top = ty0 + li * lh + 0.2 * (asc + desc); bot = ty0 + li * lh + 0.95 * (asc + desc)
+    sel = (ys >= ty0 + li * lh) & (ys < ty0 + (li + 1) * lh + 10)
+    k = np.where(sel, np.clip((ys - top) / (bot - top), 0, 1), k)
+k = k[:, :, None]
+sh = cv2.GaussianBlur(np.roll(np.roll(mA, 14, 0), 9, 1), (0, 0), 11)
+base[..., :3] *= (1 - 0.6 * sh)[..., None]
+c1, c2, c3 = np.array([255, 236, 178.]), np.array([238, 172, 70.]), np.array([150, 86, 34.])
+grad = np.where(k < 0.55, c1 + (c2 - c1) * (k / 0.55), c2 + (c3 - c2) * ((k - 0.55) / 0.45))
+grad = np.broadcast_to(grad, (H, W, 3)).copy()
+grad += ((cv2.resize(np.random.default_rng(5).random((H // 6, W // 6)).astype(np.float32), (W, H)) - 0.5) * 26)[..., None]
+grad += np.clip(mA - np.roll(mA, 3, 0), 0, 1)[..., None] * 60
+grad -= np.clip(mA - np.roll(mA, -3, 0), 0, 1)[..., None] * 70
+# CAT: a warmer, brighter gold with a faint glow so the accent still reads
+grad = grad * (1 - hA[..., None]) + np.clip(grad * np.array([1.0, 0.93, 0.7]) + 18, 0, 255) * hA[..., None]
+glow = cv2.GaussianBlur(hA, (0, 0), 22)
+base[..., :3] = 255 - (255 - base[..., :3]) * (1 - (glow * 0.45)[..., None] * np.array([1.0, 0.7, 0.3]))
+base[..., :3] = base[..., :3] * (1 - mA[..., None]) + np.clip(grad, 0, 255) * mA[..., None]
+img = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), 'RGBA')
 # Hex at the right end of the title, sitting in the safe strip
 hx, hy = int(x0 + tw + gap), H // 2 - hex_h // 2 + 6
 hs = Image.new('RGBA', img.size, (0, 0, 0, 0)); hs.paste((0, 0, 0, 150), (hx + 14, hy + 18), hexim.getchannel('A'))
 img.alpha_composite(hs.filter(ImageFilter.GaussianBlur(14)))
 img.alpha_composite(hexim, (hx, hy))
-out = img.convert('RGB'); out.save('banner_2560x1440.jpg', quality=93)
+out = img.convert('RGB'); out.save(OUT, quality=93)
 # preview with the safe area and the TV/desktop/phone crops outlined
 pv = out.copy(); pd = ImageDraw.Draw(pv)
 pd.rectangle(SAFE, outline=(255, 60, 60), width=6)
 pd.rectangle((0, H // 2 - 211, W, H // 2 + 211), outline=(255, 220, 0), width=4)   # desktop shows the full width of this strip
-pv.resize((1280, 720), Image.LANCZOS).save('banner_preview.jpg', quality=88)
-print('block', int(block), 'safe w 1546; title', int(tw), 'hex', hexim.size)
+pv.resize((1280, 720), Image.LANCZOS).save(OUT.replace('.jpg', '_preview.jpg'), quality=88)
+print(os.path.basename(FONT), 'size', size, 'block', int(block))
