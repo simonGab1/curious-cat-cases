@@ -73,6 +73,16 @@ Rules that follow from it:
   - Description: one-line summary, then "Sources:" with the sources, then the hashtags.
   - Episodes 001 and 002 were written as fiction before this rule; the owner chose to post them as they are, without a fiction label.
 
+## Learning from the numbers
+- A daily analyst (`pipeline/ANALYST.md`) reads YouTube performance and writes `insights/latest.json`:
+  recommendations for the script writer (`writer`), for the shot planner / video editor (`editor`), and
+  for the owner (`owner`, anything that would change a rule here).
+- **Before writing an episode**, read `insights/latest.json`. Follow `writer` and `editor` advice of
+  medium or high confidence, as long as it fits these rules; low-confidence advice is worth trying on
+  some episodes, not all, so its effect can be seen. Never treat `owner` items as approved.
+- Note in `episode.json` under `applied_insights` which recommendations the episode follows, so the
+  analyst can tell later whether they helped.
+
 ## Budget and running
 - Total under about $30/month: Seedream ~$7, ElevenLabs Creator $22, GitHub Actions / R2 free tiers.
 - Two episodes a day, posted at 12:00 and 19:00 ET (pending owner confirmation).
