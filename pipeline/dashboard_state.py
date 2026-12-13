@@ -1,0 +1,50 @@
+"""Build the control room's production status from GitHub, as one JSON document.
+
+usage: python3 pipeline/dashboard_state.py [owner/repo] > state.json
+Reads (through the GitHub API, nothing is cloned):
+  episodes/<id>/episode.json and status.json   on main
+  status/<id>.json                             on the pipeline-status branch (live progress)
+"""
+import base64, json, subprocess, sys, time
+
+REPO = sys.argv[1] if len(sys.argv) > 1 else 'simonGab1/curious-cat-cases'
+
+
+def api(path):
+    r = subprocess.run(['gh', 'api', f'repos/{REPO}/{path}'], capture_output=True, text=True)
+    return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip() else None
+
+
+def file_json(path, ref=None):
+    j = api(f'contents/{path}' + (f'?ref={ref}' if ref else ''))
+    if not j or 'content' not in j: return None
+    try: return json.loads(base64.b64decode(j['content']))
+    except Exception: return None
+
+
+eps = []
+live = {}
+runs = (api('actions/workflows/produce.yml/runs?per_page=1') or {}).get('workflow_runs', [])
+active = runs[0] if runs and runs[0].get('status') in ('queued', 'in_progress') else None
+for f in api('contents/status?ref=pipeline-status') or []:
+    if f.get('name', '').endswith('.json'):
+        d = file_json(f['path'], 'pipeline-status')
+        if d: live[d['id']] = d
+for d in api('contents/episodes') or []:
+    if d.get('type') != 'dir' or d['name'].startswith('_'): continue
+    eid = d['name']
+    E = file_json(f'episodes/{eid}/episode.json')
+    if E is None: continue          # not a pipeline episode (e.g. an old hand-made test)
+    S = file_json(f'episodes/{eid}/status.json') or {}
+    L = live.get(eid, {})
+    final = S.get('state') in ('ready', 'posted', 'skipped')
+    stage = S['state'] if final else (L.get('stage') or ('failed' if S.get('state') == 'failed' else 'working' if active else 'queued'))
+    eps.append({'id': eid, 'title': E.get('title', eid).replace(' #shorts', ''), 'test': bool(E.get('test')),
+                'stage': stage, 'progress': L.get('progress', 1.0 if final else 0.0),
+                'attempt': S.get('attempts', L.get('attempt', 0)), 'error': S.get('error') if stage in ('failed', 'skipped') else None,
+                'video_url': S.get('video_url'), 'run_url': L.get('run_url') or (active['html_url'] if active and not final else None),
+                'updated': L.get('updated') or S.get('finished')})
+order = {'working': 0, 'rendering': 0, 'finishing': 0, 'uploading': 0, 'planning': 1, 'voice': 1, 'composing': 1, 'painting': 1,
+         'queued': 2, 'failed': 3, 'ready': 4, 'skipped': 5, 'posted': 6}
+eps.sort(key=lambda e: (order.get(e['stage'], 9), e['id']))
+print(json.dumps({'episodes': eps, 'synced_at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}))

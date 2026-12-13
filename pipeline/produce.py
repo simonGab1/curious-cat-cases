@@ -11,6 +11,7 @@ import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
 import apis
+from live_status import report
 
 CFG = json.load(open(os.path.join(ROOT, 'pipeline', 'config.json')))
 BANK = os.path.join(ROOT, 'bank')
@@ -155,23 +156,39 @@ def produce(ep):
     if st.get('state') in ('ready', 'posted', 'skipped'): log('nothing to do:', st['state']); return
     st['attempts'] = st.get('attempts', 0) + 1; st['state'] = 'producing'
     json.dump(st, open(sp, 'w'), indent=1)
+    eid = os.path.basename(os.path.normpath(ep))
+    base = {'title': E.get('title', eid), 'test': bool(E.get('test')), 'attempt': st['attempts'], 'state': 'producing'}
     try:
-        paint_missing(E)
-        compose_scenes(ep, E)
-        voice(ep, E)
+        report(eid, stage='painting', progress=0.0, **base); paint_missing(E)
+        report(eid, stage='composing', progress=0.0, **base); compose_scenes(ep, E)
+        report(eid, stage='voice', progress=0.0, **base); voice(ep, E)
+        report(eid, stage='planning', progress=0.0, **base)
         log('planning the edit'); run('python3', os.path.join(R, 'plan_edit.py'), ep)
         total = json.load(open(os.path.join(ep, 'timeline.json')))['total']
         if not os.path.exists(os.path.join(ep, 'ep_frames.mp4')):
-            log('rendering'); run('python3', os.path.join(R, 'render_shot.py'), ep, 'video', f'{total:.3f}', str(CFG.get('motion_blur', 2)),
-                                  env={'PAGE': 'episode.html', 'TAG': 'ep', 'EDIT': os.path.join(ep, 'edit.json')})
+            log('rendering')
+            report(eid, stage='rendering', progress=0.0, **base)
+            p = subprocess.Popen(['python3', os.path.join(R, 'render_shot.py'), ep, 'video', f'{total:.3f}', str(CFG.get('motion_blur', 2))],
+                                 env={**os.environ, 'PAGE': 'episode.html', 'TAG': 'ep', 'EDIT': os.path.join(ep, 'edit.json')},
+                                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+            for line in p.stdout:
+                print(line, end='', flush=True)
+                m = line.split()[0] if line.strip() else ''
+                if '/' in m and m.replace('/', '').isdigit():
+                    a, b = m.split('/'); report(eid, stage='rendering', progress=round(int(a) / max(1, int(b)), 3), **base)
+            if p.wait(): raise RuntimeError('render failed')
+        report(eid, stage='finishing', progress=0.0, **base)
         log('captions and mix'); run('python3', os.path.join(R, 'finish.py'), ep)
+        report(eid, stage='uploading', progress=0.0, **base)
         os.environ.update(R2_ACCOUNT_ID=CFG['r2_account_id'], R2_BUCKET=CFG['r2_bucket'], R2_PUBLIC_BASE=CFG['r2_public_base'])
         url = apis.r2_upload(os.path.join(ep, 'final.mp4'), f"episodes/{os.path.basename(os.path.normpath(ep))}.mp4")
         st.update(state='ready', video_url=url, title=E['title'], description=E.get('description', ''), tags=E.get('tags', []),
                   publish_at=E.get('publish_at'), finished=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()))
         log('ready:', url)
+        report(eid, stage='ready', progress=1.0, **{**base, 'state': 'ready'}, video_url=url)
     except Exception as e:
         st['state'] = 'skipped' if st['attempts'] >= 2 else 'failed'; st['error'] = str(e)[:500]
+        report(eid, stage=st['state'], progress=0.0, **{**base, 'state': st['state']}, error=st['error'])
         json.dump(st, open(sp, 'w'), indent=1)
         raise
     json.dump(st, open(sp, 'w'), indent=1)
