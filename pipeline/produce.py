@@ -232,6 +232,10 @@ def produce(ep):
         st.update(state='ready', video_url=url, title=E['title'], description=E.get('description', ''), tags=E.get('tags', []),
                   publish_at=E.get('publish_at'), finished=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()))
         log('ready:', url)
+        try:                               # light copy for the control room's player (best effort)
+            import review_copy; review_copy.make(eid, os.path.join(ep, 'final.mp4'))
+        except Exception as e:
+            log('review copy skipped:', e)
         report(eid, stage='ready', progress=1.0, **{**base, 'state': 'ready'}, video_url=url)
     except Exception as e:
         st['state'] = 'skipped' if st['attempts'] >= 2 else 'failed'; st['error'] = str(e)[:500]
