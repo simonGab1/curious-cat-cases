@@ -1,0 +1,52 @@
+name: produce
+# Paints, voices, renders and uploads every new episode. Triggered when the writer pushes an
+# episode.json; the schedule retries a failed episode once (two failures = skipped, GitHub emails you).
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/*/episode.json']
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+concurrency:
+  group: produce
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: System tools
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: Python and JS packages
+        run: |
+          pip install -q numpy opencv-python-headless onnxruntime pillow boto3 playwright "rembg[cpu]"
+          cd renderer && npm ci --silent
+      - name: Depth model (cached)
+        uses: actions/cache@v4
+        with:
+          path: renderer/models
+          key: depth-anything-v2-vits
+      - run: |
+          mkdir -p renderer/models
+          [ -f renderer/models/depth_anything_v2_vits.onnx ] || curl -sSL -o renderer/models/depth_anything_v2_vits.onnx \
+            https://github.com/fabio-sim/Depth-Anything-ONNX/releases/download/v2.0.0/depth_anything_v2_vits.onnx
+      - name: Produce pending episodes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python pipeline/run_pending.py
+        env:
+          ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          SEEDREAM_MODEL: dola-seedream-5-5-261028
+          MAX_IMAGES_PER_RUN: '14'

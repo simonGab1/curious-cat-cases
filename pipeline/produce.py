@@ -23,10 +23,11 @@ TEMPLATE = {
     'far': '{p} only, isolated on a fully transparent background, placed as it sits in a vertical 9:16 frame with the horizon at {hz}% from the top, camera at {cam}. Nothing else in the image, no sky.',
     'ground': '{p} only, isolated on a fully transparent background, filling the lower part of a vertical 9:16 frame below a horizon at {hz}% from the top, camera at {cam}. Nothing else in the image, no sky.',
     'near': '{p} only, foreground framing isolated on a fully transparent background in a vertical 9:16 frame, camera at {cam}. Nothing else in the image, no sky, no background.',
+    'backdrop': '{p}. Full-frame backdrop for a vertical 9:16 animated short, nothing in the foreground, no people.',
     'cast': 'Painted storybook character, full body, standing, three-quarter view: {p}. Isolated on a fully transparent background with no ground and no shadow.',
     'prop': 'Painted storybook prop: {p}. Isolated on a fully transparent background with no surface and no shadow.',
 }
-SIZE = {'sky': '1152x2048', 'far': '1152x2048', 'ground': '1152x2048', 'near': '1152x2048', 'cast': '1152x1536', 'prop': '1152x1152'}
+SIZE = {'backdrop': '1152x2048', 'sky': '1152x2048', 'far': '1152x2048', 'ground': '1152x2048', 'near': '1152x2048', 'cast': '1152x1536', 'prop': '1152x1152'}
 
 
 def log(*a): print(time.strftime('%H:%M:%S'), *a, flush=True)
@@ -68,13 +69,14 @@ def paint_missing(E):
             sub = 'elements' if section == 'elements' else section
             os.makedirs(os.path.join(BANK, sub), exist_ok=True)
             path = os.path.join(BANK, sub, f"{a['id']}.png")
-            prompt = TEMPLATE[kind].format(p=a['prompt'], hz=int(round(a.get('horizon', 0.5) * 100)), cam=a.get('camera', 'eye level')) + ' ' + \
+            tpl = a.get('template', kind)
+            prompt = TEMPLATE[tpl].format(p=a['prompt'], hz=int(round(a.get('horizon', 0.5) * 100)), cam=a.get('camera', 'eye level')) + ' ' + \
                 STYLE.format(light=a.get('light', 'soft moonlight with warm lamp accents'))
             ref = a.get('ref') and idx['elements'].get(a['ref'])
             log(f'painting {section}/{a["id"]} ({kind})')
-            apis.seedream(prompt, path, size=SIZE[kind], transparent=kind != 'sky',
+            apis.seedream(prompt, path, size=SIZE[kind], transparent=kind not in ('sky', 'backdrop'),
                           reference_url=data_uri(os.path.join(BANK, ref['file'])) if ref else None)
-            if kind != 'sky':
+            if kind not in ('sky', 'backdrop'):
                 im = ensure_alpha(path)
                 if kind in ('cast', 'prop'): im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 24 else 0).getbbox())
                 im.save(path)

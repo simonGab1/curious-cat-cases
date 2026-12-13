@@ -1,0 +1,359 @@
+{
+ "id": "002-the-bell-under-the-lake",
+ "test": true,
+ "publish_at": null,
+ "title": "The Bell That Rings Under the Ice #shorts",
+ "description": "Every winter morning a drowned church bell rings beneath a frozen lake. Hex explains who is pulling the rope. Original fiction. #mystery #shorts",
+ "tags": [
+  "mystery",
+  "unsolved",
+  "story",
+  "shorts",
+  "curious cat cases",
+  "frozen lake"
+ ],
+ "keywords": [
+  "bell",
+  "sank",
+  "drowned",
+  "ice",
+  "chain",
+  "haunted",
+  "clang",
+  "seven"
+ ],
+ "script": "Every winter morning at seven, the people of Lindvik hear a church bell. The problem? Lindvik's church sank in 1952. When the dam flooded the valley, the whole old village went under the lake, steeple and all. So every January, the bell rings from beneath the ice. Locals say it's the drowned village, still calling people to church. Tourists come to listen. Nobody goes near it. Until a twelve-year-old named Ada walks out with her grandfather's ice drill. Seven a.m. She drills. She drops a microphone through the hole. And there it is. Clang. Clang. Clang. Right under her boots. Wait. Then who's ringing it? You see, ice grows. Every sunrise warms the lake, and the whole sheet of ice stretches a few inches and shoves toward shore. And when the valley flooded, nobody untied the old ferry chain bolted to the steeple. So every morning, the ice grabs that chain and yanks the bell. For seventy years, a whole town was haunted by a lake stretching in the sun.",
+ "new_elements": [
+  {
+   "id": "sky_winter_dawn",
+   "kind": "sky",
+   "prompt": "a cold clear winter dawn sky, pink and gold glow low on the left fading to pale teal and deep blue above, a few thin clouds",
+   "tags": [
+    "dawn",
+    "winter",
+    "clear"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  {
+   "id": "far_snowy_lake_village",
+   "kind": "far",
+   "ref": "sky_winter_dawn",
+   "prompt": "a distant far shore of a frozen lake: a small Scandinavian village of wooden houses with warm windows, snowy pine hills behind, all small in the distance sitting on the horizon line",
+   "tags": [
+    "village",
+    "snow",
+    "hills",
+    "scandinavian"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_frozen_lake",
+   "kind": "ground",
+   "ref": "sky_winter_dawn",
+   "prompt": "a wide frozen lake surface of blue-white ice with fine cracks and patches of wind-blown snow, reflecting the pink dawn, receding to the horizon",
+   "tags": [
+    "ice",
+    "frozen lake",
+    "snow"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  {
+   "id": "near_snowy_dock",
+   "kind": "near",
+   "ref": "sky_winter_dawn",
+   "seat": true,
+   "prompt": "the end of an old wooden dock covered in snow in the lower third of the frame, two thick posts and a plank edge crossing the frame just below the middle",
+   "tags": [
+    "dock",
+    "snow",
+    "wood"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  {
+   "id": "sky_underwater_under_ice",
+   "kind": "sky",
+   "template": "backdrop",
+   "prompt": "deep underwater in a murky green-teal lake looking slightly up, pale shafts of light coming down through a ceiling of ice, floating particles",
+   "tags": [
+    "underwater",
+    "ice",
+    "murky"
+   ],
+   "time": "dawn",
+   "light": "pale light filtering down through ice above, deep green-teal murk",
+   "camera": "eye level"
+  },
+  {
+   "id": "far_drowned_steeple",
+   "kind": "far",
+   "ref": "sky_underwater_under_ice",
+   "prompt": "the top of a drowned wooden church steeple standing underwater, mossy and dark, its open belfry empty, a rusty iron chain hanging from it and rising up out of frame",
+   "tags": [
+    "church",
+    "steeple",
+    "underwater",
+    "chain"
+   ],
+   "time": "dawn",
+   "light": "pale light filtering down through ice above, deep green-teal murk",
+   "camera": "eye level"
+  }
+ ],
+ "new_cast": [
+  {
+   "id": "ada_ice_drill",
+   "prompt": "a determined twelve-year-old girl in a red knitted hat, a puffy navy winter coat and snow boots, carrying a long hand ice drill over her shoulder",
+   "tags": [
+    "girl",
+    "kid",
+    "winter",
+    "ice drill"
+   ],
+   "light": "low pink-gold dawn light from the left"
+  }
+ ],
+ "new_props": [
+  {
+   "id": "church_bell",
+   "prompt": "an old bronze church bell with green patina and a thick iron yoke on top, seen from the side",
+   "tags": [
+    "bell",
+    "church",
+    "bronze"
+   ],
+   "light": "pale underwater light from above"
+  }
+ ],
+ "scenes": {
+  "lake": {
+   "sky": "sky_winter_dawn",
+   "far": "far_snowy_lake_village",
+   "ground": "ground_frozen_lake",
+   "near": "near_snowy_dock"
+  },
+  "lake_open": {
+   "sky": "sky_winter_dawn",
+   "far": "far_snowy_lake_village",
+   "ground": "ground_frozen_lake"
+  },
+  "under": {
+   "sky": "sky_underwater_under_ice",
+   "far": "far_drowned_steeple"
+  }
+ },
+ "scenes_light": {
+  "lake": "dusk",
+  "lake_open": "dusk",
+  "under": "night"
+ },
+ "shots": [
+  {
+   "cue": "Every winter morning",
+   "scene": "lake",
+   "move": "push",
+   "hex": {
+    "mood": "smug"
+   },
+   "fx": {
+    "fog": 0.5
+   }
+  },
+  {
+   "cue": "hear a church bell",
+   "scene": "insert:lake",
+   "move": "push",
+   "prop": {
+    "id": "church_bell",
+    "anim": "swing",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "The problem?",
+   "scene": "lake_open",
+   "move": "hold",
+   "zoom": 1.5,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "cue": "Lindvik's church sank",
+   "scene": "under",
+   "move": "push"
+  },
+  {
+   "cue": "When the dam flooded",
+   "scene": "under",
+   "move": "drop",
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "cue": "So every January",
+   "scene": "lake_open",
+   "move": "panR",
+   "fx": {
+    "fog": 0.6
+   }
+  },
+  {
+   "cue": "Locals say",
+   "scene": "lake_open",
+   "move": "push",
+   "zoom": 1.7,
+   "focus": [
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "cue": "Tourists come",
+   "scene": "lake",
+   "move": "panL"
+  },
+  {
+   "cue": "Until a twelve-year-old",
+   "scene": "lake_open",
+   "move": "push",
+   "cast": [
+    {
+     "id": "ada_ice_drill",
+     "x": 0.36,
+     "y": 0.86,
+     "h": 0.46,
+     "anim": "walk",
+     "walk": [
+      0.08,
+      -0.02
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "Seven a.m.",
+   "scene": "lake_open",
+   "move": "pushFast",
+   "zoom": 1.5,
+   "focus": [
+    0.42,
+    0.6
+   ],
+   "cast": [
+    {
+     "id": "ada_ice_drill",
+     "x": 0.42,
+     "y": 0.86,
+     "h": 0.46,
+     "anim": "idle"
+    }
+   ]
+  },
+  {
+   "cue": "She drops a microphone",
+   "scene": "under",
+   "move": "rise"
+  },
+  {
+   "cue": "And there it is",
+   "scene": "insert:under",
+   "move": "hold",
+   "prop": {
+    "id": "church_bell",
+    "anim": "swing",
+    "size": 0.55
+   },
+   "fx": {
+    "shake": 0.5
+   }
+  },
+  {
+   "cue": "Right under her boots",
+   "scene": "lake_open",
+   "move": "push",
+   "zoom": 1.6,
+   "focus": [
+    0.42,
+    0.62
+   ],
+   "cast": [
+    {
+     "id": "ada_ice_drill",
+     "x": 0.42,
+     "y": 0.86,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "Wait.",
+   "scene": "lake",
+   "move": "pushFast",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "You see, ice grows",
+   "scene": "lake_open",
+   "move": "pull",
+   "fx": {
+    "fog": 0.5
+   }
+  },
+  {
+   "cue": "And when the valley",
+   "scene": "under",
+   "move": "push",
+   "zoom": 1.4,
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "cue": "So every morning",
+   "scene": "insert:under",
+   "move": "push",
+   "prop": {
+    "id": "church_bell",
+    "anim": "swing",
+    "size": 0.55
+   },
+   "fx": {
+    "shake": 0.4
+   }
+  },
+  {
+   "cue": "For seventy years",
+   "scene": "lake",
+   "move": "pull",
+   "hex": {
+    "mood": "smug"
+   },
+   "fx": {
+    "fog": 0.5
+   }
+  }
+ ]
+}

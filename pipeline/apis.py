@@ -49,7 +49,16 @@ def seedream(prompt, out_path, size='1152x2048', transparent=False, reference_ur
             'response_format': 'url', 'watermark': False, 'output_format': 'png'}
     if transparent: body['background'] = 'transparent'
     if reference_url: body['image'] = reference_url
-    raw, _ = _post(f'{ARK_BASE}/images/generations', body, {'Authorization': f"Bearer {os.environ['ARK_API_KEY']}"})
+    hdr = {'Authorization': f"Bearer {os.environ['ARK_API_KEY']}"}
+    try:
+        raw, _ = _post(f'{ARK_BASE}/images/generations', body, hdr)
+    except RuntimeError as e:
+        # a 400 means the request itself was refused (nothing was painted or billed):
+        # drop the optional extras and try once more; transparency is then made afterwards
+        if 'HTTP 400' not in str(e) or not ({'background', 'image'} & set(body)): raise
+        print('seedream: retrying without background/reference:', str(e)[:200])
+        body.pop('background', None); body.pop('image', None)
+        raw, _ = _post(f'{ARK_BASE}/images/generations', body, hdr)
     data = json.loads(raw)['data'][0]
     png = base64.b64decode(data['b64_json']) if 'b64_json' in data else _download(data['url'])
     open(out_path, 'wb').write(png)

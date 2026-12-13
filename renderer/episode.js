@@ -246,6 +246,9 @@ async function buildShot(s) {
         } else if (p.anim === 'fall') {       // slides, tips over and drops out of frame
           const f = Math.max(0, t - 0.5);
           m.position.y -= 0.5 * 9 * f * f * 0.35; m.position.x += f * 0.25; m.rotation.z = -f * 1.4;
+        } else if (p.anim === 'swing') {      // a bell or lantern swinging, struck again and again
+          const k = t % 1.1; m.rotation.z = Math.sin(k * 9) * 0.28 * Math.exp(-k * 2.2);
+          m.position.x += noise1(t * 30) * 0.004 * fh * Math.exp(-k * 4);
         } else {                               // gentle float
           m.position.y += Math.sin(t * 1.6) * 0.006 * fh; m.rotation.z = Math.sin(t * 1.1) * 0.03;
         }
