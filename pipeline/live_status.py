@@ -6,6 +6,10 @@ import json, os, subprocess, tempfile, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IDX = os.path.join(tempfile.gettempdir(), 'pipeline-status.idx')
 _ready = False
+_hist = {}      # ep_id -> {'started': iso, 'stages': [{'stage', 'started', 'ended'}], 'last_push': t}
+
+
+def _now(): return time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
 
 
 def _git(*a, inp=None, env=None):
@@ -24,11 +28,29 @@ def _init():
 
 
 def report(ep_id, **fields):
+    """fields: stage, progress, detail (one short line), frames_done/frames_total during rendering, and the rest as-is.
+    Keeps a per-episode history of stage start/end times and works out a render ETA."""
     if not os.environ.get('GITHUB_ACTIONS'): return
+    h = _hist.setdefault(ep_id, {'started': _now(), 'stages': [], 'last_push': 0, 'render_t0': None})
+    st = fields.get('stage')
+    new_stage = not h['stages'] or h['stages'][-1]['stage'] != st
+    if new_stage:
+        if h['stages']: h['stages'][-1]['ended'] = _now()
+        h['stages'].append({'stage': st, 'started': _now()})
+    if st == 'rendering' and fields.get('frames_done') is not None:
+        if h['render_t0'] is None: h['render_t0'] = (time.time(), fields['frames_done'])
+        t0, f0 = h['render_t0']; done = fields['frames_done'] - f0
+        if done > 20:
+            spf = (time.time() - t0) / done
+            fields['sec_per_frame'] = round(spf, 2)
+            fields['eta_s'] = int(spf * (fields['frames_total'] - fields['frames_done']))
+    # frequent progress lines: push at most every 30 s, stage changes always
+    if not new_stage and time.time() - h['last_push'] < 30: return
+    h['last_push'] = time.time()
     try:
         _init()
         run = f"{os.environ.get('GITHUB_SERVER_URL')}/{os.environ.get('GITHUB_REPOSITORY')}/actions/runs/{os.environ.get('GITHUB_RUN_ID')}"
-        data = {'id': ep_id, 'updated': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'run_url': run, **fields}
+        data = {'id': ep_id, 'updated': _now(), 'run_url': run, 'started': h['started'], 'stages': h['stages'], **fields}
         blob = _git('hash-object', '-w', '--stdin', inp=json.dumps(data))
         _git('update-index', '--add', '--cacheinfo', f'100644,{blob},status/{ep_id}.json')
         tree = _git('write-tree')

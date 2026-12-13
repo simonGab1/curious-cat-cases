@@ -149,6 +149,17 @@ def voice(ep, E):
     log(f'voice {t_new:.1f}s, {len(words)} words')
 
 
+def paint_detail(E):
+    """'3 new pictures to paint' or 'all art reused from the bank' (best effort: never breaks production)."""
+    try:
+        idx = json.load(open(os.path.join(BANK, 'index.json')))
+        n = sum(1 for kl, sec in (('new_elements', 'elements'), ('new_cast', 'cast'), ('new_props', 'props'))
+                for a in E.get(kl, []) if a['id'] not in idx.get(sec, {}))
+        return f'{n} new picture{"s" if n != 1 else ""} to paint' if n else 'all art reused from the bank'
+    except Exception:
+        return None
+
+
 def produce(ep):
     E = json.load(open(os.path.join(ep, 'episode.json')))
     sp = os.path.join(ep, 'status.json')
@@ -159,15 +170,15 @@ def produce(ep):
     eid = os.path.basename(os.path.normpath(ep))
     base = {'title': E.get('title', eid), 'test': bool(E.get('test')), 'attempt': st['attempts'], 'state': 'producing'}
     try:
-        report(eid, stage='painting', progress=0.0, **base); paint_missing(E)
-        report(eid, stage='composing', progress=0.0, **base); compose_scenes(ep, E)
-        report(eid, stage='voice', progress=0.0, **base); voice(ep, E)
-        report(eid, stage='planning', progress=0.0, **base)
+        report(eid, stage='painting', progress=0.0, detail=paint_detail(E), **base); paint_missing(E)
+        report(eid, stage='composing', progress=0.0, detail=f"{len(E.get('scenes', {}))} scenes", **base); compose_scenes(ep, E)
+        report(eid, stage='voice', progress=0.0, detail=f"{len(E.get('script', '').split())} words", **base); voice(ep, E)
+        report(eid, stage='planning', progress=0.0, detail=f"{len(E.get('shots', []))} shots", **base)
         log('planning the edit'); run('python3', os.path.join(R, 'plan_edit.py'), ep)
         total = json.load(open(os.path.join(ep, 'timeline.json')))['total']
         if not os.path.exists(os.path.join(ep, 'ep_frames.mp4')):
             log('rendering')
-            report(eid, stage='rendering', progress=0.0, **base)
+            report(eid, stage='rendering', progress=0.0, detail=f'{total:.0f} s of video', **base)
             p = subprocess.Popen(['python3', os.path.join(R, 'render_shot.py'), ep, 'video', f'{total:.3f}', str(CFG.get('motion_blur', 2))],
                                  env={**os.environ, 'PAGE': 'episode.html', 'TAG': 'ep', 'EDIT': os.path.join(ep, 'edit.json')},
                                  stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
@@ -175,7 +186,9 @@ def produce(ep):
                 print(line, end='', flush=True)
                 m = line.split()[0] if line.strip() else ''
                 if '/' in m and m.replace('/', '').isdigit():
-                    a, b = m.split('/'); report(eid, stage='rendering', progress=round(int(a) / max(1, int(b)), 3), **base)
+                    a, b = int(m.split('/')[0]), int(m.split('/')[1])
+                    report(eid, stage='rendering', progress=round(a / max(1, b), 3), frames_done=a, frames_total=b,
+                           detail=f'{total:.0f} s of video', **base)
             if p.wait(): raise RuntimeError('render failed')
         report(eid, stage='finishing', progress=0.0, **base)
         log('captions and mix'); run('python3', os.path.join(R, 'finish.py'), ep)
