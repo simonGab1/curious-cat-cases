@@ -18,12 +18,22 @@ def commit(ep, msg):
                subprocess.run(['git', 'push', '-q'], cwd=ROOT).returncode == 0: return
         raise RuntimeError('could not push results')
 
+def latest_state(ep):
+    """Status as it is on GitHub now: a run that waited in the queue may have been checked out before an
+    earlier run finished this episode, so re-read before starting (and never produce one twice)."""
+    subprocess.run(['git', 'pull', '-q', '--rebase'], cwd=ROOT)
+    sp = os.path.join(ROOT, ep, 'status.json')
+    return json.load(open(sp)) if os.path.exists(sp) else {}
+
+
 failed = []
 for ej in sorted(glob.glob(os.path.join(ROOT, 'episodes', '*', 'episode.json'))):
     ep = os.path.relpath(os.path.dirname(ej), ROOT)
     if os.path.basename(ep).startswith('_'): continue
     sp = os.path.join(ROOT, ep, 'status.json')
     st = json.load(open(sp)) if os.path.exists(sp) else {}
+    if st.get('state') in ('ready', 'posted', 'skipped'): continue
+    st = latest_state(ep)
     if st.get('state') in ('ready', 'posted', 'skipped'): continue
     print(f'=== {ep} (attempt {st.get("attempts", 0) + 1})', flush=True)
     try:
