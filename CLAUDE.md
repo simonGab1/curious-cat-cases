@@ -59,7 +59,19 @@ Rules that follow from it:
 - **Sign-off**: every script ends with Hex's line "Case closed. Hex out." (after the last story line),
   with Hex on screen, smug. The channel description names him as Hex. `normalize` adds the line and a final
   Hex shot if a script forgets it.
-- Original fiction mysteries only, in English.
+- **Real stories only** (decided by the channel owner, 2026-12-13), in English. Every episode is a true,
+  documented mystery or strange event: researched first, with at least two reliable sources (news archives,
+  official reports, books, museum or government pages), listed in `episode.json` under `sources`.
+  - Every fact on screen and in the narration must come from those sources: names, dates, places, numbers.
+    No invented dialogue presented as a real quote; reconstructions are worded as such ("he would have heard...").
+  - Unsolved cases: Hex gives the leading explanation as a theory ("the best guess is..."), never as fact,
+    and says when it is still unsolved. Don't present fringe claims (ghosts, curses) as true.
+  - People: prefer historical cases. Don't accuse living private people, don't show real victims' likenesses
+    (cast are painted, generic characters), and keep violent or tragic cases respectful: no gore, no jokes at
+    victims' expense. Hex's dark humour is aimed at the mystery, not the people in it.
+  - Write in our own words; facts aren't owned, but other channels' scripts and articles' wording are.
+  - Description: one-line summary, then "Sources:" with the sources, then the hashtags.
+  - Episodes 001 and 002 were written as fiction before this rule.
 
 ## Budget and running
 - Total under about $30/month: Seedream ~$7, ElevenLabs Creator $22, GitHub Actions / R2 free tiers.
