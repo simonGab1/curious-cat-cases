@@ -85,7 +85,9 @@ def main():
                             'grade': g} for c in s['cast']]
         if s.get('prop'):
             p = dict(s['prop'])
-            if 'x' in p: p['x'] *= W; p['y'] *= H; p['h'] = p.get('h', 0.12)
+            if 'x' in p:
+                p['x'] *= W; p['y'] *= H; p['h'] = p.get('h', 0.12)
+                if 'walk' in p: p['move'] = [p['walk'][0] * W, p['walk'][1] * H]; del p['walk']
             else: p.setdefault('size', 0.5); p['grade'] = g
             out['prop'] = p
         shots.append(out)

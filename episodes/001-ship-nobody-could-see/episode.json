@@ -1,0 +1,459 @@
+{
+ "id": "001-ship-nobody-could-see",
+ "test": false,
+ "publish_at": null,
+ "title": "The Ship Nobody Could See #shorts",
+ "description": "Every night at 2 a.m. a lighthouse keeper logged a ship that was never there. Hex explains what was passing in the dark. Original fiction. #mystery #shorts",
+ "tags": [
+  "mystery",
+  "unsolved",
+  "story",
+  "shorts",
+  "curious cat cases",
+  "lighthouse",
+  "ghost ship"
+ ],
+ "keywords": [
+  "ship",
+  "no lights",
+  "laugh",
+  "ghosts",
+  "ripple",
+  "shakes",
+  "engine",
+  "smuggler",
+  "coffee",
+  "believed"
+ ],
+ "script": "Every night at 2 a.m., the lighthouse keeper wrote the same line in his log: ship passing, no lights. You see, he's the only man on the island, and every Monday the coast guard reads that log. And every Monday, they laugh. \"No ships out here, old man. You're seeing ghosts.\" So they send an inspector to spend one night in the tower, with a thermos and a smirk. Two a.m. Nothing. Two-ten. Nothing. At two-fifteen, the coffee in his cup starts to ripple. Then the windows hum. Then the whole tower shakes, hard enough to knock the logbook off the desk. And outside? Black water. No ship. No lights. Next morning, he radios the mainland: \"He's not seeing ghosts.\" Wait. Then what's out there? You see, a ship that doesn't want to be seen can switch off every light it has. But nothing that big can switch off its engine. For eleven years, a smuggler's freighter ran dark past the one island nobody watched. And the only witness was a man who learned to read the shaking in his coffee, and wrote it down, every night, in a log nobody believed. Case closed. Hex out.",
+ "new_elements": [
+  {
+   "id": "room_lamp_room_night",
+   "kind": "ground",
+   "template": "backdrop",
+   "prompt": "inside the cramped lamp room at the top of an old lighthouse at night: curved whitewashed walls, a wooden floor, a small writing desk with an oil lamp under a tall window, beyond the window a dark sea and storm clouds, the great brass lighthouse lens glowing softly at the upper right",
+   "tags": [
+    "interior",
+    "lighthouse",
+    "lamp room",
+    "desk",
+    "window",
+    "night"
+   ],
+   "time": "night",
+   "light": "warm amber lamp light from the upper right, cool blue moonlight through the windows",
+   "camera": "eye level"
+  },
+  {
+   "id": "room_coastguard_office_day",
+   "kind": "ground",
+   "template": "backdrop",
+   "prompt": "a 1950s coast guard office by a harbour in daytime: wood-panelled walls with nautical charts and a ship's wheel, a big window on the left showing grey harbour water and moored boats, a cluttered wooden desk with papers and a desk lamp in the middle ground",
+   "tags": [
+    "interior",
+    "office",
+    "coast guard",
+    "harbour",
+    "day",
+    "1950s"
+   ],
+   "time": "day",
+   "light": "soft grey daylight from a window on the left, warm desk lamp accents",
+   "camera": "eye level"
+  }
+ ],
+ "new_props": [
+  {
+   "id": "clock_0200",
+   "ref": "wall_clock",
+   "prompt": "the same round brass ship's wall clock with a cream face and black numerals, its hands showing exactly two o'clock (hour hand on 2, minute hand on 12)",
+   "tags": [
+    "clock",
+    "brass",
+    "2:00"
+   ],
+   "light": "warm amber lamp light from the upper right, cool blue moonlight through the windows"
+  },
+  {
+   "id": "clock_0210",
+   "ref": "wall_clock",
+   "prompt": "the same round brass ship's wall clock with a cream face and black numerals, its hands showing ten past two (hour hand just past 2, minute hand on 2)",
+   "tags": [
+    "clock",
+    "brass",
+    "2:10"
+   ],
+   "light": "warm amber lamp light from the upper right, cool blue moonlight through the windows"
+  },
+  {
+   "id": "freighter_dark",
+   "prompt": "a huge rusty cargo freighter seen exactly side-on, sailing to the right, low in the water, completely dark: every porthole and deck light switched off, black hull and grey superstructure catching only a faint rim of moonlight, a thin wake at the bow",
+   "tags": [
+    "ship",
+    "freighter",
+    "dark",
+    "smuggler",
+    "night"
+   ],
+   "light": "faint cold moonlight rim from above, no lights on the ship"
+  },
+  {
+   "id": "old_radio_mic",
+   "prompt": "a 1950s ship-to-shore radio set with glowing dials and a handheld microphone on a coiled cord resting in front of it",
+   "tags": [
+    "radio",
+    "microphone",
+    "1950s"
+   ],
+   "light": "warm amber lamp light from the upper right, cool blue moonlight through the windows"
+  }
+ ],
+ "scenes": {
+  "pier": {
+   "sky": "sky_night_storm_clouds",
+   "far": "far_lighthouse_island",
+   "ground": "ground_night_sea",
+   "near": "near_wooden_pier_railing"
+  },
+  "sea": {
+   "sky": "sky_night_storm_clouds",
+   "far": "far_lighthouse_island",
+   "ground": "ground_night_sea"
+  },
+  "lamp": {
+   "ground": "room_lamp_room_night"
+  },
+  "office": {
+   "ground": "room_coastguard_office_day"
+  }
+ },
+ "scenes_light": {
+  "pier": "night",
+  "sea": "night",
+  "lamp": "warm",
+  "office": "day"
+ },
+ "shots": [
+  {
+   "cue": "Every night at",
+   "scene": "insert:lamp",
+   "move": "push",
+   "prop": {
+    "id": "clock_0200",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "the lighthouse keeper wrote",
+   "scene": "lamp",
+   "move": "push",
+   "cast": [
+    {
+     "id": "keeper",
+     "x": 0.36,
+     "y": 0.86,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "ship passing, no lights",
+   "scene": "insert:lamp",
+   "move": "hold",
+   "prop": {
+    "id": "logbook",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "You see",
+   "scene": "pier",
+   "move": "push",
+   "hex": {
+    "mood": "smug"
+   },
+   "fx": {
+    "fog": 0.5
+   }
+  },
+  {
+   "cue": "he's the only man",
+   "scene": "sea",
+   "move": "pull",
+   "fx": {
+    "fog": 0.5
+   }
+  },
+  {
+   "cue": "and every Monday the coast guard",
+   "scene": "office",
+   "move": "push",
+   "light": "day"
+  },
+  {
+   "cue": "And every Monday, they laugh",
+   "scene": "office",
+   "move": "hold",
+   "light": "day",
+   "cast": [
+    {
+     "id": "officer_laughing",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46,
+     "anim": "laugh"
+    }
+   ]
+  },
+  {
+   "cue": "No ships out here",
+   "scene": "office",
+   "move": "push",
+   "light": "day",
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cast": [
+    {
+     "id": "officer_laughing",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46,
+     "anim": "laugh"
+    }
+   ]
+  },
+  {
+   "cue": "So they send an inspector",
+   "scene": "lamp",
+   "move": "pull",
+   "cast": [
+    {
+     "id": "inspector",
+     "x": 0.7,
+     "y": 0.88,
+     "h": 0.46,
+     "anim": "walk",
+     "walk": [
+      -0.18,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "Two a.m.",
+   "scene": "insert:lamp",
+   "move": "hold",
+   "prop": {
+    "id": "clock_0200",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "Two-ten",
+   "scene": "insert:lamp",
+   "move": "hold",
+   "prop": {
+    "id": "clock_0210",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "At two-fifteen",
+   "scene": "insert:lamp",
+   "move": "push",
+   "prop": {
+    "id": "wall_clock",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "the coffee in his cup",
+   "scene": "insert:lamp",
+   "move": "push",
+   "prop": {
+    "id": "coffee_mug",
+    "anim": "jitter",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "Then the windows hum",
+   "scene": "lamp",
+   "move": "hold",
+   "fx": {
+    "shake": 0.35,
+    "ramp": true
+   },
+   "cast": [
+    {
+     "id": "inspector",
+     "x": 0.52,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "Then the whole tower shakes",
+   "scene": "lamp",
+   "move": "hold",
+   "fx": {
+    "shake": 0.9
+   }
+  },
+  {
+   "cue": "knock the logbook",
+   "scene": "insert:lamp",
+   "move": "hold",
+   "prop": {
+    "id": "logbook",
+    "anim": "fall",
+    "size": 0.5
+   },
+   "fx": {
+    "shake": 0.6
+   }
+  },
+  {
+   "cue": "And outside?",
+   "scene": "sea",
+   "move": "push",
+   "fx": {
+    "fog": 0.6
+   }
+  },
+  {
+   "cue": "Next morning, he radios",
+   "scene": "insert:lamp",
+   "move": "push",
+   "prop": {
+    "id": "old_radio_mic",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Wait.",
+   "scene": "pier",
+   "move": "pushFast",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "a ship that doesn't want",
+   "scene": "sea",
+   "move": "hold",
+   "prop": {
+    "id": "freighter_dark",
+    "x": 0.2,
+    "y": 0.53,
+    "h": 0.13,
+    "anim": "drift",
+    "walk": [
+     0.3,
+     0
+    ]
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  },
+  {
+   "cue": "But nothing that big",
+   "scene": "sea",
+   "move": "push",
+   "zoom": 1.3,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "prop": {
+    "id": "freighter_dark",
+    "x": 0.45,
+    "y": 0.53,
+    "h": 0.13,
+    "anim": "drift",
+    "walk": [
+     0.12,
+     0
+    ]
+   },
+   "fx": {
+    "shake": 0.25
+   }
+  },
+  {
+   "cue": "For eleven years",
+   "scene": "sea",
+   "move": "pull",
+   "prop": {
+    "id": "freighter_dark",
+    "x": 0.6,
+    "y": 0.52,
+    "h": 0.11,
+    "anim": "drift",
+    "walk": [
+     0.3,
+     0
+    ]
+   },
+   "fx": {
+    "fog": 0.6
+   }
+  },
+  {
+   "cue": "And the only witness",
+   "scene": "lamp",
+   "move": "push",
+   "cast": [
+    {
+     "id": "keeper",
+     "x": 0.4,
+     "y": 0.86,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "the shaking in his coffee",
+   "scene": "insert:lamp",
+   "move": "hold",
+   "prop": {
+    "id": "coffee_mug",
+    "anim": "jitter",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "in a log nobody believed",
+   "scene": "insert:lamp",
+   "move": "pull",
+   "prop": {
+    "id": "logbook",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Case closed",
+   "scene": "pier",
+   "move": "hold",
+   "hex": {
+    "mood": "smug"
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  }
+ ]
+}

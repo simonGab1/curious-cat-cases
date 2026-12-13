@@ -246,7 +246,16 @@ async function buildShot(s) {
     if (p.x != null) {
       const q = placeAt(loc, p.x, p.y);
       const m = await cutout('props', p.id, p.h * 2 * T0 * q.z, { grade: s.grade });
-      m.position.copy(world(q.u, q.v, q.z)); m.renderOrder = q.layer * 10 + 6; scene.add(m);
+      if (p.flip) m.scale.x = -1;
+      const base = world(q.u, q.v, q.z); m.position.copy(base); m.renderOrder = q.layer * 10 + 6; scene.add(m);
+      const mv = p.move || [0, 0], dur = s.end - s.start, fh = 2 * T0 * q.z;
+      if (p.anim === 'drift' || p.anim === 'jitter' || mv[0] || mv[1]) shot.anims.push(t => {
+        const e = Math.min(1, t / dur);      // steady glide (a ship does not ease in and out)
+        const end = world((p.x + mv[0]) / loc.meta.w, 1 - (p.y + mv[1]) / loc.meta.h, q.z);
+        m.position.lerpVectors(base, end, e); m.rotation.z = 0;
+        if (p.anim === 'drift') { m.position.y += Math.sin(t * 0.9) * 0.002 * fh; m.rotation.z = Math.sin(t * 0.7) * 0.006; }
+        if (p.anim === 'jitter') { const a = e * e * 0.01 * fh; m.position.x += noise1(t * 40) * a; m.position.y += noise1(t * 43 + 7) * a; }
+      });
     } else {
       const z = 2.6, fh = 2 * T0 * z;
       const m = await cutout('props', p.id, p.size * fh, { center: true, grade: p.grade || s.grade });

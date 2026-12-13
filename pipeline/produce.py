@@ -73,11 +73,12 @@ def paint_missing(E):
             tpl = a.get('template', kind)
             prompt = TEMPLATE[tpl].format(p=a['prompt'], hz=int(round(a.get('horizon', 0.5) * 100)), cam=a.get('camera', 'eye level')) + ' ' + \
                 STYLE.format(light=a.get('light', 'soft moonlight with warm lamp accents'))
-            ref = a.get('ref') and idx['elements'].get(a['ref'])
+            ref = a.get('ref') and (idx['elements'].get(a['ref']) or idx['props'].get(a['ref']) or idx['cast'].get(a['ref']))
+            opaque = kind == 'sky' or tpl == 'backdrop'      # a room painted edge to edge is a backdrop, even as a 'ground' layer
             log(f'painting {section}/{a["id"]} ({kind})')
-            apis.seedream(prompt, path, size=SIZE[kind], transparent=kind not in ('sky', 'backdrop'),
+            apis.seedream(prompt, path, size=SIZE[kind], transparent=not opaque,
                           reference_url=data_uri(os.path.join(BANK, ref['file'])) if ref else None)
-            if kind not in ('sky', 'backdrop'):
+            if not opaque:
                 im = ensure_alpha(path)
                 if kind in ('cast', 'prop'): im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 24 else 0).getbbox())
                 im.save(path)
