@@ -119,6 +119,19 @@
     "ice drill"
    ],
    "light": "low pink-gold dawn light from the left"
+  },
+  "tourists_group": {
+   "file": "cast/tourists_group.png",
+   "kind": "cast",
+   "w": 978,
+   "h": 1127,
+   "tags": [
+    "tourists",
+    "people",
+    "group",
+    "winter"
+   ],
+   "light": "low pink-gold dawn light from the left"
   }
  },
  "props": {

@@ -2,7 +2,7 @@
  "shots": [
   {
    "start": 0.0,
-   "end": 2.834,
+   "end": 2.323,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake",
    "move": "push",
    "grade": 14272964,
@@ -14,8 +14,8 @@
    }
   },
   {
-   "start": 2.834,
-   "end": 4.552,
+   "start": 2.323,
+   "end": 3.6350000000000002,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake",
    "move": "push",
    "grade": 14272964,
@@ -29,110 +29,59 @@
    }
   },
   {
-   "start": 4.552,
-   "end": 5.747999999999999,
+   "start": 3.635,
+   "end": 4.726,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake_open",
    "move": "hold",
    "grade": 14272964,
-   "cue": "The problem?",
-   "zoom": 1.5,
-   "focus": [
-    0.5,
-    0.5
-   ]
+   "cue": "The problem?"
   },
   {
-   "start": 5.748,
-   "end": 9.103,
+   "start": 4.726,
+   "end": 8.198,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/under",
    "move": "push",
    "grade": 12371164,
    "cue": "Lindvik's church sank"
   },
   {
-   "start": 9.103,
-   "end": 15.465,
+   "start": 8.198,
+   "end": 14.397,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/under",
    "move": "drop",
    "grade": 12371164,
-   "cue": "When the dam flooded",
-   "zoom": 1.3,
-   "focus": [
-    0.5,
-    0.55
-   ]
+   "cue": "When the dam flooded"
   },
   {
-   "start": 15.465,
-   "end": 19.68,
+   "start": 14.397,
+   "end": 18.728,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake_open",
-   "move": "panR",
+   "move": "push",
    "grade": 14272964,
    "cue": "So every January",
    "fog": 0.6
   },
   {
-   "start": 19.68,
-   "end": 24.01,
+   "start": 18.728,
+   "end": 23.013,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake_open",
-   "move": "push",
+   "move": "hold",
    "grade": 14272964,
-   "cue": "Locals say",
-   "zoom": 1.7,
-   "focus": [
-    0.5,
-    0.42
-   ]
+   "cue": "Locals say"
   },
   {
-   "start": 24.01,
-   "end": 27.401,
-   "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake",
-   "move": "panL",
-   "grade": 14272964,
-   "cue": "Tourists come"
-  },
-  {
-   "start": 27.401,
-   "end": 32.183,
+   "start": 23.013,
+   "end": 26.786,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake_open",
-   "move": "push",
+   "move": "hold",
    "grade": 14272964,
-   "cue": "Until a twelve-year-old",
+   "cue": "Tourists come",
    "cast": [
     {
-     "id": "ada_ice_drill",
-     "x": 414.71999999999997,
-     "y": 1761.28,
-     "h": 0.46,
-     "anim": "walk",
-     "flip": false,
-     "move": [
-      92.16,
-      -40.96
-     ],
-     "grade": 14272964
-    }
-   ]
-  },
-  {
-   "start": 32.183,
-   "end": 34.796,
-   "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake_open",
-   "move": "pushFast",
-   "grade": 14272964,
-   "cue": "Seven a.m.",
-   "zoom": 1.5,
-   "focus": [
-    0.42,
-    0.6
-   ],
-   "cast": [
-    {
-     "id": "ada_ice_drill",
-     "x": 483.84,
-     "y": 1761.28,
-     "h": 0.46,
+     "id": "tourists_group",
+     "x": 576.0,
+     "y": 1638.4,
+     "h": 0.3,
      "anim": "idle",
      "flip": false,
      "move": [
@@ -144,16 +93,62 @@
    ]
   },
   {
-   "start": 34.796,
-   "end": 37.466,
+   "start": 26.786,
+   "end": 31.650000000000002,
+   "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake_open",
+   "move": "hold",
+   "grade": 14272964,
+   "cue": "Until a twelve-year-old",
+   "cast": [
+    {
+     "id": "ada_ice_drill",
+     "x": 460.8,
+     "y": 1720.32,
+     "h": 0.38,
+     "anim": "walk",
+     "flip": false,
+     "move": [
+      57.6,
+      -20.48
+     ],
+     "grade": 14272964
+    }
+   ]
+  },
+  {
+   "start": 31.65,
+   "end": 34.053000000000004,
+   "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake_open",
+   "move": "hold",
+   "grade": 14272964,
+   "cue": "Seven a.m.",
+   "cast": [
+    {
+     "id": "ada_ice_drill",
+     "x": 518.4,
+     "y": 1720.32,
+     "h": 0.38,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 14272964
+    }
+   ]
+  },
+  {
+   "start": 34.053,
+   "end": 36.433,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/under",
    "move": "rise",
    "grade": 12371164,
    "cue": "She drops a microphone"
   },
   {
-   "start": 37.466,
-   "end": 39.045,
+   "start": 36.433,
+   "end": 39.637,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/under",
    "move": "hold",
    "grade": 12371164,
@@ -169,23 +164,18 @@
    }
   },
   {
-   "start": 39.045,
-   "end": 40.206,
+   "start": 39.637,
+   "end": 40.972,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake_open",
-   "move": "push",
+   "move": "hold",
    "grade": 14272964,
    "cue": "Right under her boots",
-   "zoom": 1.6,
-   "focus": [
-    0.42,
-    0.62
-   ],
    "cast": [
     {
      "id": "ada_ice_drill",
-     "x": 483.84,
-     "y": 1761.28,
-     "h": 0.46,
+     "x": 518.4,
+     "y": 1720.32,
+     "h": 0.38,
      "anim": "idle",
      "flip": false,
      "move": [
@@ -197,8 +187,8 @@
    ]
   },
   {
-   "start": 40.206,
-   "end": 42.458,
+   "start": 40.972,
+   "end": 43.050000000000004,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake",
    "move": "pushFast",
    "grade": 14272964,
@@ -209,8 +199,8 @@
    }
   },
   {
-   "start": 42.458,
-   "end": 51.224000000000004,
+   "start": 43.05,
+   "end": 52.826,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake_open",
    "move": "pull",
    "grade": 14272964,
@@ -218,21 +208,16 @@
    "fog": 0.5
   },
   {
-   "start": 51.224,
-   "end": 57.424,
+   "start": 52.826,
+   "end": 59.177,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/under",
    "move": "push",
    "grade": 12371164,
-   "cue": "And when the valley",
-   "zoom": 1.4,
-   "focus": [
-    0.5,
-    0.35
-   ]
+   "cue": "And when the valley"
   },
   {
-   "start": 57.424,
-   "end": 62.300000000000004,
+   "start": 59.177,
+   "end": 64.21499999999999,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/under",
    "move": "push",
    "grade": 12371164,
@@ -248,13 +233,25 @@
    }
   },
   {
-   "start": 62.3,
-   "end": 68.344,
+   "start": 64.215,
+   "end": 70.473,
    "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake",
    "move": "pull",
    "grade": 14272964,
    "cue": "For seventy years",
    "fog": 0.5,
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  },
+  {
+   "start": 70.473,
+   "end": 73.173,
+   "loc": "../episodes/002-the-bell-under-the-lake/scenes/lake",
+   "move": "hold",
+   "grade": 14272964,
+   "cue": "Case closed",
    "hex": {
     "size": 0.27,
     "mood": "smug"
