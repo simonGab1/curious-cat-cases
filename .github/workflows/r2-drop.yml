@@ -1,0 +1,26 @@
+name: r2-drop
+# One-off helper: files pushed to the r2-drop branch under drop/ are uploaded to R2 under test/.
+on:
+  push:
+    branches: [r2-drop]
+jobs:
+  drop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install boto3
+      - run: |
+          python - <<'PY'
+          import glob, json, os, sys
+          sys.path.insert(0, 'pipeline'); import apis
+          c = json.load(open('pipeline/config.json'))
+          os.environ.update(R2_ACCOUNT_ID=c['r2_account_id'], R2_BUCKET=c['r2_bucket'], R2_PUBLIC_BASE=c['r2_public_base'])
+          for f in glob.glob('drop/*'):
+              print('UPLOADED', apis.r2_upload(f, 'test/' + os.path.basename(f)))
+          PY
+        env:
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
