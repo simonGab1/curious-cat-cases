@@ -1,0 +1,835 @@
+[
+ {
+  "start": 0.035,
+  "end": 0.488,
+  "text": "Every",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 0.488,
+  "end": 0.848,
+  "text": "winter",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 0.848,
+  "end": 1.196,
+  "text": "morning",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 1.196,
+  "end": 1.904,
+  "text": "at seven",
+  "y": 0.205,
+  "gold": true
+ },
+ {
+  "start": 1.904,
+  "end": 2.368,
+  "text": "the people",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 2.368,
+  "end": 2.984,
+  "text": "of Lindvik",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 2.984,
+  "end": 3.262,
+  "text": "hear",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.262,
+  "end": 3.796,
+  "text": "a church",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.796,
+  "end": 4.702,
+  "text": "bell",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 4.702,
+  "end": 5.898,
+  "text": "The problem?",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 5.898,
+  "end": 6.408,
+  "text": "Lindvik's",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.408,
+  "end": 6.966,
+  "text": "church",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.966,
+  "end": 7.546,
+  "text": "sank",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 7.546,
+  "end": 9.253,
+  "text": "in 1952",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 9.253,
+  "end": 9.485,
+  "text": "When",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.485,
+  "end": 10.019,
+  "text": "the dam",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.019,
+  "end": 10.437,
+  "text": "flooded",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.437,
+  "end": 11.203,
+  "text": "the valley",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.203,
+  "end": 11.83,
+  "text": "the whole",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.83,
+  "end": 12.817,
+  "text": "old village",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.817,
+  "end": 13.131,
+  "text": "went",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 13.131,
+  "end": 13.351,
+  "text": "under",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 13.351,
+  "end": 14.036,
+  "text": "the lake",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.036,
+  "end": 14.593,
+  "text": "steeple",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.593,
+  "end": 15.615,
+  "text": "and all",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 15.615,
+  "end": 16.358,
+  "text": "So every",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 16.358,
+  "end": 17.044,
+  "text": "January",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.044,
+  "end": 17.729,
+  "text": "the bell",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 17.729,
+  "end": 18.309,
+  "text": "rings",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.309,
+  "end": 18.576,
+  "text": "from",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.576,
+  "end": 19.017,
+  "text": "beneath",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.017,
+  "end": 19.83,
+  "text": "the ice",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 19.83,
+  "end": 20.329,
+  "text": "Locals",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 20.329,
+  "end": 21.003,
+  "text": "say it's",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.003,
+  "end": 21.653,
+  "text": "the drowned",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 21.653,
+  "end": 22.129,
+  "text": "village",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 22.129,
+  "end": 22.489,
+  "text": "still",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 22.489,
+  "end": 22.907,
+  "text": "calling",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 22.907,
+  "end": 23.243,
+  "text": "people",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 23.243,
+  "end": 24.16,
+  "text": "to church",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.16,
+  "end": 24.985,
+  "text": "Tourists",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.985,
+  "end": 25.24,
+  "text": "come",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 25.24,
+  "end": 25.96,
+  "text": "to listen",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 25.96,
+  "end": 26.424,
+  "text": "Nobody",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 26.424,
+  "end": 26.691,
+  "text": "goes",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 26.691,
+  "end": 26.97,
+  "text": "near",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 26.97,
+  "end": 27.551,
+  "text": "it",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 27.551,
+  "end": 27.899,
+  "text": "Until",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 27.899,
+  "end": 28.735,
+  "text": "a twelve-year-old",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.735,
+  "end": 29.048,
+  "text": "named",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 29.048,
+  "end": 29.919,
+  "text": "Ada walks",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 29.919,
+  "end": 30.407,
+  "text": "out with",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 30.407,
+  "end": 31.347,
+  "text": "her grandfather's",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 31.347,
+  "end": 32.333,
+  "text": "ice drill",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 32.333,
+  "end": 32.856,
+  "text": "Seven",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 32.856,
+  "end": 33.889,
+  "text": "a.m",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 33.889,
+  "end": 34.946,
+  "text": "She drills",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 34.946,
+  "end": 35.573,
+  "text": "She drops",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 35.573,
+  "end": 36.525,
+  "text": "a microphone",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 36.525,
+  "end": 36.838,
+  "text": "through",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 36.838,
+  "end": 37.616,
+  "text": "the hole",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 37.616,
+  "end": 37.999,
+  "text": "And there",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 37.999,
+  "end": 38.29,
+  "text": "it is",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.29,
+  "end": 38.603,
+  "text": "Clang",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 38.603,
+  "end": 38.882,
+  "text": "Clang",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 38.882,
+  "end": 39.195,
+  "text": "Clang",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 39.195,
+  "end": 39.439,
+  "text": "Right",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 39.439,
+  "end": 39.671,
+  "text": "under",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 39.671,
+  "end": 40.356,
+  "text": "her boots",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 40.356,
+  "end": 41.134,
+  "text": "Wait",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 41.134,
+  "end": 41.424,
+  "text": "Then",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 41.424,
+  "end": 41.738,
+  "text": "who's",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 41.738,
+  "end": 42.074,
+  "text": "ringing",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 42.074,
+  "end": 42.608,
+  "text": "it?",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 42.608,
+  "end": 43.154,
+  "text": "You see",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 43.154,
+  "end": 44.489,
+  "text": "ice grows",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 44.489,
+  "end": 44.872,
+  "text": "Every",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 44.872,
+  "end": 45.488,
+  "text": "sunrise",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 45.488,
+  "end": 45.917,
+  "text": "warms",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 45.917,
+  "end": 46.509,
+  "text": "the lake",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 46.509,
+  "end": 46.811,
+  "text": "and the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 46.811,
+  "end": 47.089,
+  "text": "whole",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.089,
+  "end": 47.426,
+  "text": "sheet",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.426,
+  "end": 47.821,
+  "text": "of ice",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 47.821,
+  "end": 48.355,
+  "text": "stretches",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 48.355,
+  "end": 48.715,
+  "text": "a few",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 48.715,
+  "end": 49.237,
+  "text": "inches",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 49.237,
+  "end": 50.038,
+  "text": "and shoves",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 50.038,
+  "end": 50.48,
+  "text": "toward",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 50.48,
+  "end": 51.374,
+  "text": "shore",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 51.374,
+  "end": 51.757,
+  "text": "And when",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 51.757,
+  "end": 52.198,
+  "text": "the valley",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 52.198,
+  "end": 52.906,
+  "text": "flooded",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 52.906,
+  "end": 53.452,
+  "text": "nobody",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 53.452,
+  "end": 54.079,
+  "text": "untied",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 54.079,
+  "end": 54.671,
+  "text": "the old",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 54.671,
+  "end": 55.066,
+  "text": "ferry",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 55.066,
+  "end": 55.681,
+  "text": "chain",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 55.681,
+  "end": 56.25,
+  "text": "bolted",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 56.25,
+  "end": 56.552,
+  "text": "to the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 56.552,
+  "end": 57.574,
+  "text": "steeple",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 57.574,
+  "end": 58.317,
+  "text": "So every",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 58.317,
+  "end": 58.909,
+  "text": "morning",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 58.909,
+  "end": 59.547,
+  "text": "the ice",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 59.547,
+  "end": 60.023,
+  "text": "grabs",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 60.023,
+  "end": 60.256,
+  "text": "that",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 60.256,
+  "end": 60.743,
+  "text": "chain",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 60.743,
+  "end": 61.451,
+  "text": "and yanks",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 61.451,
+  "end": 62.45,
+  "text": "the bell",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 62.45,
+  "end": 63.24,
+  "text": "For seventy",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 63.24,
+  "end": 63.797,
+  "text": "years",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 63.797,
+  "end": 64.447,
+  "text": "a whole",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 64.447,
+  "end": 64.877,
+  "text": "town",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 64.877,
+  "end": 65.631,
+  "text": "was haunted",
+  "y": 0.205,
+  "gold": true
+ },
+ {
+  "start": 65.631,
+  "end": 65.956,
+  "text": "by a",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 65.956,
+  "end": 66.479,
+  "text": "lake",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 66.479,
+  "end": 67.071,
+  "text": "stretching",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 67.071,
+  "end": 67.303,
+  "text": "in the",
+  "y": 0.205,
+  "gold": false
+ },
+ {
+  "start": 67.303,
+  "end": 68.144,
+  "text": "sun",
+  "y": 0.205,
+  "gold": false
+ }
+]

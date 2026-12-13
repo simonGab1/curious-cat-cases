@@ -106,6 +106,19 @@
     "laughing",
     "1950s"
    ]
+  },
+  "ada_ice_drill": {
+   "file": "cast/ada_ice_drill.png",
+   "kind": "cast",
+   "w": 944,
+   "h": 1415,
+   "tags": [
+    "girl",
+    "kid",
+    "winter",
+    "ice drill"
+   ],
+   "light": "low pink-gold dawn light from the left"
   }
  },
  "props": {
@@ -140,6 +153,18 @@
     "brass",
     "2:15"
    ]
+  },
+  "church_bell": {
+   "file": "props/church_bell.png",
+   "kind": "prop",
+   "w": 845,
+   "h": 1000,
+   "tags": [
+    "bell",
+    "church",
+    "bronze"
+   ],
+   "light": "pale underwater light from above"
   }
  },
  "elements": {
@@ -198,6 +223,97 @@
    "time": "night",
    "light": "warm lamp key from upper right, cool moonlit fill",
    "horizon": 0.485,
+   "camera": "eye level"
+  },
+  "sky_winter_dawn": {
+   "file": "elements/sky_winter_dawn.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "dawn",
+    "winter",
+    "clear"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  "far_snowy_lake_village": {
+   "file": "elements/far_snowy_lake_village.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "village",
+    "snow",
+    "hills",
+    "scandinavian"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  "ground_frozen_lake": {
+   "file": "elements/ground_frozen_lake.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "ice",
+    "frozen lake",
+    "snow"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  "near_snowy_dock": {
+   "file": "elements/near_snowy_dock.png",
+   "kind": "near",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "dock",
+    "snow",
+    "wood"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level",
+   "seat": true
+  },
+  "sky_underwater_under_ice": {
+   "file": "elements/sky_underwater_under_ice.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "underwater",
+    "ice",
+    "murky"
+   ],
+   "time": "dawn",
+   "light": "pale light filtering down through ice above, deep green-teal murk",
+   "camera": "eye level"
+  },
+  "far_drowned_steeple": {
+   "file": "elements/far_drowned_steeple.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "church",
+    "steeple",
+    "underwater",
+    "chain"
+   ],
+   "time": "dawn",
+   "light": "pale light filtering down through ice above, deep green-teal murk",
    "camera": "eye level"
   }
  }
