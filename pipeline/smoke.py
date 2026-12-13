@@ -72,3 +72,4 @@ print('\n=== SMOKE TEST ===')
 for k, v in ok.items(): print(f'{k:11s} {v}')
 json.dump(ok, open('smoke_out/result.json', 'w'), indent=1)
 sys.exit(1 if any(str(v).startswith('FAILED') for v in ok.values()) else 0)
+# rerun
