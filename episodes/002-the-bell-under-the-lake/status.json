@@ -1,17 +1,5 @@
 {
- "attempts": 1,
- "state": "ready",
- "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/002-the-bell-under-the-lake.mp4",
- "title": "The Bell That Rings Under the Ice #shorts",
- "description": "Every winter morning a drowned church bell rings beneath a frozen lake. Hex explains who is pulling the rope. Original fiction. #mystery #shorts",
- "tags": [
-  "mystery",
-  "unsolved",
-  "story",
-  "shorts",
-  "curious cat cases",
-  "frozen lake"
- ],
- "publish_at": null,
- "finished": "2026-12-13T01:54:43Z"
+ "attempts": 0,
+ "state": "pending",
+ "note": "re-render requested 2026-12-13: shot fixes at 0:18, 0:25, 0:26, 0:29, 0:34, 0:39 and sign-off"
 }
