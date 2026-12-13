@@ -178,6 +178,56 @@
     "bronze"
    ],
    "light": "pale underwater light from above"
+  },
+  "clock_0200": {
+   "file": "props/clock_0200.png",
+   "kind": "prop",
+   "w": 1141,
+   "h": 1144,
+   "tags": [
+    "clock",
+    "brass",
+    "2:00"
+   ],
+   "light": "warm amber lamp light from the upper right, cool blue moonlight through the windows"
+  },
+  "clock_0210": {
+   "file": "props/clock_0210.png",
+   "kind": "prop",
+   "w": 1063,
+   "h": 1152,
+   "tags": [
+    "clock",
+    "brass",
+    "2:10"
+   ],
+   "light": "warm amber lamp light from the upper right, cool blue moonlight through the windows"
+  },
+  "freighter_dark": {
+   "file": "props/freighter_dark.png",
+   "kind": "prop",
+   "w": 1090,
+   "h": 472,
+   "tags": [
+    "ship",
+    "freighter",
+    "dark",
+    "smuggler",
+    "night"
+   ],
+   "light": "faint cold moonlight rim from above, no lights on the ship"
+  },
+  "old_radio_mic": {
+   "file": "props/old_radio_mic.png",
+   "kind": "prop",
+   "w": 1006,
+   "h": 828,
+   "tags": [
+    "radio",
+    "microphone",
+    "1950s"
+   ],
+   "light": "warm amber lamp light from the upper right, cool blue moonlight through the windows"
   }
  },
  "elements": {
@@ -327,6 +377,40 @@
    ],
    "time": "dawn",
    "light": "pale light filtering down through ice above, deep green-teal murk",
+   "camera": "eye level"
+  },
+  "room_lamp_room_night": {
+   "file": "elements/room_lamp_room_night.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "interior",
+    "lighthouse",
+    "lamp room",
+    "desk",
+    "window",
+    "night"
+   ],
+   "time": "night",
+   "light": "warm amber lamp light from the upper right, cool blue moonlight through the windows",
+   "camera": "eye level"
+  },
+  "room_coastguard_office_day": {
+   "file": "elements/room_coastguard_office_day.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "interior",
+    "office",
+    "coast guard",
+    "harbour",
+    "day",
+    "1950s"
+   ],
+   "time": "day",
+   "light": "soft grey daylight from a window on the left, warm desk lamp accents",
    "camera": "eye level"
   }
  }

@@ -1,0 +1,926 @@
+[
+ {
+  "start": 0.035,
+  "end": 0.325,
+  "text": "Every",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 0.325,
+  "end": 0.708,
+  "text": "night",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 0.708,
+  "end": 1.126,
+  "text": "at 2",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 1.126,
+  "end": 1.73,
+  "text": "a.m",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 1.73,
+  "end": 2.45,
+  "text": "the lighthouse",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 2.45,
+  "end": 2.844,
+  "text": "keeper",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 2.844,
+  "end": 3.204,
+  "text": "wrote",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.204,
+  "end": 3.808,
+  "text": "the same",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.808,
+  "end": 4.191,
+  "text": "line",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 4.191,
+  "end": 4.574,
+  "text": "in his",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 4.574,
+  "end": 5.352,
+  "text": "log",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 5.352,
+  "end": 5.921,
+  "text": "ship",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 5.921,
+  "end": 6.803,
+  "text": "passing",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.803,
+  "end": 7.872,
+  "text": "no lights",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 7.872,
+  "end": 8.522,
+  "text": "You see",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 8.522,
+  "end": 8.893,
+  "text": "he's the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 8.893,
+  "end": 9.276,
+  "text": "only",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.276,
+  "end": 9.659,
+  "text": "man on",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.659,
+  "end": 10.356,
+  "text": "the island",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.356,
+  "end": 10.971,
+  "text": "and every",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.971,
+  "end": 11.587,
+  "text": "Monday",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.587,
+  "end": 12.144,
+  "text": "the coast",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.144,
+  "end": 12.504,
+  "text": "guard",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.504,
+  "end": 12.934,
+  "text": "reads",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.934,
+  "end": 13.201,
+  "text": "that",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 13.201,
+  "end": 13.793,
+  "text": "log",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 13.793,
+  "end": 14.478,
+  "text": "And every",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.478,
+  "end": 14.954,
+  "text": "Monday",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.954,
+  "end": 15.174,
+  "text": "they",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 15.174,
+  "end": 15.848,
+  "text": "laugh",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 15.848,
+  "end": 17.02,
+  "text": "No ships",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.02,
+  "end": 17.589,
+  "text": "out here",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.589,
+  "end": 18.541,
+  "text": "old man",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.541,
+  "end": 18.889,
+  "text": "You're",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.889,
+  "end": 19.493,
+  "text": "seeing",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.493,
+  "end": 20.48,
+  "text": "ghosts",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 20.48,
+  "end": 20.944,
+  "text": "So they",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 20.944,
+  "end": 21.246,
+  "text": "send",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.246,
+  "end": 22.117,
+  "text": "an inspector",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 22.117,
+  "end": 22.593,
+  "text": "to spend",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 22.593,
+  "end": 23.127,
+  "text": "one night",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 23.127,
+  "end": 23.37,
+  "text": "in the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 23.37,
+  "end": 23.916,
+  "text": "tower",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 23.916,
+  "end": 24.137,
+  "text": "with",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.137,
+  "end": 24.856,
+  "text": "a thermos",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.856,
+  "end": 25.17,
+  "text": "and a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 25.17,
+  "end": 25.971,
+  "text": "smirk",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 25.971,
+  "end": 27.26,
+  "text": "Two a.m",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 27.26,
+  "end": 27.968,
+  "text": "Nothing",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 27.968,
+  "end": 28.874,
+  "text": "Two-ten",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.874,
+  "end": 29.617,
+  "text": "Nothing",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 29.617,
+  "end": 31.021,
+  "text": "At two-fifteen",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 31.021,
+  "end": 31.579,
+  "text": "the coffee",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 31.579,
+  "end": 31.892,
+  "text": "in his",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 31.892,
+  "end": 32.635,
+  "text": "cup starts",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.635,
+  "end": 33.587,
+  "text": "to ripple",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 33.587,
+  "end": 33.889,
+  "text": "Then",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 33.889,
+  "end": 34.574,
+  "text": "the windows",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 34.574,
+  "end": 35.154,
+  "text": "hum",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 35.154,
+  "end": 35.503,
+  "text": "Then",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 35.503,
+  "end": 36.037,
+  "text": "the whole",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 36.037,
+  "end": 36.513,
+  "text": "tower",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 36.513,
+  "end": 37.186,
+  "text": "shakes",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 37.186,
+  "end": 37.5,
+  "text": "hard",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 37.5,
+  "end": 37.813,
+  "text": "enough",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 37.813,
+  "end": 38.219,
+  "text": "to knock",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.219,
+  "end": 38.765,
+  "text": "the logbook",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.765,
+  "end": 39.078,
+  "text": "off the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 39.078,
+  "end": 39.845,
+  "text": "desk",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 39.845,
+  "end": 41.087,
+  "text": "And outside?",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 41.087,
+  "end": 41.435,
+  "text": "Black",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 41.435,
+  "end": 42.202,
+  "text": "water",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 42.202,
+  "end": 43.177,
+  "text": "No ship",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 43.177,
+  "end": 44.524,
+  "text": "No lights",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 44.524,
+  "end": 44.802,
+  "text": "Next",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 44.802,
+  "end": 45.325,
+  "text": "morning",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 45.325,
+  "end": 46.033,
+  "text": "he radios",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 46.033,
+  "end": 47.02,
+  "text": "the mainland",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.02,
+  "end": 47.496,
+  "text": "He's not",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.496,
+  "end": 47.902,
+  "text": "seeing",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.902,
+  "end": 48.727,
+  "text": "ghosts",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 48.727,
+  "end": 49.354,
+  "text": "Wait",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 49.354,
+  "end": 49.609,
+  "text": "Then",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 49.609,
+  "end": 49.887,
+  "text": "what's",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 49.887,
+  "end": 50.619,
+  "text": "out there?",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 50.619,
+  "end": 51.141,
+  "text": "You see",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 51.141,
+  "end": 51.641,
+  "text": "a ship",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 51.641,
+  "end": 51.838,
+  "text": "that",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 51.838,
+  "end": 52.163,
+  "text": "doesn't",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 52.163,
+  "end": 52.384,
+  "text": "want",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 52.384,
+  "end": 52.627,
+  "text": "to be",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 52.627,
+  "end": 53.231,
+  "text": "seen",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 53.231,
+  "end": 53.904,
+  "text": "can switch",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 53.904,
+  "end": 54.601,
+  "text": "off every",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 54.601,
+  "end": 54.915,
+  "text": "light",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 54.915,
+  "end": 55.832,
+  "text": "it has",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 55.832,
+  "end": 56.389,
+  "text": "But nothing",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 56.389,
+  "end": 56.656,
+  "text": "that",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 56.656,
+  "end": 57.179,
+  "text": "big can",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 57.179,
+  "end": 57.48,
+  "text": "switch",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 57.48,
+  "end": 57.817,
+  "text": "off its",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 57.817,
+  "end": 58.386,
+  "text": "engine",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 58.386,
+  "end": 59.21,
+  "text": "For eleven",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 59.21,
+  "end": 59.965,
+  "text": "years",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 59.965,
+  "end": 60.72,
+  "text": "a smuggler's",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 60.72,
+  "end": 61.219,
+  "text": "freighter",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 61.219,
+  "end": 61.985,
+  "text": "ran dark",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 61.985,
+  "end": 62.322,
+  "text": "past",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 62.322,
+  "end": 62.763,
+  "text": "the one",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 62.763,
+  "end": 63.262,
+  "text": "island",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 63.262,
+  "end": 63.715,
+  "text": "nobody",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 63.715,
+  "end": 64.47,
+  "text": "watched",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 64.47,
+  "end": 64.853,
+  "text": "And the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 64.853,
+  "end": 65.259,
+  "text": "only",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 65.259,
+  "end": 65.944,
+  "text": "witness",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 65.944,
+  "end": 66.269,
+  "text": "was a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 66.269,
+  "end": 66.838,
+  "text": "man who",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 66.838,
+  "end": 67.233,
+  "text": "learned",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 67.233,
+  "end": 67.744,
+  "text": "to read",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 67.744,
+  "end": 68.487,
+  "text": "the shaking",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 68.487,
+  "end": 68.824,
+  "text": "in his",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 68.824,
+  "end": 69.485,
+  "text": "coffee",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 69.485,
+  "end": 69.95,
+  "text": "and wrote",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 69.95,
+  "end": 70.495,
+  "text": "it down",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 70.495,
+  "end": 70.797,
+  "text": "every",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 70.797,
+  "end": 71.227,
+  "text": "night",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 71.227,
+  "end": 71.552,
+  "text": "in a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 71.552,
+  "end": 72.492,
+  "text": "log nobody",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 72.492,
+  "end": 73.502,
+  "text": "believed",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 73.502,
+  "end": 73.99,
+  "text": "Case",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 73.99,
+  "end": 74.814,
+  "text": "closed",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 74.814,
+  "end": 76.283,
+  "text": "Hex out",
+  "y": 0.366,
+  "gold": false
+ }
+]
