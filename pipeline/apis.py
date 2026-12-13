@@ -26,18 +26,32 @@ def _post(url, body, headers, timeout=300):
             raise RuntimeError(f'{url} -> HTTP {e.code}: {e.read()[:400]!r}')
 
 
+def _download(url, tries=5):
+    """Fetch a finished image. Safe to retry: downloading again costs nothing."""
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'curious-cat-cases/1.0'})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                n = int(r.headers.get('Content-Length') or 0); b = r.read()
+                if n and len(b) != n: raise IOError(f'short read {len(b)}/{n}')
+                return b
+        except Exception as e:
+            if i == tries - 1: raise
+            time.sleep(3 * (i + 1))
+
+
 def seedream(prompt, out_path, size='1152x2048', transparent=False, reference_url=None):
     """One Seedream image saved to out_path (PNG). size: WxH."""
     global _images_made
     if _images_made >= MAX_IMAGES_PER_RUN:
         raise RuntimeError(f'image budget reached ({MAX_IMAGES_PER_RUN}); refusing to generate more this run')
     body = {'model': os.environ['SEEDREAM_MODEL'], 'prompt': prompt, 'size': size,
-            'response_format': 'b64_json', 'watermark': False, 'output_format': 'png'}
+            'response_format': 'url', 'watermark': False, 'output_format': 'png'}
     if transparent: body['background'] = 'transparent'
     if reference_url: body['image'] = reference_url
     raw, _ = _post(f'{ARK_BASE}/images/generations', body, {'Authorization': f"Bearer {os.environ['ARK_API_KEY']}"})
     data = json.loads(raw)['data'][0]
-    png = base64.b64decode(data['b64_json']) if 'b64_json' in data else urllib.request.urlopen(data['url'], timeout=120).read()
+    png = base64.b64decode(data['b64_json']) if 'b64_json' in data else _download(data['url'])
     open(out_path, 'wb').write(png)
     _images_made += 1
     return out_path
