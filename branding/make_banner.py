@@ -16,19 +16,21 @@ a *= (1 - 0.42 * band)[..., None]
 img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert('RGBA')
 
 import os
-FONT = os.environ.get('TITLE_FONT', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', 'CinzelDecorative-Black.ttf'))
+FONT = os.environ.get('TITLE_FONT', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', 'MysteryQuest-Regular.ttf'))
 OUT = os.environ.get('OUT', 'banner_2560x1440.jpg')
 TAG = ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf', 40)
 words = [('CURIOUS ', (243, 234, 215)), ('CAT ', (255, 181, 71)), ('CASES', (243, 234, 215))]
 d = ImageDraw.Draw(img)
-LINES = [[('CURIOUS ', 0), ('CAT ', 1), ('CASES', 0)]] if os.environ.get('LINES', '2') == '1' else [[('CURIOUS', 0)], [('CAT ', 1), ('CASES', 0)]]
+LINES = [[('CURIOUS ', 0), ('CAT ', 1), ('CASES', 0)]] if os.environ.get('LINES', '1') == '1' else [[('CURIOUS', 0)], [('CAT ', 1), ('CASES', 0)]]
 hex_h = int(os.environ.get('HEX_H', 410)); gap = 40
+TRACK = float(os.environ.get('TRACK', 0.10))     # extra space between letters, as a fraction of the font size
+def tlen(w, f): return sum(d.textlength(ch, font=f) + TRACK * f.size for ch in w) - (TRACK * f.size if w and not w.endswith(' ') else 0)
 hex_w = round(Image.open(HEX).width * hex_h / Image.open(HEX).height)
 size = 260
 while True:   # largest title that, with Hex beside it, fits the 1546 x 423 safe strip
     TITLE = ImageFont.truetype(FONT, size)
     asc, desc = TITLE.getmetrics(); lh = int((asc + desc) * 0.9)
-    widths = [sum(d.textlength(w, font=TITLE) for w, _ in ln) for ln in LINES]
+    widths = [sum(tlen(w, TITLE) for w, _ in ln) for ln in LINES]
     tw = max(widths); th = lh * len(LINES)
     if tw + gap + hex_w <= 1510 and th <= 400: break
     size -= 2
@@ -41,9 +43,13 @@ hot = Image.new('L', img.size, 0); hd = ImageDraw.Draw(hot)
 for li, ln in enumerate(LINES):
     x = x0 + (tw - widths[li]) / 2; y = ty0 + li * lh
     for w, accent in ln:
-        md.text((x, y), w, font=TITLE, fill=255)
-        if accent: hd.text((x, y), w, font=TITLE, fill=255)
-        x += d.textlength(w, font=TITLE)
+        for ch in w:
+            md.text((x, y), ch, font=TITLE, fill=255)
+            if accent: hd.text((x, y), ch, font=TITLE, fill=255)
+            x += d.textlength(ch, font=TITLE) + TRACK * TITLE.size
+BOLD = int(os.environ.get('BOLD', 0))     # fatten thin fonts (not an outline: the letters themselves grow)
+if BOLD:
+    M = M.filter(ImageFilter.MaxFilter(2 * BOLD + 1)); hot = hot.filter(ImageFilter.MaxFilter(2 * BOLD + 1))
 mA = np.array(M).astype(np.float32) / 255; hA = np.array(hot).astype(np.float32) / 255
 base = np.array(img).astype(np.float32)
 ys = np.arange(H)[:, None].astype(np.float32)
