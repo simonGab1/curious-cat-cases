@@ -48,6 +48,8 @@ Rules that follow from it:
   way editors do. Cutting exactly on the word reads as late.
 - Changing details (clock hands, a door, a light switching on) are separate elements so they can show
   the right state for each line.
+- **Sign-off**: every script ends with Hex's line "Case closed. Hex out." (after the last story line),
+  with Hex on screen, smug. The channel description names him as Hex.
 - Original fiction mysteries only, in English.
 
 ## Budget and running
