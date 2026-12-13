@@ -71,7 +71,7 @@ function paintMat(map, o) {
 const LOC = {};
 async function loadLocation(id) {
   if (LOC[id]) return LOC[id];
-  const dir = `${BANK}/locations/${id}`;
+  const dir = id.startsWith('./') || id.startsWith('../') ? id : `${BANK}/locations/${id}`;
   const meta = await (await fetch(`${dir}/layers.json`)).json();
   const full = await readDepth(`${dir}/depth_full.png`);
   const layers = [];
@@ -83,7 +83,7 @@ async function loadLocation(id) {
     const geo = new THREE.PlaneGeometry(1, 1, NX, NY);
     const pos = geo.attributes.position, uv = geo.attributes.uv;
     const sky = meta.sky_d || 0;
-    const isSky = i === 0 && L.range[1] <= 0.08;
+    const isSky = L.kind ? L.kind === 'sky' : (i === 0 && L.range[1] <= 0.08);
     const relief = i === 0 ? 1 : 0.45, mid = (L.range[0] + L.range[1]) / 2;
     for (let k = 0; k < pos.count; k++) {
       const u = uv.getX(k), v = uv.getY(k);
@@ -93,7 +93,7 @@ async function loadLocation(id) {
       const p = world(u, v, z); pos.setXYZ(k, p.x, p.y, p.z);
     }
     pos.needsUpdate = true;
-    layers.push({ geo, map, range: L.range, water: meta.water && i < meta.layers.length - 1 && !isSky });
+    layers.push({ geo, map, range: L.range, water: L.water != null ? L.water : (meta.water && i < meta.layers.length - 1 && !isSky) });
   }
   const nearZ = zOf(meta.layers[meta.layers.length - 1].range[0] + 0.15);
   return (LOC[id] = { id, meta, layers, full, nearZ });

@@ -1,0 +1,179 @@
+"""Produce one episode end to end. Every step is skipped when its output already exists,
+so a failed run can simply be run again.
+
+usage: python3 pipeline/produce.py episodes/<id>
+
+Steps: paint missing bank art -> compose scenes -> voice -> plan edit -> render -> finish -> R2 -> status.json
+"""
+import base64, io, json, os, subprocess, sys, time
+import numpy as np
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
+import apis
+
+CFG = json.load(open(os.path.join(ROOT, 'pipeline', 'config.json')))
+BANK = os.path.join(ROOT, 'bank')
+R = os.path.join(ROOT, 'renderer')
+
+STYLE = ('Painted storybook illustration, rich gouache and digital painting texture, soft visible brush strokes, '
+         'warm gold accents against cool teal and indigo shadows, {light}. No text, no lettering, no watermark.')
+TEMPLATE = {
+    'sky': 'Sky only, backdrop for a vertical 9:16 animated short: {p}. Horizon line at {hz}% from the top, nothing below it but soft haze. No land, no buildings, no objects, no people.',
+    'far': '{p} only, isolated on a fully transparent background, placed as it sits in a vertical 9:16 frame with the horizon at {hz}% from the top, camera at {cam}. Nothing else in the image, no sky.',
+    'ground': '{p} only, isolated on a fully transparent background, filling the lower part of a vertical 9:16 frame below a horizon at {hz}% from the top, camera at {cam}. Nothing else in the image, no sky.',
+    'near': '{p} only, foreground framing isolated on a fully transparent background in a vertical 9:16 frame, camera at {cam}. Nothing else in the image, no sky, no background.',
+    'cast': 'Painted storybook character, full body, standing, three-quarter view: {p}. Isolated on a fully transparent background with no ground and no shadow.',
+    'prop': 'Painted storybook prop: {p}. Isolated on a fully transparent background with no surface and no shadow.',
+}
+SIZE = {'sky': '1152x2048', 'far': '1152x2048', 'ground': '1152x2048', 'near': '1152x2048', 'cast': '1152x1536', 'prop': '1152x1152'}
+
+
+def log(*a): print(time.strftime('%H:%M:%S'), *a, flush=True)
+
+
+def run(*cmd, env=None):
+    subprocess.run(cmd, check=True, env={**os.environ, **(env or {})})
+
+
+def save_index(idx): json.dump(idx, open(os.path.join(BANK, 'index.json'), 'w'), indent=1)
+
+
+def ensure_alpha(path):
+    """Cutouts must be transparent. If the painter returned an opaque image, remove the background."""
+    from PIL import Image
+    im = Image.open(path).convert('RGBA')
+    a = np.array(im)[:, :, 3]
+    if (a < 250).mean() < 0.05:
+        from rembg import remove
+        im = remove(im)
+        log('  background removed (painter returned an opaque image)')
+    return im
+
+
+def data_uri(path, max_side=768):
+    from PIL import Image
+    im = Image.open(path).convert('RGB'); im.thumbnail((max_side, max_side))
+    b = io.BytesIO(); im.save(b, 'JPEG', quality=85)
+    return 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()
+
+
+def paint_missing(E):
+    idx = json.load(open(os.path.join(BANK, 'index.json')))
+    idx.setdefault('elements', {})
+    for kind_list, section in (('new_elements', 'elements'), ('new_cast', 'cast'), ('new_props', 'props')):
+        for a in E.get(kind_list, []):
+            if a['id'] in idx[section]: continue
+            kind = a.get('kind') or {'cast': 'cast', 'props': 'prop'}[section]
+            sub = 'elements' if section == 'elements' else section
+            os.makedirs(os.path.join(BANK, sub), exist_ok=True)
+            path = os.path.join(BANK, sub, f"{a['id']}.png")
+            prompt = TEMPLATE[kind].format(p=a['prompt'], hz=int(round(a.get('horizon', 0.5) * 100)), cam=a.get('camera', 'eye level')) + ' ' + \
+                STYLE.format(light=a.get('light', 'soft moonlight with warm lamp accents'))
+            ref = a.get('ref') and idx['elements'].get(a['ref'])
+            log(f'painting {section}/{a["id"]} ({kind})')
+            apis.seedream(prompt, path, size=SIZE[kind], transparent=kind != 'sky',
+                          reference_url=data_uri(os.path.join(BANK, ref['file'])) if ref else None)
+            if kind != 'sky':
+                im = ensure_alpha(path)
+                if kind in ('cast', 'prop'): im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 24 else 0).getbbox())
+                im.save(path)
+            entry = {k: a[k] for k in ('tags', 'time', 'light', 'horizon', 'camera', 'water', 'seat') if k in a}
+            from PIL import Image
+            w, h = Image.open(path).size
+            idx[section][a['id']] = {'file': f'{sub}/{a["id"]}.png', 'kind': kind, 'w': w, 'h': h, **entry}
+            save_index(idx)
+
+
+def compose_scenes(ep, E):
+    for name, spec in E['scenes'].items():
+        out = os.path.join(ep, 'scenes', name)
+        if isinstance(spec, str):          # a whole painted location from the bank (fallback)
+            loc = os.path.join(BANK, 'locations', spec)
+            if not os.path.exists(os.path.join(loc, 'layers.json')):
+                log(f'splitting bank location {spec}')
+                run('python3', os.path.join(R, 'split_auto.py'), os.path.join(loc, 'source.png'), loc)
+            continue
+        if os.path.exists(os.path.join(out, 'layers.json')): continue
+        log(f'composing scene {name}')
+        os.makedirs(out, exist_ok=True)
+        json.dump(spec, open(os.path.join(out, 'scene.json'), 'w'))
+        run('python3', os.path.join(R, 'compose_scene.py'), os.path.join(out, 'scene.json'), out)
+
+
+def voice(ep, E):
+    ad = os.path.join(ep, 'audio'); os.makedirs(ad, exist_ok=True)
+    if os.path.exists(os.path.join(ad, 'words.json')): return
+    log('recording Hex')
+    os.environ['ELEVENLABS_VOICE'] = CFG['elevenlabs_voice']
+    apis.elevenlabs_tts(E['script'], os.path.join(ad, 'raw.mp3'), os.path.join(ad, 'alignment.json'))
+    al = json.load(open(os.path.join(ad, 'alignment.json')))
+    ch, st, en = al['characters'], al['character_start_times_seconds'], al['character_end_times_seconds']
+    words, cur = [], None
+    for c, s, e in zip(ch, st, en):
+        if c.isspace():
+            if cur: words.append(cur); cur = None
+            continue
+        if cur is None: cur = {'w': c, 'start': s, 'end': e}
+        else: cur['w'] += c; cur['end'] = e
+    if cur: words.append(cur)
+    # tighten: long pauses shortened to 0.32 s (Ricks Clips pace), word times remapped
+    sr = 44100
+    pcm = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', os.path.join(ad, 'raw.mp3'), '-ac', '1', '-ar', str(sr), '-f', 's16le', '-'],
+                         capture_output=True, check=True).stdout
+    x = np.frombuffer(pcm, np.int16).astype(np.float32)
+    keep, t_new, segs = [], 0.0, []
+    lead = min(0.12, words[0]['start'])
+    cut_from = words[0]['start'] - lead
+    for i, w in enumerate(words):
+        nxt = words[i + 1]['start'] if i + 1 < len(words) else w['end'] + 0.4
+        gap = nxt - w['end']
+        segs.append((w, i))
+        if gap > 0.36 or i + 1 == len(words):
+            seg_end = w['end'] + min(gap, 0.32) if i + 1 < len(words) else w['end'] + 0.4
+            a, b = int(cut_from * sr), int(min(seg_end, len(x) / sr) * sr)
+            piece = x[a:b].copy(); f = min(220, len(piece) // 4)
+            if f: piece[:f] *= np.linspace(0, 1, f); piece[-f:] *= np.linspace(1, 0, f)
+            for ww, _ in segs:
+                ww['start'] = round(ww['start'] - cut_from + t_new, 3); ww['end'] = round(ww['end'] - cut_from + t_new, 3)
+            keep.append(piece); t_new += len(piece) / sr; segs = []
+            cut_from = nxt - 0.04
+    y = np.concatenate(keep)
+    y = (y / max(1.0, np.abs(y).max() / 30000)).astype(np.int16)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(sr), '-ac', '1', '-i', '-',
+                    '-af', 'loudnorm=I=-15:TP=-1.5:LRA=9', '-ar', '44100', os.path.join(ad, 'voice.wav')], input=y.tobytes(), check=True)
+    json.dump(words, open(os.path.join(ad, 'words.json'), 'w'))
+    log(f'voice {t_new:.1f}s, {len(words)} words')
+
+
+def produce(ep):
+    E = json.load(open(os.path.join(ep, 'episode.json')))
+    sp = os.path.join(ep, 'status.json')
+    st = json.load(open(sp)) if os.path.exists(sp) else {}
+    if st.get('state') in ('ready', 'posted', 'skipped'): log('nothing to do:', st['state']); return
+    st['attempts'] = st.get('attempts', 0) + 1; st['state'] = 'producing'
+    json.dump(st, open(sp, 'w'), indent=1)
+    try:
+        paint_missing(E)
+        compose_scenes(ep, E)
+        voice(ep, E)
+        log('planning the edit'); run('python3', os.path.join(R, 'plan_edit.py'), ep)
+        total = json.load(open(os.path.join(ep, 'timeline.json')))['total']
+        if not os.path.exists(os.path.join(ep, 'ep_frames.mp4')):
+            log('rendering'); run('python3', os.path.join(R, 'render_shot.py'), ep, 'video', f'{total:.3f}', str(CFG.get('motion_blur', 2)),
+                                  env={'PAGE': 'episode.html', 'TAG': 'ep', 'EDIT': os.path.join(ep, 'edit.json')})
+        log('captions and mix'); run('python3', os.path.join(R, 'finish.py'), ep)
+        os.environ.update(R2_ACCOUNT_ID=CFG['r2_account_id'], R2_BUCKET=CFG['r2_bucket'], R2_PUBLIC_BASE=CFG['r2_public_base'])
+        url = apis.r2_upload(os.path.join(ep, 'final.mp4'), f"episodes/{os.path.basename(os.path.normpath(ep))}.mp4")
+        st.update(state='ready', video_url=url, title=E['title'], description=E.get('description', ''), tags=E.get('tags', []),
+                  publish_at=E.get('publish_at'), finished=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()))
+        log('ready:', url)
+    except Exception as e:
+        st['state'] = 'skipped' if st['attempts'] >= 2 else 'failed'; st['error'] = str(e)[:500]
+        json.dump(st, open(sp, 'w'), indent=1)
+        raise
+    json.dump(st, open(sp, 'w'), indent=1)
+
+
+if __name__ == '__main__':
+    produce(sys.argv[1])

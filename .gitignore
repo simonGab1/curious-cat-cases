@@ -1,4 +1,4 @@
-node_modules/
+node_modules
 __pycache__/
 *.pyc
 models/
@@ -13,3 +13,7 @@ episodes/*/*_stills/
 episodes/*/*.mp4
 episodes/*/audio/
 .env
+# local test episodes and per-run derived files
+episodes/_*/
+episodes/*/scenes/
+episodes/*/timeline.json

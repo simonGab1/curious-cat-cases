@@ -12,7 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 
 def serve():
-    h = partial(http.server.SimpleHTTPRequestHandler, directory=HERE)
+    h = partial(http.server.SimpleHTTPRequestHandler, directory=os.path.dirname(HERE))
     h.log_message = lambda *a, **k: None
     srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), h)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
@@ -35,7 +35,7 @@ def main():
         logs = []
         pg.on('console', lambda m: logs.append(m.text))
         pg.on('pageerror', lambda e: logs.append('ERR ' + str(e)))
-        pg.goto(f'http://127.0.0.1:{port}/{page}')
+        pg.goto(f'http://127.0.0.1:{port}/renderer/{page}')
         try:
             pg.wait_for_function('window.ready === true', timeout=20000)
             pg.evaluate('([tl, d]) => window.setup(tl, d)', [tl, opts if page != 'shot.html' else dur])

@@ -141,5 +141,64 @@
     "2:15"
    ]
   }
+ },
+ "elements": {
+  "sky_night_storm_clouds": {
+   "kind": "sky",
+   "file": "elements/sky_night_storm_clouds.png",
+   "tags": [
+    "night",
+    "clouds",
+    "stars",
+    "teal"
+   ],
+   "time": "night",
+   "light": "warm lamp key from upper right, cool moonlit fill",
+   "horizon": 0.485,
+   "camera": "eye level"
+  },
+  "far_lighthouse_island": {
+   "kind": "far",
+   "file": "elements/far_lighthouse_island.png",
+   "tags": [
+    "lighthouse",
+    "island",
+    "rocks",
+    "house"
+   ],
+   "time": "night",
+   "light": "warm lamp key from upper right, cool moonlit fill",
+   "horizon": 0.485,
+   "camera": "eye level"
+  },
+  "ground_night_sea": {
+   "kind": "ground",
+   "file": "elements/ground_night_sea.png",
+   "tags": [
+    "sea",
+    "water",
+    "reflections"
+   ],
+   "water": true,
+   "time": "night",
+   "light": "warm lamp key from upper right, cool moonlit fill",
+   "horizon": 0.485,
+   "camera": "eye level"
+  },
+  "near_wooden_pier_railing": {
+   "kind": "near",
+   "file": "elements/near_wooden_pier_railing.png",
+   "tags": [
+    "pier",
+    "railing",
+    "rope",
+    "deck"
+   ],
+   "seat": true,
+   "time": "night",
+   "light": "warm lamp key from upper right, cool moonlit fill",
+   "horizon": 0.485,
+   "camera": "eye level"
+  }
  }
 }

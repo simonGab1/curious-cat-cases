@@ -11,7 +11,7 @@ Writes to OUTDIR:
 import cv2, json, numpy as np, os, sys
 import onnxruntime as ort
 
-MODEL = '/home/claude/models/depth_anything_v2_vits.onnx'
+MODEL = os.environ.get('DEPTH_MODEL', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'models', 'depth_anything_v2_vits.onnx'))
 SESS = None
 
 
