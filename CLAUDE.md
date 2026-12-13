@@ -71,7 +71,7 @@ Rules that follow from it:
     victims' expense. Hex's dark humour is aimed at the mystery, not the people in it.
   - Write in our own words; facts aren't owned, but other channels' scripts and articles' wording are.
   - Description: one-line summary, then "Sources:" with the sources, then the hashtags.
-  - Episodes 001 and 002 were written as fiction before this rule.
+  - Episodes 001 and 002 were written as fiction before this rule; the owner chose to post them as they are, without a fiction label.
 
 ## Budget and running
 - Total under about $30/month: Seedream ~$7, ElevenLabs Creator $22, GitHub Actions / R2 free tiers.
