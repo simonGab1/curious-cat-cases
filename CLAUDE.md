@@ -84,8 +84,10 @@ Rules that follow from it:
   analyst can tell later whether they helped.
 
 ## Budget and running
-- Total under about $30/month: Seedream ~$7, ElevenLabs Creator $22, GitHub Actions / R2 free tiers.
-- Two episodes a day, posted at 12:00 and 19:00 ET (pending owner confirmation).
+- Total under about $15/month at one a day: Seedream ~$4, ElevenLabs Starter $6 (30k credits, about 25-30
+  episodes), GitHub Actions / R2 free tiers. Two a day needs ElevenLabs Creator ($22).
+- **One episode a day for now** (owner, 2026-12-14), posted at 12:00 ET. Going to two a day (12:00 and 19:00 ET)
+  comes later, once the videos are optimized from the analyst's findings.
 - Keys live only in GitHub Actions secrets: ARK_API_KEY, ELEVENLABS_API_KEY, R2_ACCESS_KEY_ID,
   R2_SECRET_ACCESS_KEY. Never commit or print them.
 - Renders must be resumable (chunked), since the environment can stop mid-job.
