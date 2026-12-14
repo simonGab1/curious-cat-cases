@@ -132,6 +132,57 @@
     "winter"
    ],
    "light": "low pink-gold dawn light from the left"
+  },
+  "mrs_crouch_soap": {
+   "file": "cast/mrs_crouch_soap.png",
+   "kind": "cast",
+   "w": 1020,
+   "h": 1508,
+   "tags": [
+    "woman",
+    "1870s",
+    "farm",
+    "soap kettle"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  "neighbours_tasting": {
+   "file": "cast/neighbours_tasting.png",
+   "kind": "cast",
+   "w": 1124,
+   "h": 1507,
+   "tags": [
+    "men",
+    "farmers",
+    "1870s",
+    "tasting"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  "trapper_fur_hat": {
+   "file": "cast/trapper_fur_hat.png",
+   "kind": "cast",
+   "w": 538,
+   "h": 1341,
+   "tags": [
+    "trapper",
+    "1870s",
+    "fur hat",
+    "backwoods"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  "scientist_victorian": {
+   "file": "cast/scientist_victorian.png",
+   "kind": "cast",
+   "w": 1132,
+   "h": 1491,
+   "tags": [
+    "scientist",
+    "victorian",
+    "microscope"
+   ],
+   "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
   }
  },
  "props": {
@@ -228,6 +279,67 @@
     "1950s"
    ],
    "light": "warm amber lamp light from the upper right, cool blue moonlight through the windows"
+  },
+  "meat_chunks_falling": {
+   "file": "props/meat_chunks_falling.png",
+   "kind": "prop",
+   "w": 970,
+   "h": 841,
+   "tags": [
+    "meat",
+    "falling",
+    "chunks"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  "meat_scattered_ground": {
+   "file": "props/meat_scattered_ground.png",
+   "kind": "prop",
+   "w": 1102,
+   "h": 598,
+   "tags": [
+    "meat",
+    "scattered",
+    "ground"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  "sheep_side": {
+   "file": "props/sheep_side.png",
+   "kind": "prop",
+   "w": 952,
+   "h": 843,
+   "tags": [
+    "sheep",
+    "mutton",
+    "farm animal"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  "deer_side": {
+   "file": "props/deer_side.png",
+   "kind": "prop",
+   "w": 899,
+   "h": 1003,
+   "tags": [
+    "deer",
+    "venison",
+    "animal"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  "nostoc_jelly": {
+   "file": "props/nostoc_jelly.png",
+   "kind": "prop",
+   "w": 1055,
+   "h": 766,
+   "tags": [
+    "nostoc",
+    "bacteria",
+    "jelly",
+    "slide"
+   ],
+   "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
   }
  },
  "elements": {
@@ -411,6 +523,90 @@
    ],
    "time": "day",
    "light": "soft grey daylight from a window on the left, warm desk lamp accents",
+   "camera": "eye level"
+  },
+  "sky_clear_spring_day": {
+   "file": "elements/sky_clear_spring_day.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "day",
+    "clear",
+    "spring",
+    "blue"
+   ],
+   "time": "day",
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "far_kentucky_hills": {
+   "file": "elements/far_kentucky_hills.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "hills",
+    "countryside",
+    "farm",
+    "kentucky",
+    "1870s"
+   ],
+   "time": "day",
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_farmyard_day": {
+   "file": "elements/ground_farmyard_day.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "farmyard",
+    "pasture",
+    "grass",
+    "dirt",
+    "day"
+   ],
+   "time": "day",
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "near_split_rail_fence": {
+   "file": "elements/near_split_rail_fence.png",
+   "kind": "near",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "fence",
+    "wood",
+    "rural",
+    "day"
+   ],
+   "time": "day",
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights",
+   "horizon": 0.5,
+   "camera": "eye level",
+   "seat": true
+  },
+  "room_victorian_lab_day": {
+   "file": "elements/room_victorian_lab_day.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "interior",
+    "laboratory",
+    "victorian",
+    "university",
+    "specimens",
+    "day"
+   ],
+   "time": "day",
+   "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows",
    "camera": "eye level"
   }
  }
