@@ -1,0 +1,617 @@
+{
+ "id": "006-tunguska-event",
+ "test": false,
+ "publish_at": null,
+ "title": "The Explosion That Left No Crater #shorts",
+ "description": "In 1908 something flattened a huge stretch of Siberian forest and left no crater. Here is what scientists think happened at Tunguska.\n\nSources:\nA Cosmic Explosion Over Siberia (NASA Earth Observatory) https://earthobservatory.nasa.gov/images/154488/a-cosmic-explosion-over-siberia\nJune 30, 1908: The Tunguska Event (APS News) https://aps.org/apsnews/2018/06/tunguska-event\nWhat Happened at Tunguska? (Scientific American) https://www.scientificamerican.com/article/what-happened-at-tunguska/\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "true story",
+  "science",
+  "shorts",
+  "curious cat cases",
+  "tunguska",
+  "siberia",
+  "1908",
+  "asteroid",
+  "explosion"
+ ],
+ "keywords": [
+  "1908",
+  "crater",
+  "Siberian",
+  "flash",
+  "blast",
+  "heat",
+  "glowed",
+  "1927",
+  "flat",
+  "antimatter",
+  "space rock",
+  "vaporized"
+ ],
+ "script": "In 1908, something flattened a Siberian forest... and left no crater. June 30th, 1908. Morning. Remote taiga near the Podkamennaya Tunguska River. A light streaks across the sky. A flash. A blast. A farmer about forty miles away was eating breakfast. He reported a wave of heat, and being thrown from his chair. Windows broke hundreds of miles away. For days, night skies glowed over Asia and Europe. Nobody reached the site until 1927, when Leonid Kulik's expedition pushed in. Trees lay flat across hundreds of square kilometres, all pointing away from the centre. At the centre, trunks still stood. Stripped bare. No crater. No big chunk of rock. Nothing. So people proposed theories. Antimatter. A black hole. A crashed alien spacecraft. Wait. The leading explanation is simpler. A space rock, maybe fifty to a hundred metres wide, exploded several miles up. It mostly vaporized. The shock wave did the rest. Asteroid or comet? Scientists still argue. A forest-sized crime scene, and the suspect evaporated. Convenient. Case closed. Hex out.",
+ "sources": [
+  {
+   "title": "A Cosmic Explosion Over Siberia (NASA Earth Observatory)",
+   "url": "https://earthobservatory.nasa.gov/images/154488/a-cosmic-explosion-over-siberia"
+  },
+  {
+   "title": "June 30, 1908: The Tunguska Event (APS News)",
+   "url": "https://aps.org/apsnews/2018/06/tunguska-event"
+  },
+  {
+   "title": "What Happened at Tunguska? (Scientific American)",
+   "url": "https://www.scientificamerican.com/article/what-happened-at-tunguska/"
+  }
+ ],
+ "new_elements": [
+  {
+   "id": "sky_siberia_morning",
+   "kind": "sky",
+   "prompt": "a clear early summer morning sky over the Siberian wilderness, pale gold glow low on the left fading to soft blue and teal above, a few thin high clouds",
+   "tags": [
+    "morning",
+    "summer",
+    "siberia",
+    "clear"
+   ],
+   "time": "dawn",
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "far_taiga_river",
+   "kind": "far",
+   "ref": "sky_siberia_morning",
+   "prompt": "endless distant Siberian taiga of dark pines and larches, a winding river glinting gold between the trees, low hills, all small in the distance sitting on the horizon line",
+   "tags": [
+    "taiga",
+    "forest",
+    "river",
+    "siberia",
+    "hills"
+   ],
+   "time": "dawn",
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_taiga_floor",
+   "kind": "ground",
+   "ref": "sky_siberia_morning",
+   "prompt": "a Siberian taiga clearing with mossy ground, ferns and low shrubs receding to the horizon, a few tall pine and larch trunks on both sides",
+   "tags": [
+    "taiga",
+    "forest floor",
+    "moss",
+    "pines"
+   ],
+   "time": "dawn",
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_flattened_forest",
+   "kind": "ground",
+   "ref": "sky_siberia_morning",
+   "prompt": "a vast stretch of Siberian forest where every tree has been knocked flat, thousands of bare fallen trunks lying in long parallel rows across the ground all the way to the horizon, no fire, eerie and still",
+   "tags": [
+    "forest",
+    "fallen trees",
+    "flattened",
+    "tunguska",
+    "devastation"
+   ],
+   "time": "dawn",
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "near_fallen_log",
+   "kind": "near",
+   "ref": "sky_siberia_morning",
+   "seat": true,
+   "prompt": "a thick old fallen larch log lying across the lower third of the frame edge to edge, its top just below the middle, moss and lichen on the bark",
+   "tags": [
+    "log",
+    "forest",
+    "moss",
+    "seat"
+   ],
+   "time": "dawn",
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "sky_glowing_night",
+   "kind": "sky",
+   "prompt": "a strange bright night sky glowing silvery-white and pale gold from below the horizon, so bright the clouds are lit like dusk, a few faint stars",
+   "tags": [
+    "night",
+    "glow",
+    "bright night",
+    "clouds"
+   ],
+   "time": "night",
+   "light": "soft silvery glow across the whole night sky, cool indigo shadows, faint gold highlights",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "room_log_trading_post",
+   "kind": "ground",
+   "template": "backdrop",
+   "prompt": "the inside of a small 1908 Siberian log trading post: rough log walls, a small square window on the left, a wooden table with a breakfast of bread and a tin mug, a wooden chair, a samovar and shelves of goods",
+   "tags": [
+    "interior",
+    "log cabin",
+    "trading post",
+    "siberia",
+    "1908",
+    "breakfast"
+   ],
+   "time": "dawn",
+   "light": "warm morning light through a small window on the left, cool teal shadows inside the log room",
+   "camera": "eye level"
+  }
+ ],
+ "new_cast": [
+  {
+   "id": "farmer_thrown_1908",
+   "prompt": "a bearded Siberian farmer in a 1908 peasant shirt and boots, being thrown backwards off his wooden chair, arms flung out, hat flying, astonished",
+   "tags": [
+    "farmer",
+    "1908",
+    "siberia",
+    "thrown",
+    "surprised"
+   ],
+   "light": "warm morning light through a small window on the left, cool teal shadows inside the log room"
+  },
+  {
+   "id": "expedition_1927",
+   "prompt": "a small 1920s scientific expedition party of three men in heavy coats, caps and boots, the leader in round glasses pointing ahead, packs, a surveying tripod and a pack horse",
+   "tags": [
+    "expedition",
+    "1927",
+    "scientists",
+    "explorers"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
+  }
+ ],
+ "new_props": [
+  {
+   "id": "fireball_streak",
+   "prompt": "a blazing fireball streaking diagonally down across the sky, bright white-gold head with a long glowing tail of fire and smoke",
+   "tags": [
+    "fireball",
+    "meteor",
+    "streak",
+    "sky"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
+  },
+  {
+   "id": "blast_flash",
+   "prompt": "a huge round burst of blinding white-gold light with radiating rays and a soft expanding ring, on a transparent background",
+   "tags": [
+    "flash",
+    "explosion",
+    "light",
+    "blast"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
+  },
+  {
+   "id": "window_cracking",
+   "prompt": "a small old wooden-framed window with its glass panes cracking and shattering outward, shards flying",
+   "tags": [
+    "window",
+    "glass",
+    "cracking",
+    "shattering"
+   ],
+   "light": "warm morning light through a small window on the left, cool teal shadows inside the log room"
+  },
+  {
+   "id": "bare_trunks_standing",
+   "prompt": "a cluster of tall dead tree trunks still standing upright, all branches and bark stripped off, like burnt telegraph poles",
+   "tags": [
+    "trunks",
+    "dead trees",
+    "stripped",
+    "standing"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
+  },
+  {
+   "id": "antimatter_swirl",
+   "prompt": "a strange swirling orb of glowing violet and gold energy crackling with tiny sparks, science-fiction style",
+   "tags": [
+    "antimatter",
+    "energy",
+    "orb",
+    "theory"
+   ],
+   "light": "soft silvery glow across the whole night sky, cool indigo shadows, faint gold highlights"
+  },
+  {
+   "id": "tiny_black_hole",
+   "prompt": "a small black hole: a perfectly black sphere with a thin glowing gold and teal ring of swirling light bending around it",
+   "tags": [
+    "black hole",
+    "space",
+    "theory"
+   ],
+   "light": "soft silvery glow across the whole night sky, cool indigo shadows, faint gold highlights"
+  },
+  {
+   "id": "crashed_saucer",
+   "prompt": "a retro silver flying saucer crashed nose-first into the ground at an angle, a thin wisp of smoke, slightly comical",
+   "tags": [
+    "ufo",
+    "flying saucer",
+    "crashed",
+    "alien",
+    "theory"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
+  },
+  {
+   "id": "space_rock_burning",
+   "prompt": "a rough craggy space rock plunging through the air, glowing orange at its leading edge, trailing flame and smoke",
+   "tags": [
+    "asteroid",
+    "comet",
+    "space rock",
+    "meteor"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
+  }
+ ],
+ "scenes": {
+  "taiga": {
+   "sky": "sky_siberia_morning",
+   "far": "far_taiga_river",
+   "ground": "ground_taiga_floor"
+  },
+  "wide": {
+   "sky": "sky_siberia_morning",
+   "far": "far_taiga_river"
+  },
+  "flat": {
+   "sky": "sky_siberia_morning",
+   "far": "far_taiga_river",
+   "ground": "ground_flattened_forest"
+  },
+  "log": {
+   "sky": "sky_siberia_morning",
+   "far": "far_taiga_river",
+   "ground": "ground_flattened_forest",
+   "near": "near_fallen_log"
+  },
+  "glow": {
+   "sky": "sky_glowing_night"
+  },
+  "cabin": {
+   "ground": "room_log_trading_post"
+  },
+  "pier": {
+   "sky": "sky_night_storm_clouds",
+   "far": "far_lighthouse_island",
+   "ground": "ground_night_sea",
+   "near": "near_wooden_pier_railing"
+  }
+ },
+ "scenes_light": {
+  "taiga": "dawn",
+  "wide": "dawn",
+  "flat": "dawn",
+  "log": "dawn",
+  "glow": "night",
+  "cabin": "warm",
+  "pier": "night"
+ },
+ "shots": [
+  {
+   "cue": "In 1908, something flattened",
+   "scene": "flat",
+   "move": "push"
+  },
+  {
+   "cue": "June 30th",
+   "scene": "wide",
+   "move": "push"
+  },
+  {
+   "cue": "Remote taiga near the",
+   "scene": "taiga",
+   "move": "pull"
+  },
+  {
+   "cue": "A light streaks across",
+   "scene": "wide",
+   "move": "hold",
+   "prop": {
+    "id": "fireball_streak",
+    "x": 0.25,
+    "y": 0.2,
+    "h": 0.14,
+    "anim": "drift",
+    "walk": [
+     0.3,
+     0.12
+    ]
+   }
+  },
+  {
+   "cue": "A flash",
+   "scene": "insert:taiga",
+   "move": "hold",
+   "prop": {
+    "id": "blast_flash",
+    "anim": "jitter",
+    "size": 0.65
+   },
+   "fx": {
+    "shake": 0.4
+   }
+  },
+  {
+   "cue": "A blast",
+   "scene": "taiga",
+   "move": "pushFast",
+   "fx": {
+    "shake": 0.6,
+    "ramp": true
+   }
+  },
+  {
+   "cue": "A farmer about forty",
+   "scene": "cabin",
+   "move": "push",
+   "cast": [
+    {
+     "id": "farmer_thrown_1908",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "He reported a wave",
+   "scene": "cabin",
+   "move": "hold",
+   "cast": [
+    {
+     "id": "farmer_thrown_1908",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ],
+   "fx": {
+    "shake": 0.35
+   }
+  },
+  {
+   "cue": "and being thrown from",
+   "scene": "cabin",
+   "move": "hold",
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "cast": [
+    {
+     "id": "farmer_thrown_1908",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ],
+   "fx": {
+    "shake": 0.3
+   }
+  },
+  {
+   "cue": "Windows broke hundreds",
+   "scene": "insert:cabin",
+   "move": "push",
+   "prop": {
+    "id": "window_cracking",
+    "anim": "jitter",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "For days, night skies",
+   "scene": "glow",
+   "move": "rise"
+  },
+  {
+   "cue": "Nobody reached the site",
+   "scene": "taiga",
+   "move": "push",
+   "cast": [
+    {
+     "id": "expedition_1927",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.4
+    }
+   ]
+  },
+  {
+   "cue": "when Leonid",
+   "scene": "taiga",
+   "move": "hold",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "cast": [
+    {
+     "id": "expedition_1927",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.4
+    }
+   ]
+  },
+  {
+   "cue": "Trees lay flat across",
+   "scene": "flat",
+   "move": "pull"
+  },
+  {
+   "cue": "all pointing away from",
+   "scene": "flat",
+   "move": "push"
+  },
+  {
+   "cue": "At the centre, trunks",
+   "scene": "flat",
+   "move": "push",
+   "prop": {
+    "id": "bare_trunks_standing",
+    "x": 0.5,
+    "y": 0.62,
+    "h": 0.22
+   }
+  },
+  {
+   "cue": "No crater",
+   "scene": "flat",
+   "move": "hold"
+  },
+  {
+   "cue": "So people proposed theories",
+   "scene": "log",
+   "move": "push",
+   "hex": {
+    "mood": "smug"
+   }
+  },
+  {
+   "cue": "Antimatter",
+   "scene": "insert:glow",
+   "move": "hold",
+   "prop": {
+    "id": "antimatter_swirl",
+    "anim": "jitter",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "A black hole",
+   "scene": "insert:glow",
+   "move": "push",
+   "prop": {
+    "id": "tiny_black_hole",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "A crashed alien spacecraft",
+   "scene": "insert:flat",
+   "move": "push",
+   "prop": {
+    "id": "crashed_saucer",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Wait.",
+   "scene": "log",
+   "move": "pushFast",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "The leading explanation is",
+   "scene": "wide",
+   "move": "push"
+  },
+  {
+   "cue": "A space rock, maybe",
+   "scene": "wide",
+   "move": "hold",
+   "prop": {
+    "id": "space_rock_burning",
+    "x": 0.3,
+    "y": 0.18,
+    "h": 0.12,
+    "anim": "drift",
+    "walk": [
+     0.2,
+     0.15
+    ]
+   }
+  },
+  {
+   "cue": "exploded several miles up",
+   "scene": "insert:taiga",
+   "move": "hold",
+   "prop": {
+    "id": "blast_flash",
+    "anim": "jitter",
+    "size": 0.7
+   },
+   "fx": {
+    "shake": 0.5
+   }
+  },
+  {
+   "cue": "The shock wave did",
+   "scene": "flat",
+   "move": "pull",
+   "fx": {
+    "shake": 0.3,
+    "ramp": true
+   }
+  },
+  {
+   "cue": "Asteroid or comet",
+   "scene": "glow",
+   "move": "hold",
+   "prop": {
+    "id": "space_rock_burning",
+    "x": 0.5,
+    "y": 0.35,
+    "h": 0.14,
+    "anim": "float"
+   }
+  },
+  {
+   "cue": "A forest-sized crime",
+   "scene": "flat",
+   "move": "pull"
+  },
+  {
+   "cue": "Case closed",
+   "scene": "pier",
+   "move": "hold",
+   "hex": {
+    "mood": "smug"
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  }
+ ],
+ "applied_insights": []
+}
