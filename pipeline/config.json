@@ -10,6 +10,6 @@
     "12:00",
     "19:00"
   ],
-  "max_images_per_run": 14,
+  "max_images_per_run": 40,
   "motion_blur": 2
 }
