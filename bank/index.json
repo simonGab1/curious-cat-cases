@@ -340,6 +340,56 @@
     "slide"
    ],
    "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
+  },
+  "vulture_flock": {
+   "file": "props/vulture_flock.png",
+   "kind": "prop",
+   "w": 1120,
+   "h": 1106,
+   "tags": [
+    "vultures",
+    "flock",
+    "birds",
+    "sky"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  "vulture_single": {
+   "file": "props/vulture_single.png",
+   "kind": "prop",
+   "w": 1062,
+   "h": 1048,
+   "tags": [
+    "vulture",
+    "bird"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  "dna_test_tubes": {
+   "file": "props/dna_test_tubes.png",
+   "kind": "prop",
+   "w": 965,
+   "h": 868,
+   "tags": [
+    "dna",
+    "test",
+    "lab",
+    "modern"
+   ],
+   "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
+  },
+  "specimen_jar_meat": {
+   "file": "props/specimen_jar_meat.png",
+   "kind": "prop",
+   "w": 648,
+   "h": 1042,
+   "tags": [
+    "jar",
+    "specimen",
+    "museum",
+    "meat"
+   ],
+   "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
   }
  },
  "elements": {
