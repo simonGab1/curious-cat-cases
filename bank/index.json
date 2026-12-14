@@ -183,6 +183,19 @@
     "microscope"
    ],
    "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
+  },
+  "scientist_headphones": {
+   "file": "cast/scientist_headphones.png",
+   "kind": "cast",
+   "w": 1135,
+   "h": 1506,
+   "tags": [
+    "scientist",
+    "1990s",
+    "headphones",
+    "ocean"
+   ],
+   "light": "cool blue glow of computer screens, warm desk lamp from the right, indigo shadows"
   }
  },
  "props": {
@@ -390,6 +403,108 @@
     "meat"
    ],
    "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
+  },
+  "hydrophone": {
+   "file": "props/hydrophone.png",
+   "kind": "prop",
+   "w": 590,
+   "h": 1088,
+   "tags": [
+    "hydrophone",
+    "microphone",
+    "underwater",
+    "cable"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles"
+  },
+  "sound_wave_glow": {
+   "file": "props/sound_wave_glow.png",
+   "kind": "prop",
+   "w": 1009,
+   "h": 997,
+   "tags": [
+    "sound",
+    "wave",
+    "glow",
+    "pulse"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles"
+  },
+  "undersea_volcano": {
+   "file": "props/undersea_volcano.png",
+   "kind": "prop",
+   "w": 1031,
+   "h": 934,
+   "tags": [
+    "volcano",
+    "undersea",
+    "vent"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles"
+  },
+  "blue_whale": {
+   "file": "props/blue_whale.png",
+   "kind": "prop",
+   "w": 1084,
+   "h": 745,
+   "tags": [
+    "whale",
+    "blue whale",
+    "animal",
+    "ocean"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles"
+  },
+  "submarine_dark": {
+   "file": "props/submarine_dark.png",
+   "kind": "prop",
+   "w": 1146,
+   "h": 374,
+   "tags": [
+    "submarine",
+    "military",
+    "ship"
+   ],
+   "light": "warm lamp key from upper right, cool moonlit fill"
+  },
+  "giant_squid": {
+   "file": "props/giant_squid.png",
+   "kind": "prop",
+   "w": 1093,
+   "h": 1036,
+   "tags": [
+    "squid",
+    "giant squid",
+    "monster",
+    "deep sea"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles"
+  },
+  "research_ship_polar": {
+   "file": "props/research_ship_polar.png",
+   "kind": "prop",
+   "w": 965,
+   "h": 442,
+   "tags": [
+    "ship",
+    "research",
+    "polar",
+    "vessel"
+   ],
+   "light": "low cold polar sun from the left with a pale gold rim, deep blue-teal shadows on the ice"
+  },
+  "iceberg_chunk": {
+   "file": "props/iceberg_chunk.png",
+   "kind": "prop",
+   "w": 1108,
+   "h": 963,
+   "tags": [
+    "iceberg",
+    "ice",
+    "glacier",
+    "cracking"
+   ],
+   "light": "low cold polar sun from the left with a pale gold rim, deep blue-teal shadows on the ice"
   }
  },
  "elements": {
@@ -658,6 +773,87 @@
    "time": "day",
    "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows",
    "camera": "eye level"
+  },
+  "sky_deep_ocean": {
+   "file": "elements/sky_deep_ocean.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "underwater",
+    "ocean",
+    "deep",
+    "pacific"
+   ],
+   "time": "night",
+   "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles",
+   "camera": "eye level"
+  },
+  "room_ocean_lab_1990s": {
+   "file": "elements/room_ocean_lab_1990s.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "interior",
+    "lab",
+    "1990s",
+    "computers",
+    "ocean",
+    "night"
+   ],
+   "time": "night",
+   "light": "cool blue glow of computer screens, warm desk lamp from the right, indigo shadows",
+   "camera": "eye level"
+  },
+  "sky_polar_low_sun": {
+   "file": "elements/sky_polar_low_sun.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "polar",
+    "antarctic",
+    "low sun",
+    "clear"
+   ],
+   "time": "dusk",
+   "light": "low cold polar sun from the left with a pale gold rim, deep blue-teal shadows on the ice",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "far_antarctic_ice_shelf": {
+   "file": "elements/far_antarctic_ice_shelf.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "antarctica",
+    "glacier",
+    "ice shelf",
+    "cliff"
+   ],
+   "time": "dusk",
+   "light": "low cold polar sun from the left with a pale gold rim, deep blue-teal shadows on the ice",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_polar_sea": {
+   "file": "elements/ground_polar_sea.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "sea",
+    "polar",
+    "ice floes",
+    "water"
+   ],
+   "time": "dusk",
+   "light": "low cold polar sun from the left with a pale gold rim, deep blue-teal shadows on the ice",
+   "horizon": 0.5,
+   "camera": "eye level",
+   "water": true
   }
  }
 }

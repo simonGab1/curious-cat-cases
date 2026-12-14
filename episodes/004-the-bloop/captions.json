@@ -1,0 +1,779 @@
+[
+ {
+  "start": 0.058,
+  "end": 0.511,
+  "text": "The year",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 0.511,
+  "end": 2.45,
+  "text": "is 1997",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 2.45,
+  "end": 3.1,
+  "text": "Underwater",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.1,
+  "end": 3.762,
+  "text": "microphones",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.762,
+  "end": 3.982,
+  "text": "in the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.982,
+  "end": 4.656,
+  "text": "Pacific",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 4.656,
+  "end": 4.899,
+  "text": "pick",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 4.899,
+  "end": 5.12,
+  "text": "up a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 5.12,
+  "end": 5.457,
+  "text": "sound",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 5.457,
+  "end": 6.409,
+  "text": "so loud",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.409,
+  "end": 6.664,
+  "text": "that",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.664,
+  "end": 7.268,
+  "text": "sensors",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 7.268,
+  "end": 7.454,
+  "text": "more",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 7.454,
+  "end": 7.674,
+  "text": "than",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 7.674,
+  "end": 8.568,
+  "text": "two thousand",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 8.568,
+  "end": 8.94,
+  "text": "miles",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 8.94,
+  "end": 9.462,
+  "text": "apart",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.462,
+  "end": 10.124,
+  "text": "all hear",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.124,
+  "end": 10.635,
+  "text": "it",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.635,
+  "end": 11.447,
+  "text": "The scientists",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.447,
+  "end": 11.61,
+  "text": "were",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.61,
+  "end": 12.051,
+  "text": "listening",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.051,
+  "end": 12.817,
+  "text": "for undersea",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.817,
+  "end": 13.978,
+  "text": "volcanoes",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 13.978,
+  "end": 14.675,
+  "text": "Instead",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.675,
+  "end": 14.919,
+  "text": "they",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.919,
+  "end": 15.685,
+  "text": "got this",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 15.685,
+  "end": 16.115,
+  "text": "Sped",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 16.115,
+  "end": 17.183,
+  "text": "up sixteen",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.183,
+  "end": 17.845,
+  "text": "times",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.845,
+  "end": 18.657,
+  "text": "so human",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.657,
+  "end": 19.029,
+  "text": "ears",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.029,
+  "end": 19.516,
+  "text": "can hear",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.516,
+  "end": 19.807,
+  "text": "it",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.807,
+  "end": 20.945,
+  "text": "it goes",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 20.945,
+  "end": 21.909,
+  "text": "bloop",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 21.909,
+  "end": 22.269,
+  "text": "It was",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 22.269,
+  "end": 23.139,
+  "text": "ultra-low",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 23.139,
+  "end": 23.755,
+  "text": "it rose",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 23.755,
+  "end": 23.975,
+  "text": "over",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 23.975,
+  "end": 24.208,
+  "text": "about",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.208,
+  "end": 24.742,
+  "text": "a minute",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.742,
+  "end": 24.997,
+  "text": "and it",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.997,
+  "end": 25.45,
+  "text": "was far",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 25.45,
+  "end": 25.879,
+  "text": "louder",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 25.879,
+  "end": 26.1,
+  "text": "than",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 26.1,
+  "end": 26.831,
+  "text": "any animal",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 26.831,
+  "end": 27.284,
+  "text": "anyone",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 27.284,
+  "end": 28.039,
+  "text": "knew",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.039,
+  "end": 28.41,
+  "text": "So the",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 28.41,
+  "end": 28.875,
+  "text": "theories",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 28.875,
+  "end": 29.281,
+  "text": "rolled",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 29.281,
+  "end": 29.78,
+  "text": "in",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 29.78,
+  "end": 30.245,
+  "text": "Secret",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 30.245,
+  "end": 30.639,
+  "text": "military",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 30.639,
+  "end": 31.591,
+  "text": "exercises",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 31.591,
+  "end": 31.94,
+  "text": "Ship",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 31.94,
+  "end": 32.741,
+  "text": "engines",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 32.741,
+  "end": 33.275,
+  "text": "Giant",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 33.275,
+  "end": 34.03,
+  "text": "squid",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 34.03,
+  "end": 34.448,
+  "text": "Something",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 34.448,
+  "end": 34.691,
+  "text": "in the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 34.691,
+  "end": 35.063,
+  "text": "deep",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 35.063,
+  "end": 35.365,
+  "text": "bigger",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 35.365,
+  "end": 35.539,
+  "text": "than",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 35.539,
+  "end": 36.561,
+  "text": "any whale",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 36.561,
+  "end": 37.315,
+  "text": "Wait",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 37.315,
+  "end": 38.198,
+  "text": "The scientists",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.198,
+  "end": 38.569,
+  "text": "moved",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.569,
+  "end": 38.766,
+  "text": "their",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.766,
+  "end": 39.417,
+  "text": "microphones",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 39.417,
+  "end": 39.974,
+  "text": "closer",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 39.974,
+  "end": 41.1,
+  "text": "to Antarctica",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 41.1,
+  "end": 41.425,
+  "text": "And they",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 41.425,
+  "end": 41.82,
+  "text": "started",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 41.82,
+  "end": 42.168,
+  "text": "hearing",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 42.168,
+  "end": 42.679,
+  "text": "sounds",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 42.679,
+  "end": 42.958,
+  "text": "just",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 42.958,
+  "end": 43.236,
+  "text": "like",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 43.236,
+  "end": 43.492,
+  "text": "it",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 43.492,
+  "end": 43.944,
+  "text": "over",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 43.944,
+  "end": 44.78,
+  "text": "and over",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 44.78,
+  "end": 46.243,
+  "text": "In 2005",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 46.243,
+  "end": 46.464,
+  "text": "they",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 46.464,
+  "end": 46.835,
+  "text": "had their",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 46.835,
+  "end": 47.694,
+  "text": "answer",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.694,
+  "end": 48.623,
+  "text": "The Bloop",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 48.623,
+  "end": 49.041,
+  "text": "was an",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 49.041,
+  "end": 49.993,
+  "text": "icequake",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 49.993,
+  "end": 51.073,
+  "text": "an iceberg",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 51.073,
+  "end": 51.607,
+  "text": "cracking",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 51.607,
+  "end": 52.222,
+  "text": "and breaking",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 52.222,
+  "end": 52.686,
+  "text": "away",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 52.686,
+  "end": 52.895,
+  "text": "from",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 52.895,
+  "end": 53.882,
+  "text": "an Antarctic",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 53.882,
+  "end": 54.985,
+  "text": "glacier",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 54.985,
+  "end": 55.949,
+  "text": "No monster",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 55.949,
+  "end": 56.204,
+  "text": "Just",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 56.204,
+  "end": 56.715,
+  "text": "a chunk",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 56.715,
+  "end": 57.679,
+  "text": "of Antarctica",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 57.679,
+  "end": 58.155,
+  "text": "snapping",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 58.155,
+  "end": 58.712,
+  "text": "off",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 58.712,
+  "end": 59.072,
+  "text": "loud",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 59.072,
+  "end": 59.351,
+  "text": "enough",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 59.351,
+  "end": 59.594,
+  "text": "to be",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 59.594,
+  "end": 59.919,
+  "text": "heard",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 59.919,
+  "end": 60.221,
+  "text": "across",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 60.221,
+  "end": 61.139,
+  "text": "an ocean",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 61.139,
+  "end": 61.522,
+  "text": "Case",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 61.522,
+  "end": 62.392,
+  "text": "closed",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 62.392,
+  "end": 63.721,
+  "text": "Hex out",
+  "y": 0.366,
+  "gold": false
+ }
+]
