@@ -1,0 +1,652 @@
+{
+ "id": "007-voynich-manuscript",
+ "test": false,
+ "publish_at": null,
+ "title": "The Book Nobody Can Read #shorts",
+ "description": "A 600-year-old book in a script nobody can read: the Voynich manuscript has beaten every codebreaker since 1912, and it's still unsolved.\n\nSources:\nVoynich Manuscript (Beinecke Rare Book & Manuscript Library, Yale) https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript\nMysterious Voynich manuscript reborn in facsimile edition (Yale News, 2016) https://news.yale.edu/2016/10/31/mysterious-voynich-manuscript-reborn-facsimile-edition\nDeciphering a mysterious manuscript (Yale News, 2025) https://news.yale.edu/2025/02/21/deciphering-mysterious-manuscript\nExperts determine age of book 'nobody can read' (ScienceDaily / University of Arizona, 2011) https://www.sciencedaily.com/releases/2011/02/110210153016.htm\nThe Voynich Manuscript mystery (History.com) https://www.history.com/articles/voynich-manuscript-mystery\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "unsolved",
+  "true story",
+  "history",
+  "shorts",
+  "curious cat cases",
+  "voynich manuscript",
+  "codebreaking",
+  "medieval",
+  "yale"
+ ],
+ "keywords": [
+  "six hundred",
+  "1912",
+  "Voynich",
+  "Yale",
+  "plants",
+  "Purple",
+  "hoax",
+  "cipher",
+  "2011",
+  "1400s",
+  "five",
+  "unsolved"
+ ],
+ "script": "This book is about six hundred years old, and nobody alive can read a single word of it. In 1912, book dealer Wilfrid Voynich bought it from Jesuits near Rome. It sleeps in a vault at Yale's Beinecke Library. Two hundred thirty-four pages. Plants that look almost familiar. Almost. Star charts. Women in strange baths. And every line is written in a script found nowhere else. Voynich spent the rest of his life on it. He died without reading a word. Then came William and Elizebeth Friedman, who cracked Japan's Purple code in World War Two. Decades of work. Nothing. Theories? A clever medieval hoax. A cipher. An invented language. An alien's field notebook. Wait. In 2011, the University of Arizona carbon dated the parchment to the early 1400s. No modern forger. And the handwriting shows five different scribes. Best guess, only a guess: real writing with real word patterns, made by a team, in a language or code nobody has cracked. Still unsolved. Five people. One secret. Six centuries. Most humans can't keep one through brunch. Case closed. Hex out.",
+ "sources": [
+  {
+   "title": "Voynich Manuscript (Beinecke Rare Book & Manuscript Library, Yale)",
+   "url": "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript"
+  },
+  {
+   "title": "Mysterious Voynich manuscript reborn in facsimile edition (Yale News, 2016)",
+   "url": "https://news.yale.edu/2016/10/31/mysterious-voynich-manuscript-reborn-facsimile-edition"
+  },
+  {
+   "title": "Deciphering a mysterious manuscript (Yale News, 2025)",
+   "url": "https://news.yale.edu/2025/02/21/deciphering-mysterious-manuscript"
+  },
+  {
+   "title": "Experts determine age of book 'nobody can read' (ScienceDaily / University of Arizona, 2011)",
+   "url": "https://www.sciencedaily.com/releases/2011/02/110210153016.htm"
+  },
+  {
+   "title": "The Voynich Manuscript mystery (History.com)",
+   "url": "https://www.history.com/articles/voynich-manuscript-mystery"
+  }
+ ],
+ "new_elements": [
+  {
+   "id": "room_rare_book_vault",
+   "kind": "ground",
+   "template": "backdrop",
+   "prompt": "a hushed rare-book library vault at night: tall shelves of old leather-bound books along the back walls, a single glass display case on a dark wooden table in the middle, a brass reading lamp glowing",
+   "tags": [
+    "interior",
+    "library",
+    "vault",
+    "rare books",
+    "night"
+   ],
+   "time": "night",
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents",
+   "camera": "eye level"
+  },
+  {
+   "id": "room_dealer_study_1912",
+   "kind": "ground",
+   "template": "backdrop",
+   "prompt": "a cluttered 1912 antiquarian book dealer's study in the evening: bookshelves to the ceiling, stacks of old volumes, a large desk with a green-shaded lamp, a magnifying glass and papers, a window at dusk on the right",
+   "tags": [
+    "interior",
+    "study",
+    "1912",
+    "books",
+    "desk"
+   ],
+   "time": "dusk",
+   "light": "warm green-shaded desk lamp light from the right, cool teal shadows, gold accents",
+   "camera": "eye level"
+  },
+  {
+   "id": "room_codebreakers_office_1940s",
+   "kind": "ground",
+   "template": "backdrop",
+   "prompt": "a 1940s government codebreakers' office: wooden desks covered in papers and charts of letters, a chalkboard full of letter grids, filing cabinets, a big window with blinds, a desk lamp",
+   "tags": [
+    "interior",
+    "office",
+    "1940s",
+    "codebreaking",
+    "desk"
+   ],
+   "time": "night",
+   "light": "warm green-shaded desk lamp light from the right, cool teal shadows, gold accents",
+   "camera": "eye level"
+  },
+  {
+   "id": "room_dating_lab_modern",
+   "kind": "ground",
+   "template": "backdrop",
+   "prompt": "a modern university science laboratory: white benches, glass vials, sample trays, a large instrument with glowing screens, clean and bright",
+   "tags": [
+    "interior",
+    "lab",
+    "modern",
+    "science",
+    "carbon dating"
+   ],
+   "time": "day",
+   "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents",
+   "camera": "eye level"
+  },
+  {
+   "id": "sky_italian_dusk",
+   "kind": "sky",
+   "prompt": "a warm Italian dusk sky, gold glow low on the right fading to soft teal and indigo above, a few long thin clouds",
+   "tags": [
+    "dusk",
+    "italy",
+    "warm",
+    "clouds"
+   ],
+   "time": "dusk",
+   "light": "warm low dusk sun from the right, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "far_italian_villa_hills",
+   "kind": "far",
+   "ref": "sky_italian_dusk",
+   "prompt": "distant rolling Italian hills near Rome with dark cypress trees and a large old stone villa with a bell tower, all small in the distance sitting on the horizon line",
+   "tags": [
+    "italy",
+    "villa",
+    "hills",
+    "cypress",
+    "rome"
+   ],
+   "time": "dusk",
+   "light": "warm low dusk sun from the right, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_cypress_garden",
+   "kind": "ground",
+   "ref": "sky_italian_dusk",
+   "prompt": "a gravel garden path between low clipped hedges and terracotta pots, receding to the horizon at dusk",
+   "tags": [
+    "garden",
+    "path",
+    "italy",
+    "gravel"
+   ],
+   "time": "dusk",
+   "light": "warm low dusk sun from the right, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  }
+ ],
+ "new_cast": [
+  {
+   "id": "book_dealer_1912",
+   "prompt": "a book dealer in 1912 clothes: dark suit, waistcoat, high collar and a neat moustache, holding an old open manuscript and peering at it intently",
+   "tags": [
+    "man",
+    "1912",
+    "book dealer",
+    "manuscript"
+   ],
+   "light": "warm green-shaded desk lamp light from the right, cool teal shadows, gold accents"
+  },
+  {
+   "id": "codebreaker_couple_1940s",
+   "prompt": "a 1940s codebreaker couple at work: a man in a suit and round glasses and a woman with short wavy hair in a tailored dress, both leaning over papers covered in letter grids, frowning in concentration",
+   "tags": [
+    "codebreakers",
+    "1940s",
+    "couple",
+    "papers"
+   ],
+   "light": "warm green-shaded desk lamp light from the right, cool teal shadows, gold accents"
+  },
+  {
+   "id": "lab_scientist_modern",
+   "prompt": "a modern lab scientist in a white coat and safety glasses holding up a small glass vial with a tiny sliver of parchment inside",
+   "tags": [
+    "scientist",
+    "modern",
+    "lab",
+    "vial"
+   ],
+   "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
+  }
+ ],
+ "new_props": [
+  {
+   "id": "strange_book_open",
+   "prompt": "an old open handwritten parchment book with faded painted plant drawings and lines of flowing unknown looping script that is not any real alphabet, worn brown leather edges",
+   "tags": [
+    "book",
+    "manuscript",
+    "parchment",
+    "open",
+    "unknown script"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  {
+   "id": "plant_page",
+   "prompt": "a single old parchment page with a hand-painted drawing of a strange made-up plant with odd roots and leaves, in faded green and brown ink, a few lines of unreadable looping script",
+   "tags": [
+    "page",
+    "plant",
+    "drawing",
+    "manuscript"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  {
+   "id": "star_chart_page",
+   "prompt": "a single old parchment page with a hand-painted circular star chart, rings of little stars and a sun face in the centre, faded blue and gold ink",
+   "tags": [
+    "page",
+    "star chart",
+    "astronomy",
+    "manuscript"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  {
+   "id": "baths_page",
+   "prompt": "a single old parchment page with a faded hand-painted drawing of tiny stylised figures in long robes standing in green pools connected by curling pipes, whimsical and modest",
+   "tags": [
+    "page",
+    "baths",
+    "pools",
+    "manuscript"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  {
+   "id": "cipher_wheel",
+   "prompt": "an antique brass cipher wheel: two concentric rotating discs with rings of letters, slightly worn",
+   "tags": [
+    "cipher",
+    "code",
+    "brass",
+    "wheel"
+   ],
+   "light": "warm green-shaded desk lamp light from the right, cool teal shadows, gold accents"
+  },
+  {
+   "id": "hoax_mask",
+   "prompt": "a theatrical half mask on a stick, gold and dark teal, a sly smiling expression",
+   "tags": [
+    "mask",
+    "hoax",
+    "trick"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  {
+   "id": "quill_inkpot",
+   "prompt": "a feather quill standing in a small glass inkpot, a few drops of ink beside it",
+   "tags": [
+    "quill",
+    "ink",
+    "writing"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  {
+   "id": "tiny_alien_saucer",
+   "prompt": "a tiny retro silver flying saucer hovering, with a little round green alien peering out of its glass dome, comical",
+   "tags": [
+    "alien",
+    "ufo",
+    "saucer",
+    "theory"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  {
+   "id": "five_quills",
+   "prompt": "five different feather quills fanned out side by side, each a different colour and length",
+   "tags": [
+    "quills",
+    "five",
+    "scribes",
+    "writing"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  {
+   "id": "parchment_sample",
+   "prompt": "a tiny sliver of old brown parchment in a small glass petri dish, with tweezers beside it",
+   "tags": [
+    "parchment",
+    "sample",
+    "lab",
+    "dish"
+   ],
+   "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
+  }
+ ],
+ "scenes": {
+  "vault": {
+   "ground": "room_rare_book_vault"
+  },
+  "study": {
+   "ground": "room_dealer_study_1912"
+  },
+  "office": {
+   "ground": "room_codebreakers_office_1940s"
+  },
+  "lab": {
+   "ground": "room_dating_lab_modern"
+  },
+  "italy": {
+   "sky": "sky_italian_dusk",
+   "far": "far_italian_villa_hills",
+   "ground": "ground_cypress_garden"
+  },
+  "pier": {
+   "sky": "sky_night_storm_clouds",
+   "far": "far_lighthouse_island",
+   "ground": "ground_night_sea",
+   "near": "near_wooden_pier_railing"
+  }
+ },
+ "scenes_light": {
+  "vault": "night",
+  "study": "warm",
+  "office": "warm",
+  "lab": "day",
+  "italy": "dusk",
+  "pier": "night"
+ },
+ "shots": [
+  {
+   "cue": "This book is about",
+   "scene": "vault",
+   "move": "push",
+   "prop": {
+    "id": "strange_book_open",
+    "x": 0.5,
+    "y": 0.62,
+    "h": 0.14
+   }
+  },
+  {
+   "cue": "and nobody alive can",
+   "scene": "insert:vault",
+   "move": "hold",
+   "prop": {
+    "id": "strange_book_open",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "In 1912, book dealer",
+   "scene": "study",
+   "move": "push",
+   "cast": [
+    {
+     "id": "book_dealer_1912",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "bought it from Jesuits",
+   "scene": "italy",
+   "move": "pull"
+  },
+  {
+   "cue": "It sleeps in a",
+   "scene": "vault",
+   "move": "push"
+  },
+  {
+   "cue": "Two hundred thirty-four pages",
+   "scene": "insert:vault",
+   "move": "pull",
+   "prop": {
+    "id": "strange_book_open",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Plants that look almost",
+   "scene": "insert:vault",
+   "move": "push",
+   "prop": {
+    "id": "plant_page",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Star charts",
+   "scene": "insert:vault",
+   "move": "hold",
+   "prop": {
+    "id": "star_chart_page",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Women in strange baths",
+   "scene": "insert:vault",
+   "move": "push",
+   "prop": {
+    "id": "baths_page",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "And every line is",
+   "scene": "insert:vault",
+   "move": "hold",
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "strange_book_open",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "Voynich spent the rest",
+   "scene": "study",
+   "move": "push",
+   "cast": [
+    {
+     "id": "book_dealer_1912",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "Then came William and",
+   "scene": "office",
+   "move": "push",
+   "cast": [
+    {
+     "id": "codebreaker_couple_1940s",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "who cracked",
+   "scene": "insert:office",
+   "move": "push",
+   "prop": {
+    "id": "cipher_wheel",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "Decades of work",
+   "scene": "office",
+   "move": "hold",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "cast": [
+    {
+     "id": "codebreaker_couple_1940s",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "Nothing",
+   "scene": "office",
+   "move": "pull"
+  },
+  {
+   "cue": "Theories",
+   "scene": "pier",
+   "move": "push",
+   "hex": {
+    "mood": "smug"
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  },
+  {
+   "cue": "A clever medieval hoax",
+   "scene": "insert:vault",
+   "move": "hold",
+   "prop": {
+    "id": "hoax_mask",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "A cipher",
+   "scene": "insert:office",
+   "move": "push",
+   "prop": {
+    "id": "cipher_wheel",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "An invented language",
+   "scene": "insert:vault",
+   "move": "push",
+   "prop": {
+    "id": "quill_inkpot",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "An alien's",
+   "scene": "insert:vault",
+   "move": "hold",
+   "prop": {
+    "id": "tiny_alien_saucer",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "Wait.",
+   "scene": "pier",
+   "move": "pushFast",
+   "hex": {
+    "mood": "wide"
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  },
+  {
+   "cue": "In 2011, the University",
+   "scene": "lab",
+   "move": "push",
+   "cast": [
+    {
+     "id": "lab_scientist_modern",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "carbon dated the parchment",
+   "scene": "insert:lab",
+   "move": "push",
+   "prop": {
+    "id": "parchment_sample",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "No modern forger",
+   "scene": "lab",
+   "move": "pull"
+  },
+  {
+   "cue": "And the handwriting shows",
+   "scene": "insert:vault",
+   "move": "push",
+   "prop": {
+    "id": "five_quills",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Best guess, only a",
+   "scene": "vault",
+   "move": "push",
+   "prop": {
+    "id": "strange_book_open",
+    "x": 0.5,
+    "y": 0.62,
+    "h": 0.14
+   }
+  },
+  {
+   "cue": "Still unsolved",
+   "scene": "vault",
+   "move": "pull"
+  },
+  {
+   "cue": "Five people",
+   "scene": "insert:vault",
+   "move": "hold",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "five_quills",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Case closed",
+   "scene": "pier",
+   "move": "hold",
+   "hex": {
+    "mood": "smug"
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  }
+ ],
+ "applied_insights": []
+}
