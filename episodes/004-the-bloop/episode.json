@@ -1,0 +1,590 @@
+{
+ "id": "004-the-bloop",
+ "test": false,
+ "publish_at": null,
+ "title": "The Sound From the Bottom of the World #shorts",
+ "description": "In 1997, ocean microphones caught a sound louder than any known animal. Hex reveals what really made the Bloop.\n\nSources:\nNOAA Ocean Service: what was the Bloop? https://oceanservice.noaa.gov/facts/bloop.html\nNOAA PMEL Acoustics: icequakes (Bloop) https://pmel.noaa.gov/acoustics/sounds/bloop.html\nPopular Science: the sea monster goes bloop https://www.popsci.com/environment/sea-monster-bloop-sound/\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "solved",
+  "true story",
+  "ocean",
+  "shorts",
+  "curious cat cases",
+  "bloop",
+  "noaa",
+  "antarctica",
+  "sea monster"
+ ],
+ "keywords": [
+  "1997",
+  "sound",
+  "volcanoes",
+  "bloop",
+  "louder",
+  "military",
+  "engines",
+  "squid",
+  "whale",
+  "Antarctica",
+  "icequake",
+  "iceberg"
+ ],
+ "script": "The year is 1997. Underwater microphones in the Pacific pick up a sound so loud that sensors more than two thousand miles apart all hear it. The scientists were listening for undersea volcanoes. Instead, they got this. Sped up sixteen times so human ears can hear it, it goes\u2026 bloop. It was ultra-low, it rose over about a minute, and it was far louder than any animal anyone knew. So the theories rolled in. Secret military exercises. Ship engines. Giant squid. Something in the deep bigger than any whale. Wait. The scientists moved their microphones closer to Antarctica. And they started hearing sounds just like it, over and over. In 2005, they had their answer. The Bloop was an icequake: an iceberg cracking and breaking away from an Antarctic glacier. No monster. Just a chunk of Antarctica snapping off, loud enough to be heard across an ocean. Case closed. Hex out.",
+ "sources": [
+  {
+   "title": "NOAA Ocean Service: what was the Bloop?",
+   "url": "https://oceanservice.noaa.gov/facts/bloop.html"
+  },
+  {
+   "title": "NOAA PMEL Acoustics: icequakes (Bloop)",
+   "url": "https://pmel.noaa.gov/acoustics/sounds/bloop.html"
+  },
+  {
+   "title": "Popular Science: the sea monster goes bloop",
+   "url": "https://www.popsci.com/environment/sea-monster-bloop-sound/"
+  }
+ ],
+ "new_elements": [
+  {
+   "id": "sky_deep_ocean",
+   "kind": "sky",
+   "template": "backdrop",
+   "prompt": "deep in the open Pacific Ocean, dark blue water fading to near-black below, faint rays of light from far above, drifting specks, no sea floor visible",
+   "tags": [
+    "underwater",
+    "ocean",
+    "deep",
+    "pacific"
+   ],
+   "time": "night",
+   "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles",
+   "camera": "eye level"
+  },
+  {
+   "id": "room_ocean_lab_1990s",
+   "kind": "ground",
+   "template": "backdrop",
+   "prompt": "a cramped 1990s ocean acoustics lab at night: beige computer monitors glowing with abstract wavy sound graphs, a reel of cable, headphones on a hook, a window showing dark harbour water",
+   "tags": [
+    "interior",
+    "lab",
+    "1990s",
+    "computers",
+    "ocean",
+    "night"
+   ],
+   "time": "night",
+   "light": "cool blue glow of computer screens, warm desk lamp from the right, indigo shadows",
+   "camera": "eye level"
+  },
+  {
+   "id": "sky_polar_low_sun",
+   "kind": "sky",
+   "prompt": "a cold polar sky with a low sun just above the horizon on the left, pale gold glow fading to icy teal and deep blue above, a few thin high clouds",
+   "tags": [
+    "polar",
+    "antarctic",
+    "low sun",
+    "clear"
+   ],
+   "time": "dusk",
+   "light": "low cold polar sun from the left with a pale gold rim, deep blue-teal shadows on the ice",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "far_antarctic_ice_shelf",
+   "kind": "far",
+   "ref": "sky_polar_low_sun",
+   "prompt": "the long tall white cliff of an Antarctic glacier ice shelf meeting the sea in the distance, blue crevasses in its face, sitting on the horizon line",
+   "tags": [
+    "antarctica",
+    "glacier",
+    "ice shelf",
+    "cliff"
+   ],
+   "time": "dusk",
+   "light": "low cold polar sun from the left with a pale gold rim, deep blue-teal shadows on the ice",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_polar_sea",
+   "kind": "ground",
+   "ref": "sky_polar_low_sun",
+   "water": true,
+   "prompt": "a calm dark polar sea with small scattered ice floes, reflecting the low gold sun, receding to the horizon",
+   "tags": [
+    "sea",
+    "polar",
+    "ice floes",
+    "water"
+   ],
+   "time": "dusk",
+   "light": "low cold polar sun from the left with a pale gold rim, deep blue-teal shadows on the ice",
+   "horizon": 0.5,
+   "camera": "eye level"
+  }
+ ],
+ "new_cast": [
+  {
+   "id": "scientist_headphones",
+   "prompt": "a 1990s ocean scientist in a fleece jacket and glasses, wearing big headphones, leaning toward a monitor with an astonished expression",
+   "tags": [
+    "scientist",
+    "1990s",
+    "headphones",
+    "ocean"
+   ],
+   "light": "cool blue glow of computer screens, warm desk lamp from the right, indigo shadows"
+  }
+ ],
+ "new_props": [
+  {
+   "id": "hydrophone",
+   "prompt": "an underwater microphone (hydrophone): a sturdy metal cylinder with a cage around its sensor, hanging from a cable",
+   "tags": [
+    "hydrophone",
+    "microphone",
+    "underwater",
+    "cable"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles"
+  },
+  {
+   "id": "sound_wave_glow",
+   "prompt": "a glowing golden ring-shaped ripple of sound spreading through water, soft luminous rings like a pulse, on a transparent background",
+   "tags": [
+    "sound",
+    "wave",
+    "glow",
+    "pulse"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles"
+  },
+  {
+   "id": "undersea_volcano",
+   "prompt": "an undersea volcanic vent on a rocky mound, a soft orange glow and plume of dark smoke rising",
+   "tags": [
+    "volcano",
+    "undersea",
+    "vent"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles"
+  },
+  {
+   "id": "blue_whale",
+   "prompt": "a huge blue whale swimming, seen side-on, facing right",
+   "tags": [
+    "whale",
+    "blue whale",
+    "animal",
+    "ocean"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles"
+  },
+  {
+   "id": "submarine_dark",
+   "prompt": "a dark military submarine running on the surface, seen exactly side-on, facing right, a small conning tower, no markings",
+   "tags": [
+    "submarine",
+    "military",
+    "ship"
+   ],
+   "light": "warm lamp key from upper right, cool moonlit fill"
+  },
+  {
+   "id": "giant_squid",
+   "prompt": "a giant squid with long trailing tentacles, deep red, eerie and painterly, seen side-on",
+   "tags": [
+    "squid",
+    "giant squid",
+    "monster",
+    "deep sea"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles"
+  },
+  {
+   "id": "research_ship_polar",
+   "prompt": "a small red-and-white ocean research ship with a crane at the stern lowering a cable, seen exactly side-on, facing right",
+   "tags": [
+    "ship",
+    "research",
+    "polar",
+    "vessel"
+   ],
+   "light": "low cold polar sun from the left with a pale gold rim, deep blue-teal shadows on the ice"
+  },
+  {
+   "id": "iceberg_chunk",
+   "prompt": "a big jagged chunk of blue-white glacier ice breaking off, cracks glowing pale blue, a little spray at its base",
+   "tags": [
+    "iceberg",
+    "ice",
+    "glacier",
+    "cracking"
+   ],
+   "light": "low cold polar sun from the left with a pale gold rim, deep blue-teal shadows on the ice"
+  }
+ ],
+ "scenes": {
+  "pier": {
+   "sky": "sky_night_storm_clouds",
+   "far": "far_lighthouse_island",
+   "ground": "ground_night_sea",
+   "near": "near_wooden_pier_railing"
+  },
+  "sea": {
+   "sky": "sky_night_storm_clouds",
+   "ground": "ground_night_sea"
+  },
+  "deep": {
+   "sky": "sky_deep_ocean"
+  },
+  "lab": {
+   "ground": "room_ocean_lab_1990s"
+  },
+  "antarctic": {
+   "sky": "sky_polar_low_sun",
+   "far": "far_antarctic_ice_shelf",
+   "ground": "ground_polar_sea"
+  },
+  "under_ice": {
+   "sky": "sky_underwater_under_ice"
+  }
+ },
+ "scenes_light": {
+  "pier": "night",
+  "sea": "night",
+  "deep": "night",
+  "lab": "night",
+  "antarctic": "dusk",
+  "under_ice": "night"
+ },
+ "shots": [
+  {
+   "cue": "The year is 1997",
+   "scene": "sea",
+   "move": "push",
+   "fx": {
+    "fog": 0.4
+   }
+  },
+  {
+   "cue": "Underwater microphones in",
+   "scene": "insert:deep",
+   "move": "push",
+   "prop": {
+    "id": "hydrophone",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "pick up a sound",
+   "scene": "insert:deep",
+   "move": "hold",
+   "prop": {
+    "id": "sound_wave_glow",
+    "anim": "jitter",
+    "size": 0.6
+   },
+   "fx": {
+    "shake": 0.3
+   }
+  },
+  {
+   "cue": "that sensors more than",
+   "scene": "deep",
+   "move": "pull",
+   "prop": {
+    "id": "hydrophone",
+    "x": 0.7,
+    "y": 0.45,
+    "h": 0.14,
+    "anim": "drift"
+   }
+  },
+  {
+   "cue": "The scientists were listening",
+   "scene": "lab",
+   "move": "push",
+   "cast": [
+    {
+     "id": "scientist_headphones",
+     "x": 0.45,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "for undersea volcanoes",
+   "scene": "insert:deep",
+   "move": "push",
+   "prop": {
+    "id": "undersea_volcano",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Instead, they got this",
+   "scene": "lab",
+   "move": "hold",
+   "zoom": 1.3,
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "cast": [
+    {
+     "id": "scientist_headphones",
+     "x": 0.45,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "Sped up sixteen times",
+   "scene": "lab",
+   "move": "push"
+  },
+  {
+   "cue": "it goes bloop",
+   "scene": "insert:deep",
+   "move": "pushFast",
+   "prop": {
+    "id": "sound_wave_glow",
+    "anim": "jitter",
+    "size": 0.65
+   },
+   "fx": {
+    "shake": 0.5
+   }
+  },
+  {
+   "cue": "It was ultra-low",
+   "scene": "deep",
+   "move": "rise"
+  },
+  {
+   "cue": "and it was far louder",
+   "scene": "deep",
+   "move": "pull",
+   "prop": {
+    "id": "blue_whale",
+    "x": 0.2,
+    "y": 0.55,
+    "h": 0.12,
+    "anim": "drift",
+    "walk": [
+     0.25,
+     0
+    ]
+   }
+  },
+  {
+   "cue": "So the theories rolled",
+   "scene": "pier",
+   "move": "push",
+   "hex": {
+    "mood": "smug"
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  },
+  {
+   "cue": "Secret military exercises",
+   "scene": "sea",
+   "move": "hold",
+   "prop": {
+    "id": "submarine_dark",
+    "x": 0.25,
+    "y": 0.53,
+    "h": 0.1,
+    "anim": "drift",
+    "walk": [
+     0.25,
+     0
+    ]
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  },
+  {
+   "cue": "Ship engines",
+   "scene": "sea",
+   "move": "push",
+   "prop": {
+    "id": "freighter_dark",
+    "x": 0.3,
+    "y": 0.53,
+    "h": 0.13,
+    "anim": "drift",
+    "walk": [
+     0.25,
+     0
+    ]
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  },
+  {
+   "cue": "Giant squid",
+   "scene": "insert:deep",
+   "move": "hold",
+   "prop": {
+    "id": "giant_squid",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "Something in the deep",
+   "scene": "deep",
+   "move": "drop",
+   "prop": {
+    "id": "blue_whale",
+    "x": 0.35,
+    "y": 0.6,
+    "h": 0.1,
+    "anim": "drift",
+    "walk": [
+     0.15,
+     0
+    ]
+   }
+  },
+  {
+   "cue": "Wait.",
+   "scene": "pier",
+   "move": "pushFast",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "The scientists moved their",
+   "scene": "antarctic",
+   "move": "push",
+   "prop": {
+    "id": "research_ship_polar",
+    "x": 0.2,
+    "y": 0.56,
+    "h": 0.1,
+    "anim": "drift",
+    "walk": [
+     0.2,
+     0
+    ]
+   }
+  },
+  {
+   "cue": "And they started hearing",
+   "scene": "insert:under_ice",
+   "move": "hold",
+   "prop": {
+    "id": "sound_wave_glow",
+    "anim": "jitter",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "over and over",
+   "scene": "under_ice",
+   "move": "push",
+   "prop": {
+    "id": "hydrophone",
+    "x": 0.55,
+    "y": 0.5,
+    "h": 0.14,
+    "anim": "drift"
+   }
+  },
+  {
+   "cue": "In 2005, they had",
+   "scene": "lab",
+   "move": "push",
+   "zoom": 1.25,
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "cast": [
+    {
+     "id": "scientist_headphones",
+     "x": 0.45,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "The Bloop was an icequake",
+   "scene": "antarctic",
+   "move": "push",
+   "fx": {
+    "shake": 0.35,
+    "ramp": true
+   }
+  },
+  {
+   "cue": "an iceberg cracking",
+   "scene": "antarctic",
+   "move": "hold",
+   "prop": {
+    "id": "iceberg_chunk",
+    "x": 0.55,
+    "y": 0.52,
+    "h": 0.16,
+    "anim": "jitter",
+    "walk": [
+     0,
+     0.02
+    ]
+   },
+   "fx": {
+    "shake": 0.5
+   }
+  },
+  {
+   "cue": "No monster",
+   "scene": "deep",
+   "move": "hold"
+  },
+  {
+   "cue": "Just a chunk of",
+   "scene": "antarctic",
+   "move": "pull",
+   "prop": {
+    "id": "iceberg_chunk",
+    "x": 0.6,
+    "y": 0.54,
+    "h": 0.12,
+    "anim": "drift",
+    "walk": [
+     0.05,
+     0.01
+    ]
+   }
+  },
+  {
+   "cue": "Case closed",
+   "scene": "pier",
+   "move": "hold",
+   "hex": {
+    "mood": "smug"
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  }
+ ],
+ "applied_insights": []
+}

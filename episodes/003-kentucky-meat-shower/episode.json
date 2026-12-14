@@ -1,0 +1,568 @@
+{
+ "id": "003-kentucky-meat-shower",
+ "test": false,
+ "publish_at": null,
+ "title": "The Day It Rained Meat #shorts",
+ "description": "On a cloudless day in 1876, chunks of meat fell on a farm in Bath County, Kentucky. Hex has a theory, and it's gross.\n\nSources:\nMental Floss: the Kentucky meat shower of 1876 https://www.mentalfloss.com/history/kentucky-meat-shower-1876-history\nBBC Science Focus: why Kentucky was showered in meat https://www.sciencefocus.com/nature/kentucky-meat-shower\nCourier Journal (via AOL): meat fell from the sky https://www.aol.com/news/kentucky-meat-shower-yes-meat-132408123.html\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "true story",
+  "history",
+  "shorts",
+  "curious cat cases",
+  "kentucky",
+  "meat shower",
+  "1876",
+  "strange weather"
+ ],
+ "keywords": [
+  "meat",
+  "soap",
+  "acre",
+  "taste",
+  "mutton",
+  "venison",
+  "bear",
+  "bacteria",
+  "rained",
+  "vultures",
+  "jar",
+  "regurgitation"
+ ],
+ "script": "March 3rd, 1876. Not a cloud over Bath County, Kentucky. And it starts raining meat. Mrs. Crouch is making soap in her yard when the chunks start falling. Some as long as her hand. When it stops, they cover about an acre. So the neighbours do what any sensible person would do. They taste it. One says mutton. One says venison. A trapper swears it's bear. Scientists study samples and can't even agree what it is. One expert blames a kind of bacteria that swells up when it rains. One problem: it hadn't rained. Wait. The locals had a simpler answer. Vultures. When a vulture gets startled, it throws up its last meal, and a flock flying high enough could have gone unnoticed from the ground. The best guess, then and now: a flock of vultures passed over the Crouch farm and emptied their stomachs. Proof? Not quite. A DNA test in 2004 couldn't even name the animal. A piece of it still sits in a jar at Transylvania University. Forecast for Bath County: clear skies, chance of regurgitation. Case closed. Hex out.",
+ "sources": [
+  {
+   "title": "Mental Floss: the Kentucky meat shower of 1876",
+   "url": "https://www.mentalfloss.com/history/kentucky-meat-shower-1876-history"
+  },
+  {
+   "title": "BBC Science Focus: why Kentucky was showered in meat",
+   "url": "https://www.sciencefocus.com/nature/kentucky-meat-shower"
+  },
+  {
+   "title": "Courier Journal (via AOL): meat fell from the sky",
+   "url": "https://www.aol.com/news/kentucky-meat-shower-yes-meat-132408123.html"
+  }
+ ],
+ "new_elements": [
+  {
+   "id": "sky_clear_spring_day",
+   "kind": "sky",
+   "prompt": "a perfectly clear spring sky over the countryside at midday, deep blue above fading to pale warm haze at the horizon, not a single cloud",
+   "tags": [
+    "day",
+    "clear",
+    "spring",
+    "blue"
+   ],
+   "time": "day",
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "far_kentucky_hills",
+   "kind": "far",
+   "ref": "sky_clear_spring_day",
+   "prompt": "distant rolling Kentucky hills in early spring, bare and budding woods, a small 1870s log farmhouse and barn far away, all small in the distance sitting on the horizon line",
+   "tags": [
+    "hills",
+    "countryside",
+    "farm",
+    "kentucky",
+    "1870s"
+   ],
+   "time": "day",
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_farmyard_day",
+   "kind": "ground",
+   "ref": "sky_clear_spring_day",
+   "prompt": "an 1870s farmyard and pasture in early spring: trodden dirt and pale new grass receding to the horizon, a few scattered stones and tufts",
+   "tags": [
+    "farmyard",
+    "pasture",
+    "grass",
+    "dirt",
+    "day"
+   ],
+   "time": "day",
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "near_split_rail_fence",
+   "kind": "near",
+   "ref": "sky_clear_spring_day",
+   "seat": true,
+   "prompt": "an old weathered wooden split-rail fence crossing the lower third of the frame edge to edge, the top rail just below the middle, a few weeds at its posts",
+   "tags": [
+    "fence",
+    "wood",
+    "rural",
+    "day"
+   ],
+   "time": "day",
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "room_victorian_lab_day",
+   "kind": "ground",
+   "template": "backdrop",
+   "prompt": "a 19th-century university natural history laboratory: tall window on the left, wooden workbench with a brass microscope, glass jars of specimens on shelves along the back wall, books and papers",
+   "tags": [
+    "interior",
+    "laboratory",
+    "victorian",
+    "university",
+    "specimens",
+    "day"
+   ],
+   "time": "day",
+   "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows",
+   "camera": "eye level"
+  }
+ ],
+ "new_cast": [
+  {
+   "id": "mrs_crouch_soap",
+   "prompt": "a farm woman in an 1870s calico dress, apron and bonnet, stirring a big black iron soap kettle with a long wooden paddle, looking up at the sky in surprise",
+   "tags": [
+    "woman",
+    "1870s",
+    "farm",
+    "soap kettle"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  {
+   "id": "neighbours_tasting",
+   "prompt": "two 1870s Kentucky farmers in shirtsleeves, suspenders and hats, one cautiously nibbling a small piece of raw meat, the other watching with a doubtful frown",
+   "tags": [
+    "men",
+    "farmers",
+    "1870s",
+    "tasting"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  {
+   "id": "trapper_fur_hat",
+   "prompt": "a grizzled 1870s backwoods trapper in a fur hat and buckskin coat, holding up a small chunk of meat and squinting at it knowingly",
+   "tags": [
+    "trapper",
+    "1870s",
+    "fur hat",
+    "backwoods"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  {
+   "id": "scientist_victorian",
+   "prompt": "a bearded 19th-century scientist in a waistcoat and spectacles, leaning over a brass microscope, puzzled",
+   "tags": [
+    "scientist",
+    "victorian",
+    "microscope"
+   ],
+   "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
+  }
+ ],
+ "new_props": [
+  {
+   "id": "meat_chunks_falling",
+   "prompt": "a few raw reddish chunks of meat tumbling through the air, some as long as a hand, each separate, painted softly so it is odd rather than gory",
+   "tags": [
+    "meat",
+    "falling",
+    "chunks"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  {
+   "id": "meat_scattered_ground",
+   "prompt": "a wide flat scatter of small reddish meat pieces lying across grass and dirt, seen from eye level, soft and not gory",
+   "tags": [
+    "meat",
+    "scattered",
+    "ground"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  {
+   "id": "sheep_side",
+   "prompt": "a fluffy farm sheep standing, seen side-on",
+   "tags": [
+    "sheep",
+    "mutton",
+    "farm animal"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  {
+   "id": "deer_side",
+   "prompt": "a white-tailed deer standing alert, seen side-on",
+   "tags": [
+    "deer",
+    "venison",
+    "animal"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  {
+   "id": "nostoc_jelly",
+   "prompt": "a wobbly blob of dark green translucent jelly-like nostoc algae on a glass microscope slide",
+   "tags": [
+    "nostoc",
+    "bacteria",
+    "jelly",
+    "slide"
+   ],
+   "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
+  },
+  {
+   "id": "vulture_flock",
+   "prompt": "a loose flock of seven black vultures soaring with wings spread, seen from below at a distance, small dark silhouettes against the sky",
+   "tags": [
+    "vultures",
+    "flock",
+    "birds",
+    "sky"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  {
+   "id": "vulture_single",
+   "prompt": "a black vulture with a bare grey head in flight, wings spread wide, looking startled",
+   "tags": [
+    "vulture",
+    "bird"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  {
+   "id": "dna_test_tubes",
+   "prompt": "a modern lab rack of small plastic DNA test tubes with coloured caps and a pipette",
+   "tags": [
+    "dna",
+    "test",
+    "lab",
+    "modern"
+   ],
+   "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
+  },
+  {
+   "id": "specimen_jar_meat",
+   "prompt": "an old glass museum specimen jar with a cork lid, holding a single pale preserved piece of meat in clear fluid, a blank aged paper label",
+   "tags": [
+    "jar",
+    "specimen",
+    "museum",
+    "meat"
+   ],
+   "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
+  }
+ ],
+ "scenes": {
+  "farm": {
+   "sky": "sky_clear_spring_day",
+   "far": "far_kentucky_hills",
+   "ground": "ground_farmyard_day",
+   "near": "near_split_rail_fence"
+  },
+  "field": {
+   "sky": "sky_clear_spring_day",
+   "far": "far_kentucky_hills",
+   "ground": "ground_farmyard_day"
+  },
+  "sky": {
+   "sky": "sky_clear_spring_day",
+   "far": "far_kentucky_hills"
+  },
+  "lab": {
+   "ground": "room_victorian_lab_day"
+  }
+ },
+ "scenes_light": {
+  "farm": "day",
+  "field": "day",
+  "sky": "day",
+  "lab": "warm"
+ },
+ "shots": [
+  {
+   "cue": "March 3rd, 1876",
+   "scene": "farm",
+   "move": "push"
+  },
+  {
+   "cue": "Not a cloud over",
+   "scene": "sky",
+   "move": "rise"
+  },
+  {
+   "cue": "And it starts raining",
+   "scene": "insert:field",
+   "move": "hold",
+   "prop": {
+    "id": "meat_chunks_falling",
+    "anim": "fall",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Mrs. Crouch is making",
+   "scene": "field",
+   "move": "push",
+   "cast": [
+    {
+     "id": "mrs_crouch_soap",
+     "x": 0.45,
+     "y": 0.86,
+     "h": 0.44
+    }
+   ]
+  },
+  {
+   "cue": "when the chunks start",
+   "scene": "insert:field",
+   "move": "hold",
+   "prop": {
+    "id": "meat_chunks_falling",
+    "anim": "fall",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "Some as long as",
+   "scene": "insert:field",
+   "move": "push",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "meat_chunks_falling",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "When it stops",
+   "scene": "field",
+   "move": "pull",
+   "prop": {
+    "id": "meat_scattered_ground",
+    "x": 0.5,
+    "y": 0.8,
+    "h": 0.08
+   }
+  },
+  {
+   "cue": "So the neighbours do",
+   "scene": "field",
+   "move": "push",
+   "cast": [
+    {
+     "id": "neighbours_tasting",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.42
+    }
+   ]
+  },
+  {
+   "cue": "They taste it",
+   "scene": "field",
+   "move": "hold",
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "cast": [
+    {
+     "id": "neighbours_tasting",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.42
+    }
+   ]
+  },
+  {
+   "cue": "One says mutton",
+   "scene": "insert:field",
+   "move": "hold",
+   "prop": {
+    "id": "sheep_side",
+    "anim": "float",
+    "size": 0.45
+   }
+  },
+  {
+   "cue": "One says venison",
+   "scene": "insert:field",
+   "move": "hold",
+   "prop": {
+    "id": "deer_side",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "A trapper swears",
+   "scene": "field",
+   "move": "push",
+   "cast": [
+    {
+     "id": "trapper_fur_hat",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.44
+    }
+   ]
+  },
+  {
+   "cue": "Scientists study samples",
+   "scene": "lab",
+   "move": "push",
+   "cast": [
+    {
+     "id": "scientist_victorian",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "One expert blames",
+   "scene": "insert:lab",
+   "move": "push",
+   "prop": {
+    "id": "nostoc_jelly",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "One problem",
+   "scene": "sky",
+   "move": "hold"
+  },
+  {
+   "cue": "Wait.",
+   "scene": "farm",
+   "move": "pushFast",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "The locals had",
+   "scene": "field",
+   "move": "pull"
+  },
+  {
+   "cue": "Vultures.",
+   "scene": "sky",
+   "move": "hold",
+   "prop": {
+    "id": "vulture_flock",
+    "x": 0.3,
+    "y": 0.25,
+    "h": 0.14,
+    "anim": "drift",
+    "walk": [
+     0.25,
+     0
+    ]
+   }
+  },
+  {
+   "cue": "When a vulture gets",
+   "scene": "insert:sky",
+   "move": "push",
+   "prop": {
+    "id": "vulture_single",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "and a flock flying",
+   "scene": "field",
+   "move": "pull",
+   "prop": {
+    "id": "vulture_flock",
+    "x": 0.4,
+    "y": 0.18,
+    "h": 0.08,
+    "anim": "drift",
+    "walk": [
+     0.2,
+     0
+    ]
+   }
+  },
+  {
+   "cue": "The best guess",
+   "scene": "farm",
+   "move": "push",
+   "hex": {
+    "mood": "smug"
+   }
+  },
+  {
+   "cue": "Proof? Not quite",
+   "scene": "lab",
+   "move": "hold"
+  },
+  {
+   "cue": "A DNA test in",
+   "scene": "insert:lab",
+   "move": "push",
+   "prop": {
+    "id": "dna_test_tubes",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "A piece of it",
+   "scene": "insert:lab",
+   "move": "push",
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "specimen_jar_meat",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Forecast for Bath County",
+   "scene": "sky",
+   "move": "pull"
+  },
+  {
+   "cue": "Case closed",
+   "scene": "farm",
+   "move": "hold",
+   "hex": {
+    "mood": "smug"
+   }
+  }
+ ],
+ "applied_insights": []
+}
