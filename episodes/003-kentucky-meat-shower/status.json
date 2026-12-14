@@ -1,5 +1,0 @@
-{
- "attempts": 2,
- "state": "skipped",
- "error": "https://api.elevenlabs.io/v1/text-to-speech/IXDpvmfGjv1vjh8ReJKf/with-timestamps -> HTTP 401: b'{\"detail\":{\"status\":\"detected_unusual_activity\",\"message\":\"Unusual activity has been detected on your account, so Free Tier access has been disabled. This can be triggered by using a proxy or VPN, or by creating multiple free accounts. Please upgrade to a paid subscription to continue.\"}}'"
-}
