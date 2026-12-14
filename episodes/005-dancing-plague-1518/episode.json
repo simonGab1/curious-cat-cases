@@ -1,0 +1,592 @@
+{
+ "id": "005-dancing-plague-1518",
+ "test": false,
+ "publish_at": null,
+ "title": "The Town That Couldn't Stop Dancing #shorts",
+ "description": "In 1518 a woman in Strasbourg began dancing in the street, and within weeks hundreds had joined her. Hex looks at why.\n\nSources:\nWhat Was the Dancing Plague of 1518? (History.com) https://www.history.com/articles/what-was-the-dancing-plague-of-1518\nThe dancing plague of 1518 and choreomania (National Geographic) https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "true story",
+  "history",
+  "shorts",
+  "curious cat cases",
+  "dancing plague",
+  "strasbourg",
+  "1518",
+  "mass hysteria",
+  "medieval"
+ ],
+ "keywords": [
+  "1518",
+  "dancing",
+  "Strasbourg",
+  "week",
+  "four hundred",
+  "band",
+  "Saint Vitus",
+  "ergot",
+  "gangrene",
+  "famine",
+  "hysteria",
+  "shrine"
+ ],
+ "script": "In July 1518, a woman in Strasbourg started dancing. And she could not stop. Her name was Frau Troffea. She stepped into the street and danced in silence. Her husband begged her to quit. Her feet swelled and bled. She danced on, alone, for nearly a week. Then others joined. More than thirty by the end of that week. Within a month, by some accounts, around four hundred. Doctors blamed hot blood. Their cure? More dancing. The town built a stage and hired a band. Some dancers collapsed. By some accounts, some died. Locals feared Saint Vitus's curse, or possession. Later scholars pointed at ergot, a fungus on damp rye that causes spasms and hallucinations. Wait. Ergot poisoning usually brings gangrene. Nobody reported any. The best guess? Strasbourg had suffered years of famine and disease. Frightened people who believed in that dancing curse may have slipped into stress-induced mass hysteria. Historians still debate it. In September, the dancers were taken to a shrine of Saint Vitus to pray. And it faded. A city hired a band to cure dancing. Bold choice. Case closed. Hex out.",
+ "sources": [
+  {
+   "title": "What Was the Dancing Plague of 1518? (History.com)",
+   "url": "https://www.history.com/articles/what-was-the-dancing-plague-of-1518"
+  },
+  {
+   "title": "The dancing plague of 1518 and choreomania (National Geographic)",
+   "url": "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania"
+  }
+ ],
+ "new_elements": [
+  {
+   "id": "sky_hot_summer_day",
+   "kind": "sky",
+   "prompt": "a hot hazy summer sky over an old European city in the afternoon, deep blue above fading to warm pale gold haze near the horizon, a few small soft clouds",
+   "tags": [
+    "day",
+    "summer",
+    "hazy",
+    "hot"
+   ],
+   "time": "day",
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "far_strasbourg_rooftops",
+   "kind": "far",
+   "ref": "sky_hot_summer_day",
+   "prompt": "the distant steep tiled rooftops of a late-medieval German city, chimneys and one tall gothic cathedral spire rising above them, all small in the distance sitting on the horizon line",
+   "tags": [
+    "city",
+    "rooftops",
+    "cathedral",
+    "spire",
+    "medieval",
+    "strasbourg"
+   ],
+   "time": "day",
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_cobbled_street_1518",
+   "kind": "ground",
+   "ref": "sky_hot_summer_day",
+   "prompt": "a late-medieval cobbled town street receding to the horizon, tall half-timbered houses with overhanging upper floors lining both sides, shutters and doorways, empty of people",
+   "tags": [
+    "street",
+    "cobbles",
+    "half-timbered",
+    "medieval",
+    "town"
+   ],
+   "time": "day",
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "near_old_stone_wall",
+   "kind": "near",
+   "ref": "sky_hot_summer_day",
+   "seat": true,
+   "prompt": "a low old sun-warmed stone wall crossing the lower third of the frame edge to edge, its flat top just below the middle, moss and a few weeds in the cracks",
+   "tags": [
+    "wall",
+    "stone",
+    "ledge",
+    "day"
+   ],
+   "time": "day",
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "far_hillside_chapel",
+   "kind": "far",
+   "ref": "sky_hot_summer_day",
+   "prompt": "a small stone pilgrimage chapel on a wooded hillside in the distance, a narrow path winding up to it, sitting on the horizon line",
+   "tags": [
+    "chapel",
+    "shrine",
+    "hills",
+    "pilgrimage",
+    "forest"
+   ],
+   "time": "day",
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_meadow_path",
+   "kind": "ground",
+   "ref": "sky_hot_summer_day",
+   "prompt": "a summer meadow with a worn dirt path leading away toward the horizon, tall dry grass and wildflowers on both sides",
+   "tags": [
+    "meadow",
+    "path",
+    "grass",
+    "summer"
+   ],
+   "time": "day",
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  }
+ ],
+ "new_cast": [
+  {
+   "id": "woman_dancing_1518",
+   "prompt": "a woman in a plain 1500s peasant dress, linen headscarf and apron, dancing alone with arms raised and eyes closed, a dazed expression, mid-spin",
+   "tags": [
+    "woman",
+    "1518",
+    "dancing",
+    "peasant"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  {
+   "id": "husband_pleading_1518",
+   "prompt": "a worried man in a plain 1500s tunic and cap, hands clasped, pleading with someone off to the side",
+   "tags": [
+    "man",
+    "1518",
+    "husband",
+    "pleading"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  {
+   "id": "dancers_crowd_1518",
+   "prompt": "a crowd of townspeople in 1500s clothes dancing wildly in a loose group, arms flung up, some stumbling and exhausted, seen from a little distance",
+   "tags": [
+    "crowd",
+    "dancers",
+    "1518",
+    "townspeople"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  {
+   "id": "doctors_robed_1518",
+   "prompt": "two 1500s physicians in long dark robes and flat caps, one pointing knowingly with a finger raised, the other nodding and holding a book",
+   "tags": [
+    "doctors",
+    "physicians",
+    "1518",
+    "robes"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  {
+   "id": "band_stage_1518",
+   "prompt": "a small wooden platform stage with three 1500s musicians playing a drum, a pipe and a fiddle, cheerful",
+   "tags": [
+    "band",
+    "musicians",
+    "stage",
+    "1518"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  }
+ ],
+ "new_props": [
+  {
+   "id": "saint_vitus_statue",
+   "prompt": "a small painted wooden statue of a medieval saint in a red robe holding a palm leaf, on a little stone pedestal, candles at its base",
+   "tags": [
+    "statue",
+    "saint",
+    "shrine",
+    "candles"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  {
+   "id": "rye_ergot",
+   "prompt": "a single ear of rye with a few long dark purple-black ergot fungus spurs growing from the grains",
+   "tags": [
+    "rye",
+    "ergot",
+    "fungus",
+    "grain"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  {
+   "id": "empty_bread_basket",
+   "prompt": "an empty woven bread basket with only a few crumbs in it, on a rough wooden board",
+   "tags": [
+    "basket",
+    "empty",
+    "famine",
+    "bread"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  }
+ ],
+ "scenes": {
+  "city": {
+   "sky": "sky_hot_summer_day",
+   "far": "far_strasbourg_rooftops"
+  },
+  "street": {
+   "sky": "sky_hot_summer_day",
+   "far": "far_strasbourg_rooftops",
+   "ground": "ground_cobbled_street_1518"
+  },
+  "wall": {
+   "sky": "sky_hot_summer_day",
+   "far": "far_strasbourg_rooftops",
+   "ground": "ground_cobbled_street_1518",
+   "near": "near_old_stone_wall"
+  },
+  "shrine": {
+   "sky": "sky_hot_summer_day",
+   "far": "far_hillside_chapel",
+   "ground": "ground_meadow_path"
+  },
+  "pier": {
+   "sky": "sky_night_storm_clouds",
+   "far": "far_lighthouse_island",
+   "ground": "ground_night_sea",
+   "near": "near_wooden_pier_railing"
+  }
+ },
+ "scenes_light": {
+  "city": "day",
+  "street": "day",
+  "wall": "day",
+  "shrine": "day",
+  "pier": "night"
+ },
+ "shots": [
+  {
+   "cue": "In July 1518",
+   "scene": "city",
+   "move": "push"
+  },
+  {
+   "cue": "a woman in Strasbourg",
+   "scene": "street",
+   "move": "push",
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.44
+    }
+   ]
+  },
+  {
+   "cue": "And she could not",
+   "scene": "street",
+   "move": "hold",
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.44
+    }
+   ]
+  },
+  {
+   "cue": "Her name was Frau",
+   "scene": "street",
+   "move": "push",
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.4
+    }
+   ]
+  },
+  {
+   "cue": "She stepped into the",
+   "scene": "street",
+   "move": "pull",
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 0.45,
+     "y": 0.84,
+     "h": 0.36
+    }
+   ]
+  },
+  {
+   "cue": "Her husband begged her",
+   "scene": "street",
+   "move": "push",
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 0.35,
+     "y": 0.86,
+     "h": 0.4
+    },
+    {
+     "id": "husband_pleading_1518",
+     "x": 0.7,
+     "y": 0.88,
+     "h": 0.42
+    }
+   ]
+  },
+  {
+   "cue": "Her feet swelled",
+   "scene": "street",
+   "move": "hold",
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.4
+    }
+   ]
+  },
+  {
+   "cue": "She danced on, alone",
+   "scene": "street",
+   "move": "pull",
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 0.22
+    }
+   ]
+  },
+  {
+   "cue": "Then others joined",
+   "scene": "street",
+   "move": "push",
+   "cast": [
+    {
+     "id": "dancers_crowd_1518",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.38
+    }
+   ]
+  },
+  {
+   "cue": "Within a month",
+   "scene": "street",
+   "move": "rise",
+   "cast": [
+    {
+     "id": "dancers_crowd_1518",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "Doctors blamed hot blood",
+   "scene": "street",
+   "move": "push",
+   "cast": [
+    {
+     "id": "doctors_robed_1518",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.44
+    }
+   ]
+  },
+  {
+   "cue": "Their cure",
+   "scene": "street",
+   "move": "hold",
+   "cast": [
+    {
+     "id": "doctors_robed_1518",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.44
+    }
+   ]
+  },
+  {
+   "cue": "The town built a",
+   "scene": "street",
+   "move": "push",
+   "cast": [
+    {
+     "id": "band_stage_1518",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.4
+    }
+   ]
+  },
+  {
+   "cue": "Some dancers collapsed",
+   "scene": "street",
+   "move": "pull",
+   "cast": [
+    {
+     "id": "dancers_crowd_1518",
+     "x": 0.5,
+     "y": 0.84,
+     "h": 0.34
+    }
+   ]
+  },
+  {
+   "cue": "Locals feared Saint",
+   "scene": "insert:street",
+   "move": "push",
+   "prop": {
+    "id": "saint_vitus_statue",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "Later scholars pointed at",
+   "scene": "insert:street",
+   "move": "push",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "rye_ergot",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "Wait.",
+   "scene": "wall",
+   "move": "pushFast",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "Ergot poisoning usually brings",
+   "scene": "insert:street",
+   "move": "pull",
+   "prop": {
+    "id": "rye_ergot",
+    "anim": "float",
+    "size": 0.45
+   }
+  },
+  {
+   "cue": "Nobody reported any",
+   "scene": "street",
+   "move": "hold"
+  },
+  {
+   "cue": "The best guess",
+   "scene": "wall",
+   "move": "push",
+   "hex": {
+    "mood": "smug"
+   }
+  },
+  {
+   "cue": "Strasbourg had suffered years",
+   "scene": "insert:street",
+   "move": "push",
+   "prop": {
+    "id": "empty_bread_basket",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "Frightened people who believed",
+   "scene": "street",
+   "move": "push",
+   "cast": [
+    {
+     "id": "dancers_crowd_1518",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.4
+    }
+   ]
+  },
+  {
+   "cue": "Historians still debate it",
+   "scene": "city",
+   "move": "pull"
+  },
+  {
+   "cue": "In September, the dancers",
+   "scene": "shrine",
+   "move": "push",
+   "cast": [
+    {
+     "id": "dancers_crowd_1518",
+     "x": 0.5,
+     "y": 0.84,
+     "h": 0.2
+    }
+   ]
+  },
+  {
+   "cue": "And it faded",
+   "scene": "shrine",
+   "move": "pull"
+  },
+  {
+   "cue": "A city hired a",
+   "scene": "street",
+   "move": "hold",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "cast": [
+    {
+     "id": "band_stage_1518",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.4
+    }
+   ]
+  },
+  {
+   "cue": "Case closed",
+   "scene": "pier",
+   "move": "hold",
+   "hex": {
+    "mood": "smug"
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  }
+ ],
+ "applied_insights": []
+}
