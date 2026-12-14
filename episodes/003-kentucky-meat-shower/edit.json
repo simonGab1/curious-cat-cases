@@ -1,0 +1,405 @@
+{
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 2.474,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/farm",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "March 3rd, 1876"
+  },
+  {
+   "start": 2.474,
+   "end": 5.446,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/sky",
+   "move": "rise",
+   "grade": 15921128,
+   "cue": "Not a cloud over"
+  },
+  {
+   "start": 5.446,
+   "end": 7.4079999999999995,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "And it starts raining",
+   "insert": true,
+   "prop": {
+    "id": "meat_chunks_falling",
+    "anim": "fall",
+    "size": 0.55,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 7.408,
+   "end": 10.078,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "Mrs. Crouch is making",
+   "cast": [
+    {
+     "id": "mrs_crouch_soap",
+     "x": 518.4,
+     "y": 1761.28,
+     "h": 0.44,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 10.078,
+   "end": 11.971,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "when the chunks start",
+   "insert": true,
+   "prop": {
+    "id": "meat_chunks_falling",
+    "anim": "fall",
+    "size": 0.5,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 11.971,
+   "end": 13.631,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "Some as long as",
+   "insert": true,
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "meat_chunks_falling",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 13.631,
+   "end": 16.139000000000003,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
+   "move": "pull",
+   "grade": 15921128,
+   "cue": "When it stops",
+   "prop": {
+    "id": "meat_scattered_ground",
+    "x": 576.0,
+    "y": 1638.4,
+    "h": 0.08
+   }
+  },
+  {
+   "start": 16.139,
+   "end": 19.215,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "So the neighbours do",
+   "cast": [
+    {
+     "id": "neighbours_tasting",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.42,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 19.215,
+   "end": 20.493000000000002,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "They taste it",
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "cast": [
+    {
+     "id": "neighbours_tasting",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.42,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 20.493,
+   "end": 22.048000000000002,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "One says mutton",
+   "insert": true,
+   "prop": {
+    "id": "sheep_side",
+    "anim": "float",
+    "size": 0.45,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 22.048,
+   "end": 23.523,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "One says venison",
+   "insert": true,
+   "prop": {
+    "id": "deer_side",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 23.523,
+   "end": 26.077,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "A trapper swears",
+   "cast": [
+    {
+     "id": "trapper_fur_hat",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.44,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 26.077,
+   "end": 29.990000000000002,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/lab",
+   "move": "push",
+   "grade": 15129805,
+   "cue": "Scientists study samples",
+   "cast": [
+    {
+     "id": "scientist_victorian",
+     "x": 576.0,
+     "y": 1802.24,
+     "h": 0.46,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15129805
+    }
+   ]
+  },
+  {
+   "start": 29.99,
+   "end": 34.483000000000004,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/lab",
+   "move": "push",
+   "grade": 15129805,
+   "cue": "One expert blames",
+   "insert": true,
+   "prop": {
+    "id": "nostoc_jelly",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15129805
+   }
+  },
+  {
+   "start": 34.483,
+   "end": 37.258,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/sky",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "One problem"
+  },
+  {
+   "start": 37.258,
+   "end": 38.141,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/farm",
+   "move": "pushFast",
+   "grade": 15921128,
+   "cue": "Wait.",
+   "hex": {
+    "size": 0.27,
+    "mood": "wide"
+   }
+  },
+  {
+   "start": 38.141,
+   "end": 40.51,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
+   "move": "pull",
+   "grade": 15921128,
+   "cue": "The locals had"
+  },
+  {
+   "start": 40.51,
+   "end": 41.741,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/sky",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "Vultures.",
+   "prop": {
+    "id": "vulture_flock",
+    "x": 345.59999999999997,
+    "y": 512.0,
+    "h": 0.14,
+    "anim": "drift",
+    "move": [
+     288.0,
+     0
+    ]
+   }
+  },
+  {
+   "start": 41.741,
+   "end": 45.352000000000004,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/sky",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "When a vulture gets",
+   "insert": true,
+   "prop": {
+    "id": "vulture_single",
+    "anim": "float",
+    "size": 0.55,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 45.352,
+   "end": 49.821,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
+   "move": "pull",
+   "grade": 15921128,
+   "cue": "and a flock flying",
+   "prop": {
+    "id": "vulture_flock",
+    "x": 460.8,
+    "y": 368.64,
+    "h": 0.08,
+    "anim": "drift",
+    "move": [
+     230.4,
+     0
+    ]
+   }
+  },
+  {
+   "start": 49.821,
+   "end": 56.961,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/farm",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "The best guess",
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  },
+  {
+   "start": 56.961,
+   "end": 59.086,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/lab",
+   "move": "hold",
+   "grade": 15129805,
+   "cue": "Proof? Not quite"
+  },
+  {
+   "start": 59.086,
+   "end": 64.10199999999999,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/lab",
+   "move": "push",
+   "grade": 15129805,
+   "cue": "A DNA test in",
+   "insert": true,
+   "prop": {
+    "id": "dna_test_tubes",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15129805
+   }
+  },
+  {
+   "start": 64.102,
+   "end": 68.41,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/lab",
+   "move": "push",
+   "grade": 15129805,
+   "cue": "A piece of it",
+   "insert": true,
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "specimen_jar_meat",
+    "anim": "float",
+    "size": 0.55,
+    "grade": 15129805
+   }
+  },
+  {
+   "start": 68.41,
+   "end": 73.41399999999999,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/sky",
+   "move": "pull",
+   "grade": 15921128,
+   "cue": "Forecast for Bath County"
+  },
+  {
+   "start": 73.414,
+   "end": 76.649,
+   "loc": "../episodes/003-kentucky-meat-shower/scenes/farm",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "Case closed",
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  }
+ ]
+}

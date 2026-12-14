@@ -1,0 +1,940 @@
+[
+ {
+  "start": 0.046,
+  "end": 0.464,
+  "text": "March",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 0.464,
+  "end": 1.045,
+  "text": "3rd",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 1.045,
+  "end": 2.624,
+  "text": "1876",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 2.624,
+  "end": 3.053,
+  "text": "Not a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.053,
+  "end": 3.646,
+  "text": "cloud",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.646,
+  "end": 3.959,
+  "text": "over",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.959,
+  "end": 4.307,
+  "text": "Bath",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 4.307,
+  "end": 4.748,
+  "text": "County",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 4.748,
+  "end": 5.596,
+  "text": "Kentucky",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 5.596,
+  "end": 5.933,
+  "text": "And it",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 5.933,
+  "end": 6.444,
+  "text": "starts",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.444,
+  "end": 6.954,
+  "text": "raining",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.954,
+  "end": 7.558,
+  "text": "meat",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 7.558,
+  "end": 7.941,
+  "text": "Mrs",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 7.941,
+  "end": 8.406,
+  "text": "Crouch",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 8.406,
+  "end": 8.986,
+  "text": "is making",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 8.986,
+  "end": 9.358,
+  "text": "soap",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 9.358,
+  "end": 9.706,
+  "text": "in her",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.706,
+  "end": 10.228,
+  "text": "yard",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.228,
+  "end": 10.449,
+  "text": "when",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.449,
+  "end": 11.018,
+  "text": "the chunks",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.018,
+  "end": 11.413,
+  "text": "start",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.413,
+  "end": 12.121,
+  "text": "falling",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.121,
+  "end": 12.423,
+  "text": "Some",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.423,
+  "end": 12.783,
+  "text": "as long",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.783,
+  "end": 13.131,
+  "text": "as her",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 13.131,
+  "end": 13.781,
+  "text": "hand",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 13.781,
+  "end": 14.002,
+  "text": "When",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.002,
+  "end": 14.721,
+  "text": "it stops",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.721,
+  "end": 14.93,
+  "text": "they",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.93,
+  "end": 15.232,
+  "text": "cover",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 15.232,
+  "end": 15.523,
+  "text": "about",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 15.523,
+  "end": 16.289,
+  "text": "an acre",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 16.289,
+  "end": 16.625,
+  "text": "So the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 16.625,
+  "end": 17.148,
+  "text": "neighbours",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.148,
+  "end": 17.589,
+  "text": "do what",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.589,
+  "end": 18.413,
+  "text": "any sensible",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.413,
+  "end": 18.797,
+  "text": "person",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.797,
+  "end": 18.994,
+  "text": "would",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.994,
+  "end": 19.365,
+  "text": "do",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.365,
+  "end": 19.598,
+  "text": "They",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.598,
+  "end": 20.016,
+  "text": "taste",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 20.016,
+  "end": 20.643,
+  "text": "it",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 20.643,
+  "end": 21.316,
+  "text": "One says",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.316,
+  "end": 22.198,
+  "text": "mutton",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 22.198,
+  "end": 22.918,
+  "text": "One says",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 22.918,
+  "end": 23.673,
+  "text": "venison",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 23.673,
+  "end": 24.369,
+  "text": "A trapper",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.369,
+  "end": 24.961,
+  "text": "swears",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.961,
+  "end": 26.227,
+  "text": "it's bear",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 26.227,
+  "end": 27.075,
+  "text": "Scientists",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 27.075,
+  "end": 27.481,
+  "text": "study",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 27.481,
+  "end": 28.015,
+  "text": "samples",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.015,
+  "end": 28.479,
+  "text": "and can't",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.479,
+  "end": 28.688,
+  "text": "even",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.688,
+  "end": 29.037,
+  "text": "agree",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 29.037,
+  "end": 29.234,
+  "text": "what",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 29.234,
+  "end": 30.14,
+  "text": "it is",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 30.14,
+  "end": 31.138,
+  "text": "One expert",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 31.138,
+  "end": 31.498,
+  "text": "blames",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 31.498,
+  "end": 31.812,
+  "text": "a kind",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 31.812,
+  "end": 32.601,
+  "text": "of bacteria",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 32.601,
+  "end": 32.787,
+  "text": "that",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.787,
+  "end": 33.216,
+  "text": "swells",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 33.216,
+  "end": 33.518,
+  "text": "up when",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 33.518,
+  "end": 34.633,
+  "text": "it rains",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 34.633,
+  "end": 35.899,
+  "text": "One problem",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 35.899,
+  "end": 36.468,
+  "text": "it hadn't",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 36.468,
+  "end": 37.408,
+  "text": "rained",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 37.408,
+  "end": 38.291,
+  "text": "Wait",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 38.291,
+  "end": 38.942,
+  "text": "The locals",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.942,
+  "end": 39.22,
+  "text": "had a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 39.22,
+  "end": 39.731,
+  "text": "simpler",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 39.731,
+  "end": 40.66,
+  "text": "answer",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 40.66,
+  "end": 41.891,
+  "text": "Vultures",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 41.891,
+  "end": 42.111,
+  "text": "When",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 42.111,
+  "end": 42.657,
+  "text": "a vulture",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 42.657,
+  "end": 42.878,
+  "text": "gets",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 42.878,
+  "end": 43.632,
+  "text": "startled",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 43.632,
+  "end": 44.282,
+  "text": "it throws",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 44.282,
+  "end": 44.642,
+  "text": "up its",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 44.642,
+  "end": 44.991,
+  "text": "last",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 44.991,
+  "end": 45.502,
+  "text": "meal",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 45.502,
+  "end": 45.861,
+  "text": "and a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 45.861,
+  "end": 46.326,
+  "text": "flock",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 46.326,
+  "end": 46.779,
+  "text": "flying",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 46.779,
+  "end": 47.092,
+  "text": "high",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.092,
+  "end": 47.371,
+  "text": "enough",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.371,
+  "end": 47.533,
+  "text": "could",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.533,
+  "end": 47.661,
+  "text": "have",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.661,
+  "end": 47.94,
+  "text": "gone",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.94,
+  "end": 48.752,
+  "text": "unnoticed",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 48.752,
+  "end": 48.938,
+  "text": "from",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 48.938,
+  "end": 49.971,
+  "text": "the ground",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 49.971,
+  "end": 50.424,
+  "text": "The best",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 50.424,
+  "end": 51.109,
+  "text": "guess",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 51.109,
+  "end": 51.504,
+  "text": "then",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 51.504,
+  "end": 52.548,
+  "text": "and now",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 52.548,
+  "end": 53.071,
+  "text": "a flock",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 53.071,
+  "end": 53.744,
+  "text": "of vultures",
+  "y": 0.24,
+  "gold": true
+ },
+ {
+  "start": 53.744,
+  "end": 54.081,
+  "text": "passed",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 54.081,
+  "end": 54.29,
+  "text": "over",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 54.29,
+  "end": 54.778,
+  "text": "the Crouch",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 54.778,
+  "end": 55.149,
+  "text": "farm",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 55.149,
+  "end": 55.869,
+  "text": "and emptied",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 55.869,
+  "end": 56.078,
+  "text": "their",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 56.078,
+  "end": 57.111,
+  "text": "stomachs",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 57.111,
+  "end": 58.087,
+  "text": "Proof?",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 58.087,
+  "end": 59.236,
+  "text": "Not quite",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 59.236,
+  "end": 60.049,
+  "text": "A DNA",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 60.049,
+  "end": 60.432,
+  "text": "test",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 60.432,
+  "end": 61.837,
+  "text": "in 2004",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 61.837,
+  "end": 62.336,
+  "text": "couldn't",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 62.336,
+  "end": 62.743,
+  "text": "even",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 62.743,
+  "end": 63.195,
+  "text": "name",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 63.195,
+  "end": 64.252,
+  "text": "the animal",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 64.252,
+  "end": 64.728,
+  "text": "A piece",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 64.728,
+  "end": 65.03,
+  "text": "of it",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 65.03,
+  "end": 65.39,
+  "text": "still",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 65.39,
+  "end": 65.692,
+  "text": "sits",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 65.692,
+  "end": 65.912,
+  "text": "in a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 65.912,
+  "end": 66.4,
+  "text": "jar at",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 66.4,
+  "end": 67.259,
+  "text": "Transylvania",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 67.259,
+  "end": 68.56,
+  "text": "University",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 68.56,
+  "end": 69.129,
+  "text": "Forecast",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 69.129,
+  "end": 69.582,
+  "text": "for Bath",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 69.582,
+  "end": 70.406,
+  "text": "County",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 70.406,
+  "end": 70.743,
+  "text": "clear",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 70.743,
+  "end": 71.648,
+  "text": "skies",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 71.648,
+  "end": 72.101,
+  "text": "chance",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 72.101,
+  "end": 73.564,
+  "text": "of regurgitation",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 73.564,
+  "end": 74.005,
+  "text": "Case",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 74.005,
+  "end": 75.097,
+  "text": "closed",
+  "y": 0.24,
+  "gold": false
+ },
+ {
+  "start": 75.097,
+  "end": 76.449,
+  "text": "Hex out",
+  "y": 0.24,
+  "gold": false
+ }
+]
