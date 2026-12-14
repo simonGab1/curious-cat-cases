@@ -58,4 +58,8 @@ for d in api('contents/episodes') or []:
 order = {'working': 0, 'rendering': 0, 'finishing': 0, 'uploading': 0, 'planning': 1, 'voice': 1, 'composing': 1, 'painting': 1,
          'queued': 2, 'failed': 3, 'ready': 4, 'skipped': 5, 'posted': 6}
 eps.sort(key=lambda e: (order.get(e['stage'], 9), e['id']))
+# a run works on one episode at a time: if one reports live progress, the others are waiting their turn
+if any(e['stage'] not in ('working', 'queued', 'ready', 'posted', 'failed', 'skipped') for e in eps):
+    for e in eps:
+        if e['stage'] == 'working': e['stage'] = 'queued'; e['gh_step'] = None; e['started'] = None
 print(json.dumps({'episodes': eps, 'synced_at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}))

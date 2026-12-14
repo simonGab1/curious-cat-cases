@@ -54,6 +54,10 @@ For each, oldest first:
 3. Run `python3 pipeline/check_episode.py episodes/<id>/episode.json` and fix everything it reports.
 4. Commit only that folder and push to `main` (pull with rebase first). The push starts production.
 5. Update the script's document: `status: "in_production"`, `episode_id: "<id>"`.
+6. After the last push of the run, refresh the control room's production status so the owner sees it at
+   once: wait about 60 seconds (so GitHub has started the run), run
+   `python3 pipeline/dashboard_state.py simonGab1/curious-cat-cases > /tmp/state.json`, then `db_get`
+   `pipeline/state` and `db_write` it (`op: "set"`, the JSON from that file, `ifVersion` from the read).
 
 ## Deleted scripts
 
