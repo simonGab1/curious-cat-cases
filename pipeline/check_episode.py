@@ -1,0 +1,83 @@
+"""Check an episode.json before it goes into production. Prints problems; exits 1 if any.
+
+usage: python3 pipeline/check_episode.py episodes/<id>/episode.json
+"""
+import json, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+KINDS = ('sky', 'far', 'ground', 'near')
+MOVES = {'push', 'pushFast', 'pull', 'panL', 'panR', 'rise', 'drop', 'hold'}
+SIGNOFF = 'Case closed. Hex out.'
+
+
+def norm(t):
+    return re.sub(r'[^a-z0-9 ]+', '', t.lower().replace('-', ' ')).split()
+
+
+def check(path):
+    E = json.load(open(path)); bad = []
+    idx = json.load(open(os.path.join(ROOT, 'bank', 'index.json')))
+    for k in ('id', 'title', 'description', 'tags', 'script', 'scenes', 'shots'):
+        if not E.get(k): bad.append(f'missing {k}')
+    if os.path.basename(os.path.dirname(os.path.abspath(path))) != E.get('id'):
+        bad.append('id must match the folder name')
+    if not E.get('test') and len(E.get('sources') or []) < 2:
+        bad.append('real episodes need at least 2 sources (list of {title, url})')
+    for s in E.get('sources') or []:
+        if not str(s.get('url', '')).startswith('https://'): bad.append(f'source without an https url: {s}')
+    if 'Sources:' not in E.get('description', '') and not E.get('test'):
+        bad.append('description must contain a "Sources:" line')
+    script = E.get('script', '')
+    if not script.rstrip().endswith(SIGNOFF): bad.append('script must end with the sign-off')
+    words = len(script.split())
+    if not 130 <= words <= 210: bad.append(f'script is {words} words (aim for 150-185)')
+
+    new = {kl: {a['id']: a for a in E.get(kl, [])} for kl in ('new_elements', 'new_cast', 'new_props')}
+    have_el = set(idx.get('elements', {})) | set(new['new_elements'])
+    have_cast = set(idx.get('cast', {})) | set(new['new_cast'])
+    have_prop = set(idx.get('props', {})) | set(new['new_props'])
+    for a in new['new_elements'].values():
+        if a.get('kind') not in KINDS: bad.append(f"new element {a['id']}: kind must be one of {KINDS}")
+        for f in ('prompt', 'tags', 'light'):
+            if not a.get(f): bad.append(f"new element {a['id']}: missing {f}")
+    for kl in ('new_cast', 'new_props'):
+        for a in new[kl].values():
+            if not a.get('prompt'): bad.append(f"{kl} {a['id']}: missing prompt")
+    for name, sc in (E.get('scenes') or {}).items():
+        if isinstance(sc, str):
+            if sc not in idx.get('locations', {}): bad.append(f'scene {name}: unknown bank location {sc}')
+            continue
+        for kind, el in sc.items():
+            if kind not in KINDS: bad.append(f'scene {name}: layer {kind} is not one of {KINDS}')
+            if el not in have_el: bad.append(f'scene {name}: element {el} is neither in the bank nor in new_elements')
+
+    words_n = norm(script); pos = 0; zooms = 0
+    for i, s in enumerate(E.get('shots', [])):
+        cue = norm(s.get('cue', ''))
+        found = next((j for j in range(pos, len(words_n) - len(cue) + 1) if words_n[j:j + len(cue)] == cue), None) if cue else None
+        if found is None: bad.append(f'shot {i}: cue "{s.get("cue")}" not found in the script after the previous cue')
+        else: pos = found
+        sc = s.get('scene', ''); base = sc.split(':', 1)[1] if sc.startswith('insert:') else sc
+        if base not in (E.get('scenes') or {}): bad.append(f'shot {i}: unknown scene {sc}')
+        if s.get('move', 'push') not in MOVES: bad.append(f'shot {i}: unknown move {s.get("move")}')
+        for c in s.get('cast', []) or []:
+            if c.get('id') not in have_cast: bad.append(f'shot {i}: unknown cast {c.get("id")}')
+        p = s.get('prop')
+        if p and p.get('id') not in have_prop: bad.append(f'shot {i}: unknown prop {p.get("id")}')
+        if sc.startswith('insert:') and not p: bad.append(f'shot {i}: an insert shot needs a prop')
+        if s.get('zoom', 1) > 1:
+            zooms += 1
+            if not (s.get('cast') or p): bad.append(f'shot {i}: zoom only on a shot with a cast member or prop')
+    if zooms > 3: bad.append(f'{zooms} close-ups (at most 3)')
+    if E.get('shots') and not norm(E['shots'][-1].get('cue', '')) == norm('Case closed'):
+        bad.append('last shot must be the sign-off, cue "Case closed", with Hex on screen')
+    n = len(E.get('shots', []))
+    if n and not 14 <= n <= 32: bad.append(f'{n} shots (aim for one every 2-4 s: about 18-28)')
+    return bad
+
+
+if __name__ == '__main__':
+    problems = check(sys.argv[1])
+    for p in problems: print('-', p)
+    print('ok' if not problems else f'{len(problems)} problem(s)')
+    sys.exit(1 if problems else 0)
