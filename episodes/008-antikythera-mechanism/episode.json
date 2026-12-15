@@ -1,0 +1,721 @@
+{
+ "id": "008-antikythera-mechanism",
+ "test": false,
+ "publish_at": null,
+ "title": "The 2,000-Year-Old Computer From the Sea #shorts",
+ "description": "In 1901 divers raised a shoebox-sized lump from a Greek shipwreck. Inside were gears that modelled the sky. Hex opens the oldest computer we know.\n\nSources:\nScience Museum blog: Ancient Greek computing https://blog.sciencemuseum.org.uk/ancient-greek-computing/\nComputer History Museum: A Classical Wonder, the Antikythera Mechanism https://www.computerhistory.org/revolution/calculators/1/42\nLinda Hall Library: Scientist of the Day, the Antikythera Mechanism https://www.lindahall.org/about/news/scientist-of-the-day/the-antikythera-mechanism/\nHistory.com: The Antikythera mechanism, an ancient computer https://history.com/news/antikythera-mechanism-ancient-computer-secrets\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "unsolved",
+  "true story",
+  "history",
+  "shorts",
+  "curious cat cases",
+  "antikythera mechanism",
+  "ancient greece",
+  "archaeology",
+  "shipwreck"
+ ],
+ "keywords": [
+  "shoebox",
+  "computer",
+  "Antikythera",
+  "shipwreck",
+  "statues",
+  "gearwheels",
+  "Gears",
+  "X-rays",
+  "eclipses",
+  "Olympic",
+  "unsolved",
+  "Athens"
+ ],
+ "script": "In 1901, divers pulled a corroded lump about the size of a shoebox out of the sea. It turned out to be a computer, built more than two thousand years ago. In 1900, sponge divers sheltering from a storm off the Greek island of Antikythera found a shipwreck. It had gone down around sixty B.C., loaded with bronze and marble statues. The lump sat almost ignored. Then, in 1902, someone noticed gearwheels inside it. Gears, from the ancient world. Over the next century, the guesses piled up. A navigation instrument? A much later clock? Wait. X-rays and computer scans found dozens of tiny bronze gears, with teeth about a millimeter long, and hidden engraved instructions. It showed the sun, the moon and the five known planets, predicted eclipses, and kept count of the Olympic Games. Who built it is still unsolved. The best guess is a single high-end Greek workshop, around a hundred B.C. Today its eighty-two fragments rest in the National Archaeological Museum in Athens. Ancient Greece built a pocket universe. Then it sank. Case closed. Hex out.",
+ "sources": [
+  {
+   "title": "Science Museum blog: Ancient Greek computing",
+   "url": "https://blog.sciencemuseum.org.uk/ancient-greek-computing/"
+  },
+  {
+   "title": "Computer History Museum: A Classical Wonder, the Antikythera Mechanism",
+   "url": "https://www.computerhistory.org/revolution/calculators/1/42"
+  },
+  {
+   "title": "Linda Hall Library: Scientist of the Day, the Antikythera Mechanism",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/the-antikythera-mechanism/"
+  },
+  {
+   "title": "History.com: The Antikythera mechanism, an ancient computer",
+   "url": "https://history.com/news/antikythera-mechanism-ancient-computer-secrets"
+  }
+ ],
+ "new_elements": [
+  {
+   "id": "sky_aegean_day",
+   "kind": "sky",
+   "prompt": "a clear bright Aegean afternoon sky, deep blue fading to pale teal near the horizon, a few small soft white clouds",
+   "tags": [
+    "day",
+    "aegean",
+    "greece",
+    "clear",
+    "summer"
+   ],
+   "time": "day",
+   "light": "bright Mediterranean afternoon sun from the upper left, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "far_antikythera_island",
+   "kind": "far",
+   "ref": "sky_aegean_day",
+   "prompt": "a small rocky Greek island with steep brown cliffs and dry green scrub, low and long, sitting on the horizon line in the distance",
+   "tags": [
+    "island",
+    "greece",
+    "antikythera",
+    "cliffs",
+    "aegean"
+   ],
+   "time": "day",
+   "light": "bright Mediterranean afternoon sun from the upper left, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_aegean_sea",
+   "kind": "ground",
+   "ref": "sky_aegean_day",
+   "prompt": "calm deep turquoise Aegean sea receding to the horizon, gentle ripples and sun glints, open water only, no boats",
+   "tags": [
+    "sea",
+    "aegean",
+    "water",
+    "calm",
+    "day"
+   ],
+   "time": "day",
+   "light": "bright Mediterranean afternoon sun from the upper left, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "sky_aegean_storm",
+   "kind": "sky",
+   "prompt": "a stormy grey daytime sky over the sea, heavy dark rain clouds rolling in, a thin pale band of light low on the horizon",
+   "tags": [
+    "storm",
+    "clouds",
+    "day",
+    "aegean",
+    "grey"
+   ],
+   "time": "day",
+   "light": "flat grey storm light from the upper left, cool teal and indigo shadows, small warm gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "far_antikythera_island_storm",
+   "kind": "far",
+   "ref": "sky_aegean_storm",
+   "prompt": "a small rocky Greek island with steep dark cliffs, low and long, sitting on the horizon line in the distance, a little sheltered cove at its foot, under storm light",
+   "tags": [
+    "island",
+    "greece",
+    "antikythera",
+    "cliffs",
+    "storm"
+   ],
+   "time": "day",
+   "light": "flat grey storm light from the upper left, cool teal and indigo shadows, small warm gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_aegean_rough_sea",
+   "kind": "ground",
+   "ref": "sky_aegean_storm",
+   "prompt": "rough grey-teal sea with white-capped waves receding to the horizon, open water only, no boats",
+   "tags": [
+    "sea",
+    "storm",
+    "waves",
+    "aegean",
+    "rough"
+   ],
+   "time": "day",
+   "light": "flat grey storm light from the upper left, cool teal and indigo shadows, small warm gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_seabed_wreck",
+   "kind": "ground",
+   "ref": "sky_deep_ocean",
+   "prompt": "a sandy seabed deep underwater with the scattered broken timbers of an ancient wooden shipwreck, toppled clay amphorae half buried in sand, seagrass and rocks, receding into blue gloom",
+   "tags": [
+    "underwater",
+    "seabed",
+    "shipwreck",
+    "ancient",
+    "amphorae"
+   ],
+   "time": "day",
+   "light": "faint blue light filtering from far above, deep indigo shadows, small warm gold glints",
+   "camera": "eye level"
+  },
+  {
+   "id": "room_museum_athens",
+   "kind": "ground",
+   "template": "backdrop",
+   "prompt": "a grand old museum gallery in Athens: pale marble floor, tall classical columns, glass display cases on wooden stands along the walls, ancient bronze and stone fragments behind glass, an empty central space",
+   "tags": [
+    "interior",
+    "museum",
+    "athens",
+    "greece",
+    "display cases",
+    "day"
+   ],
+   "time": "day",
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows",
+   "camera": "eye level"
+  }
+ ],
+ "new_cast": [
+  {
+   "id": "sponge_diver_1900",
+   "prompt": "a Greek sponge diver around 1900 in a heavy canvas diving suit and round brass diving helmet with small windows, lead boots, holding a corroded greenish lump in both hands",
+   "tags": [
+    "diver",
+    "1900",
+    "helmet",
+    "greece",
+    "sponge diver"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo shadows, small warm gold glints"
+  },
+  {
+   "id": "museum_curator_1902",
+   "prompt": "a museum archaeologist in 1902 clothes: dark suit, waistcoat, round spectacles and a moustache, bending forward to peer through a magnifying glass at something in his hand, surprised",
+   "tags": [
+    "man",
+    "1902",
+    "archaeologist",
+    "museum",
+    "magnifying glass"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  }
+ ],
+ "new_props": [
+  {
+   "id": "corroded_lump",
+   "prompt": "a shoebox-sized lump of corroded green-brown bronze and crusty sea deposits, cracked, with the faint edge of a tiny gearwheel showing in one crack",
+   "tags": [
+    "lump",
+    "bronze",
+    "corroded",
+    "artifact"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  {
+   "id": "sponge_divers_boat",
+   "prompt": "a small wooden Greek sponge-diving boat around 1900 with one mast, furled sail, a few sailors and an air pump on deck, seen from the side",
+   "tags": [
+    "boat",
+    "sailing",
+    "greece",
+    "1900",
+    "divers"
+   ],
+   "light": "bright Mediterranean afternoon sun from the upper left, warm gold highlights, cool teal shadows"
+  },
+  {
+   "id": "statues_fallen",
+   "prompt": "a bronze statue of a young man and a white marble statue lying on their sides together, ancient Greek, partly encrusted with sea growth",
+   "tags": [
+    "statues",
+    "bronze",
+    "marble",
+    "ancient",
+    "greek"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo shadows, small warm gold glints"
+  },
+  {
+   "id": "gear_closeup",
+   "prompt": "a single ancient corroded bronze gearwheel with small triangular teeth, green patina, cracked",
+   "tags": [
+    "gear",
+    "bronze",
+    "ancient",
+    "corroded"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  {
+   "id": "astrolabe_brass",
+   "prompt": "an antique brass navigation instrument: a round astrolabe with engraved rings and a pointer arm",
+   "tags": [
+    "navigation",
+    "instrument",
+    "brass",
+    "astrolabe"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  {
+   "id": "xray_scan_screen",
+   "prompt": "a modern computer monitor showing a glowing blue x-ray scan of a corroded lump with many interlocking gearwheels visible inside",
+   "tags": [
+    "screen",
+    "x-ray",
+    "scan",
+    "gears",
+    "modern"
+   ],
+   "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
+  },
+  {
+   "id": "tiny_gears",
+   "prompt": "a cluster of tiny interlocking bronze gearwheels with very fine small teeth, a coin-sized scale, warm bronze",
+   "tags": [
+    "gears",
+    "tiny",
+    "bronze",
+    "mechanism"
+   ],
+   "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
+  },
+  {
+   "id": "engraved_inscription",
+   "prompt": "a small corroded bronze plate covered in rows of tiny engraved ancient Greek letters",
+   "tags": [
+    "inscription",
+    "greek",
+    "bronze",
+    "letters",
+    "instructions"
+   ],
+   "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
+  },
+  {
+   "id": "mechanism_reconstruction",
+   "prompt": "a reconstructed ancient Greek bronze calculating device in a wooden case: a big front dial with zodiac rings, a golden sun pointer, a silver moon ball and small coloured planet markers, a hand crank on the side",
+   "tags": [
+    "mechanism",
+    "reconstruction",
+    "dials",
+    "planets",
+    "sun",
+    "moon"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  {
+   "id": "eclipse_dial",
+   "prompt": "a round bronze dial with a long spiral groove and small engraved glyphs along it, a pointer in the centre",
+   "tags": [
+    "dial",
+    "eclipse",
+    "spiral",
+    "bronze"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  {
+   "id": "olympic_dial",
+   "prompt": "a small round bronze dial divided into four sections with tiny engraved Greek words, a single pointer, like a four-year calendar",
+   "tags": [
+    "dial",
+    "olympics",
+    "games",
+    "calendar",
+    "bronze"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  {
+   "id": "greek_workshop_bench",
+   "prompt": "an ancient Greek bronze-worker's wooden workbench with small files, a hammer, compasses and half-finished bronze gearwheels laid out",
+   "tags": [
+    "workshop",
+    "ancient",
+    "greek",
+    "tools",
+    "gears"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  {
+   "id": "fragments_case",
+   "prompt": "a museum glass display case on a wooden stand holding many small green corroded bronze fragments laid out in rows",
+   "tags": [
+    "museum",
+    "display case",
+    "fragments",
+    "bronze"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  }
+ ],
+ "scenes": {
+  "aegean": {
+   "sky": "sky_aegean_day",
+   "far": "far_antikythera_island",
+   "ground": "ground_aegean_sea"
+  },
+  "storm": {
+   "sky": "sky_aegean_storm",
+   "far": "far_antikythera_island_storm",
+   "ground": "ground_aegean_rough_sea"
+  },
+  "seabed": {
+   "sky": "sky_deep_ocean",
+   "ground": "ground_seabed_wreck"
+  },
+  "museum": {
+   "ground": "room_museum_athens"
+  },
+  "lab": {
+   "ground": "room_dating_lab_modern"
+  },
+  "pier": {
+   "sky": "sky_night_storm_clouds",
+   "far": "far_lighthouse_island",
+   "ground": "ground_night_sea",
+   "near": "near_wooden_pier_railing"
+  }
+ },
+ "scenes_light": {
+  "aegean": "day",
+  "storm": "day",
+  "seabed": "night",
+  "museum": "day",
+  "lab": "day",
+  "pier": "night"
+ },
+ "shots": [
+  {
+   "cue": "In 1901, divers pulled",
+   "scene": "seabed",
+   "move": "push",
+   "cast": [
+    {
+     "id": "sponge_diver_1900",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "a corroded lump about",
+   "scene": "insert:seabed",
+   "move": "hold",
+   "prop": {
+    "id": "corroded_lump",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "out of the sea",
+   "scene": "aegean",
+   "move": "pull",
+   "prop": {
+    "id": "sponge_divers_boat",
+    "x": 0.4,
+    "y": 0.6,
+    "h": 0.14,
+    "anim": "drift",
+    "walk": [
+     0.08,
+     0
+    ]
+   }
+  },
+  {
+   "cue": "It turned out to",
+   "scene": "insert:museum",
+   "move": "push",
+   "prop": {
+    "id": "mechanism_reconstruction",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "In 1900, sponge divers",
+   "scene": "storm",
+   "move": "push",
+   "prop": {
+    "id": "sponge_divers_boat",
+    "x": 0.35,
+    "y": 0.6,
+    "h": 0.14,
+    "anim": "drift",
+    "walk": [
+     0.1,
+     0
+    ]
+   }
+  },
+  {
+   "cue": "off the Greek island",
+   "scene": "storm",
+   "move": "pull"
+  },
+  {
+   "cue": "found a shipwreck",
+   "scene": "seabed",
+   "move": "push",
+   "cast": [
+    {
+     "id": "sponge_diver_1900",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "loaded with bronze and",
+   "scene": "insert:seabed",
+   "move": "push",
+   "prop": {
+    "id": "statues_fallen",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "The lump sat almost",
+   "scene": "insert:museum",
+   "move": "hold",
+   "prop": {
+    "id": "corroded_lump",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Then, in 1902, someone",
+   "scene": "museum",
+   "move": "push",
+   "cast": [
+    {
+     "id": "museum_curator_1902",
+     "x": 0.5,
+     "y": 0.88,
+     "h": 0.46
+    }
+   ]
+  },
+  {
+   "cue": "noticed gearwheels inside it",
+   "scene": "insert:museum",
+   "move": "push",
+   "prop": {
+    "id": "gear_closeup",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "Gears, from the ancient",
+   "scene": "insert:museum",
+   "move": "hold",
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "gear_closeup",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "Over the next century",
+   "scene": "pier",
+   "move": "push",
+   "hex": {
+    "mood": "smug"
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  },
+  {
+   "cue": "A navigation instrument",
+   "scene": "insert:storm",
+   "move": "push",
+   "prop": {
+    "id": "astrolabe_brass",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "A much later clock",
+   "scene": "insert:museum",
+   "move": "hold",
+   "prop": {
+    "id": "wall_clock",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "Wait.",
+   "scene": "pier",
+   "move": "pushFast",
+   "hex": {
+    "mood": "wide"
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  },
+  {
+   "cue": "X-rays and computer scans",
+   "scene": "lab",
+   "move": "push",
+   "prop": {
+    "id": "xray_scan_screen",
+    "x": 0.5,
+    "y": 0.62,
+    "h": 0.2
+   }
+  },
+  {
+   "cue": "found dozens of tiny",
+   "scene": "insert:lab",
+   "move": "push",
+   "prop": {
+    "id": "tiny_gears",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "with teeth about a",
+   "scene": "insert:lab",
+   "move": "hold",
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "tiny_gears",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "and hidden engraved instructions",
+   "scene": "insert:lab",
+   "move": "push",
+   "prop": {
+    "id": "engraved_inscription",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "It showed the sun",
+   "scene": "insert:museum",
+   "move": "push",
+   "prop": {
+    "id": "mechanism_reconstruction",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "predicted eclipses",
+   "scene": "insert:museum",
+   "move": "hold",
+   "prop": {
+    "id": "eclipse_dial",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "and kept count of",
+   "scene": "insert:museum",
+   "move": "push",
+   "prop": {
+    "id": "olympic_dial",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "Who built it is",
+   "scene": "museum",
+   "move": "pull"
+  },
+  {
+   "cue": "The best guess is",
+   "scene": "insert:museum",
+   "move": "push",
+   "prop": {
+    "id": "greek_workshop_bench",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "Today its eighty-two fragments",
+   "scene": "museum",
+   "move": "push",
+   "prop": {
+    "id": "fragments_case",
+    "x": 0.5,
+    "y": 0.66,
+    "h": 0.22
+   }
+  },
+  {
+   "cue": "Ancient Greece built a",
+   "scene": "insert:museum",
+   "move": "hold",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "mechanism_reconstruction",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "Then it sank",
+   "scene": "seabed",
+   "move": "drop"
+  },
+  {
+   "cue": "Case closed",
+   "scene": "pier",
+   "move": "hold",
+   "hex": {
+    "mood": "smug"
+   },
+   "fx": {
+    "fog": 0.4
+   }
+  }
+ ],
+ "applied_insights": []
+}
