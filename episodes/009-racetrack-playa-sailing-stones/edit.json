@@ -1,0 +1,438 @@
+{
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 3.6350000000000002,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "In Death Valley, rocks",
+   "prop": {
+    "id": "sliding_rock",
+    "x": 576.0,
+    "y": 1720.32,
+    "h": 0.14
+   }
+  },
+  {
+   "start": 3.635,
+   "end": 5.840999999999999,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "slide across the desert",
+   "prop": {
+    "id": "sliding_rock",
+    "x": 529.9200000000001,
+    "y": 1720.32,
+    "h": 0.14,
+    "anim": "drift",
+    "move": [
+     92.16,
+     -61.44
+    ]
+   }
+  },
+  {
+   "start": 5.841,
+   "end": 8.987,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "pull",
+   "grade": 15921128,
+   "cue": "For decades, nobody ever"
+  },
+  {
+   "start": 8.987,
+   "end": 13.642999999999999,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "The place is Racetrack"
+  },
+  {
+   "start": 13.643,
+   "end": 15.535,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "Hundreds of stones sit",
+   "prop": {
+    "id": "stones_group",
+    "x": 576.0,
+    "y": 1474.56,
+    "h": 0.1
+   }
+  },
+  {
+   "start": 15.535,
+   "end": 19.308,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "each one at the",
+   "prop": {
+    "id": "sliding_rock",
+    "x": 576.0,
+    "y": 1761.28,
+    "h": 0.14
+   }
+  },
+  {
+   "start": 19.308,
+   "end": 22.675,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "rise",
+   "grade": 15921128,
+   "cue": "Some trails stretch for"
+  },
+  {
+   "start": 22.675,
+   "end": 25.218,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "And the trails are",
+   "insert": true,
+   "prop": {
+    "id": "rocks_pair",
+    "anim": "float",
+    "size": 0.55,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 25.218,
+   "end": 30.28,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "Rocks far apart turn",
+   "prop": {
+    "id": "rocks_pair",
+    "x": 483.84,
+    "y": 1638.4,
+    "h": 0.14,
+    "anim": "drift",
+    "move": [
+     115.2,
+     -81.92
+    ]
+   }
+  },
+  {
+   "start": 30.28,
+   "end": 32.021,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pier",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "So people guessed",
+   "fog": 0.4,
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  },
+  {
+   "start": 32.021,
+   "end": 33.913000000000004,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "Hurricane-force winds",
+   "insert": true,
+   "prop": {
+    "id": "wind_gust_swirl",
+    "anim": "jitter",
+    "size": 0.55,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 33.913,
+   "end": 35.272,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "Dust devils",
+   "prop": {
+    "id": "dust_devil",
+    "x": 403.2,
+    "y": 1269.76,
+    "h": 0.3,
+    "anim": "drift",
+    "move": [
+     230.4,
+     0
+    ]
+   }
+  },
+  {
+   "start": 35.272,
+   "end": 37.21,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "Slick films of algae",
+   "insert": true,
+   "prop": {
+    "id": "algae_slime",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 37.21,
+   "end": 39.149,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "Thick sheets of ice",
+   "insert": true,
+   "prop": {
+    "id": "ice_sheet_thick",
+    "anim": "float",
+    "size": 0.55,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 39.149,
+   "end": 39.985,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pier",
+   "move": "pushFast",
+   "grade": 12371164,
+   "cue": "Wait.",
+   "fog": 0.4,
+   "hex": {
+    "size": 0.27,
+    "mood": "wide"
+   }
+  },
+  {
+   "start": 39.985,
+   "end": 44.327,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "In 2011, scientist Richard",
+   "cast": [
+    {
+     "id": "field_scientists_pair",
+     "x": 576.0,
+     "y": 1802.24,
+     "h": 0.46,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 44.327,
+   "end": 48.448,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "brought in their own",
+   "insert": true,
+   "prop": {
+    "id": "gps_rock",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 48.448,
+   "end": 50.457,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "and set up a",
+   "prop": {
+    "id": "weather_station",
+    "x": 691.1999999999999,
+    "y": 1515.52,
+    "h": 0.24
+   }
+  },
+  {
+   "start": 50.457,
+   "end": 54.300000000000004,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "One of them expected",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "cast": [
+    {
+     "id": "field_scientists_pair",
+     "x": 576.0,
+     "y": 1802.24,
+     "h": 0.46,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 54.3,
+   "end": 57.806000000000004,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "Then, on December twenty-first",
+   "insert": true,
+   "prop": {
+    "id": "calendar_dec_2013",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 57.806,
+   "end": 60.964,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "the ice on a",
+   "prop": {
+    "id": "ice_panel_thin",
+    "x": 576.0,
+    "y": 1638.4,
+    "h": 0.12,
+    "anim": "jitter"
+   }
+  },
+  {
+   "start": 60.964,
+   "end": 62.601,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "just before noon",
+   "insert": true,
+   "prop": {
+    "id": "clock_1150",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 62.601,
+   "end": 65.46799999999999,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "Panels of ice only",
+   "insert": true,
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "ice_panel_thin",
+    "anim": "float",
+    "size": 0.6,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 65.468,
+   "end": 67.163,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "pushed by a light",
+   "prop": {
+    "id": "ice_panel_thin",
+    "x": 460.8,
+    "y": 1638.4,
+    "h": 0.12,
+    "anim": "drift",
+    "move": [
+     115.2,
+     -40.96
+    ]
+   }
+  },
+  {
+   "start": 67.163,
+   "end": 70.356,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "shoved the rocks along",
+   "prop": {
+    "id": "sliding_rock",
+    "x": 460.8,
+    "y": 1720.32,
+    "h": 0.14,
+    "anim": "drift",
+    "move": [
+     138.24,
+     -61.44
+    ]
+   }
+  },
+  {
+   "start": 70.356,
+   "end": 72.249,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "Seven hundred pounds of",
+   "prop": {
+    "id": "sliding_rock",
+    "x": 576.0,
+    "y": 1720.32,
+    "h": 0.16
+   }
+  },
+  {
+   "start": 72.249,
+   "end": 74.98899999999999,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "bullied by ice thinner",
+   "insert": true,
+   "prop": {
+    "id": "ice_panel_thin",
+    "anim": "float",
+    "size": 0.6,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 74.989,
+   "end": 77.561,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pier",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "Case closed",
+   "fog": 0.4,
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  }
+ ]
+}

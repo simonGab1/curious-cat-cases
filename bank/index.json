@@ -342,6 +342,20 @@
     "magnifying glass"
    ],
    "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  "field_scientists_pair": {
+   "file": "cast/field_scientists_pair.png",
+   "kind": "cast",
+   "w": 1007,
+   "h": 1342,
+   "tags": [
+    "scientists",
+    "field",
+    "desert",
+    "team",
+    "gps"
+   ],
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
   }
  },
  "props": {
@@ -1087,6 +1101,162 @@
     "bronze"
    ],
    "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  "sliding_rock": {
+   "file": "props/sliding_rock.png",
+   "kind": "prop",
+   "w": 1010,
+   "h": 661,
+   "tags": [
+    "rock",
+    "boulder",
+    "desert",
+    "stone"
+   ],
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
+  },
+  "stones_group": {
+   "file": "props/stones_group.png",
+   "kind": "prop",
+   "w": 1040,
+   "h": 689,
+   "tags": [
+    "rocks",
+    "stones",
+    "group",
+    "desert"
+   ],
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
+  },
+  "rocks_pair": {
+   "file": "props/rocks_pair.png",
+   "kind": "prop",
+   "w": 925,
+   "h": 631,
+   "tags": [
+    "rocks",
+    "pair",
+    "synchronized",
+    "desert"
+   ],
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
+  },
+  "wind_gust_swirl": {
+   "file": "props/wind_gust_swirl.png",
+   "kind": "prop",
+   "w": 1034,
+   "h": 844,
+   "tags": [
+    "wind",
+    "gust",
+    "hurricane",
+    "swirl"
+   ],
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
+  },
+  "dust_devil": {
+   "file": "props/dust_devil.png",
+   "kind": "prop",
+   "w": 987,
+   "h": 1004,
+   "tags": [
+    "dust devil",
+    "whirlwind",
+    "desert",
+    "dust"
+   ],
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
+  },
+  "algae_slime": {
+   "file": "props/algae_slime.png",
+   "kind": "prop",
+   "w": 967,
+   "h": 461,
+   "tags": [
+    "algae",
+    "slime",
+    "film",
+    "theory"
+   ],
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
+  },
+  "ice_sheet_thick": {
+   "file": "props/ice_sheet_thick.png",
+   "kind": "prop",
+   "w": 1136,
+   "h": 743,
+   "tags": [
+    "ice",
+    "sheet",
+    "thick",
+    "slab"
+   ],
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
+  },
+  "ice_panel_thin": {
+   "file": "props/ice_panel_thin.png",
+   "kind": "prop",
+   "w": 1046,
+   "h": 515,
+   "tags": [
+    "ice",
+    "thin",
+    "panel",
+    "window"
+   ],
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
+  },
+  "gps_rock": {
+   "file": "props/gps_rock.png",
+   "kind": "prop",
+   "w": 939,
+   "h": 520,
+   "tags": [
+    "rock",
+    "gps",
+    "logger",
+    "experiment"
+   ],
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
+  },
+  "weather_station": {
+   "file": "props/weather_station.png",
+   "kind": "prop",
+   "w": 591,
+   "h": 1043,
+   "tags": [
+    "weather station",
+    "tripod",
+    "anemometer",
+    "science"
+   ],
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
+  },
+  "calendar_dec_2013": {
+   "file": "props/calendar_dec_2013.png",
+   "kind": "prop",
+   "w": 816,
+   "h": 917,
+   "tags": [
+    "calendar",
+    "date",
+    "december",
+    "2013"
+   ],
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
+  },
+  "clock_1150": {
+   "file": "props/clock_1150.png",
+   "kind": "prop",
+   "w": 882,
+   "h": 907,
+   "tags": [
+    "clock",
+    "11:50",
+    "noon",
+    "brass"
+   ],
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
   }
  },
  "elements": {
@@ -1900,6 +2070,75 @@
    ],
    "time": "day",
    "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows",
+   "camera": "eye level"
+  },
+  "sky_desert_winter_day": {
+   "file": "elements/sky_desert_winter_day.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "day",
+    "desert",
+    "winter",
+    "clear",
+    "death valley"
+   ],
+   "time": "day",
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "far_desert_mountains": {
+   "file": "elements/far_desert_mountains.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "mountains",
+    "desert",
+    "death valley",
+    "rocky",
+    "distant"
+   ],
+   "time": "day",
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_dry_playa": {
+   "file": "elements/ground_dry_playa.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "playa",
+    "lakebed",
+    "desert",
+    "cracked mud",
+    "trails",
+    "racetrack"
+   ],
+   "time": "day",
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_playa_shallow_pond": {
+   "file": "elements/ground_playa_shallow_pond.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "playa",
+    "pond",
+    "shallow water",
+    "winter",
+    "desert"
+   ],
+   "time": "day",
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows",
+   "horizon": 0.5,
    "camera": "eye level"
   }
  }
