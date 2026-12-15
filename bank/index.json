@@ -302,6 +302,18 @@
     "surprised"
    ],
    "light": "warm morning light through a small window on the left, cool teal shadows inside the log room"
+  },
+  "scientist_victorian": {
+   "file": "cast/scientist_victorian.png",
+   "kind": "cast",
+   "w": 1085,
+   "h": 1464,
+   "tags": [
+    "scientist",
+    "victorian",
+    "microscope"
+   ],
+   "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
   }
  },
  "props": {
@@ -857,6 +869,19 @@
     "sky"
    ],
    "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
+  },
+  "vulture_flock": {
+   "file": "props/vulture_flock.png",
+   "kind": "prop",
+   "w": 951,
+   "h": 852,
+   "tags": [
+    "vultures",
+    "flock",
+    "birds",
+    "sky"
+   ],
+   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
   }
  },
  "elements": {
