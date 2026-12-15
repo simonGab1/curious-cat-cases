@@ -42,6 +42,8 @@ for d in api('contents/episodes') or []:
     if E is None: continue          # not a pipeline episode (e.g. an old hand-made test)
     S = file_json(f'episodes/{eid}/status.json') or {}
     L = live.get(eid, {})
+    if not S and L.get('stage') in ('ready', 'posted', 'skipped', 'failed'):
+        L = {}       # the episode was reset for a re-render: its old live record no longer applies
     final = S.get('state') in ('ready', 'posted', 'skipped')
     stage = S['state'] if final else (L.get('stage') or ('failed' if S.get('state') == 'failed' else 'working' if active else 'queued'))
     eps.append({'id': eid, 'title': E.get('title', eid).replace(' #shorts', ''), 'test': bool(E.get('test')),
