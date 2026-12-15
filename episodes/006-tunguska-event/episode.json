@@ -164,7 +164,7 @@
  "new_cast": [
   {
    "id": "farmer_thrown_1908",
-   "prompt": "a bearded Siberian farmer in a 1908 peasant shirt and boots, being thrown backwards off his wooden chair, arms flung out, hat flying, astonished",
+   "prompt": "a bearded Siberian farmer in a 1908 peasant shirt and boots, being thrown backwards off his wooden chair, arms flung out, hat flying, astonished; only the man, his chair and his hat, no wall, no window, no room, no floor behind or around him",
    "tags": [
     "farmer",
     "1908",
@@ -427,7 +427,8 @@
   {
    "cue": "For days, night skies",
    "scene": "glow",
-   "move": "rise"
+   "move": "rise",
+   "tint": "#7584b8"
   },
   {
    "cue": "Nobody reached the site",
@@ -488,10 +489,14 @@
   },
   {
    "cue": "So people proposed theories",
-   "scene": "taiga",
+   "scene": "cabin",
    "move": "push",
    "hex": {
-    "mood": "smug"
+    "mood": "smug",
+    "seat": [
+     0.45,
+     0.8
+    ]
    }
   },
   {
@@ -526,10 +531,14 @@
   },
   {
    "cue": "Wait.",
-   "scene": "taiga",
+   "scene": "cabin",
    "move": "pushFast",
    "hex": {
-    "mood": "wide"
+    "mood": "wide",
+    "seat": [
+     0.45,
+     0.8
+    ]
    }
   },
   {
@@ -594,13 +603,17 @@
   },
   {
    "cue": "Case closed",
-   "scene": "taiga",
+   "scene": "cabin",
    "move": "hold",
    "hex": {
-    "mood": "smug"
+    "mood": "smug",
+    "seat": [
+     0.45,
+     0.8
+    ]
    }
   }
  ],
  "applied_insights": [],
- "qa_fixes": 1
+ "qa_fixes": 2
 }

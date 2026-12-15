@@ -30,7 +30,7 @@
   "hysteria",
   "shrine"
  ],
- "script": "In July 1518, a woman in Strasbourg started dancing. And she could not stop. Her name was Frau Troffea. She stepped into the street and danced in silence. Her husband begged her to quit. Her feet swelled and bled. She danced on, alone, for nearly a week. Then others joined. More than thirty by the end of that week. Within a month, by some accounts, around four hundred. Doctors blamed hot blood. Their cure? More dancing. The town built a stage and hired a band. Some dancers collapsed. By some accounts, some died. Locals feared Saint Vitus's curse, or possession. Later scholars pointed at ergot, a fungus on damp rye that causes spasms and hallucinations. Wait. Ergot poisoning usually brings gangrene. Nobody reported any. The best guess? Strasbourg had suffered years of famine and disease. Frightened people who believed in that dancing curse may have slipped into stress-induced mass hysteria. Historians still debate it. In September, the dancers were taken to a shrine of Saint Vitus to pray. And it faded. A city hired a band to cure dancing. Bold choice. Case closed. Hex out.",
+ "script": "In July 1518, a woman in Strasbourg started dancing. And she could not stop. Her name was Frau Troffea. She stepped into the street and danced in silence. Her husband begged her to quit. Her feet swelled and bled. She danced on for nearly a week. Then others joined. More than thirty within a week. Within a month, by some accounts, around four hundred. Doctors blamed hot blood. Their cure? More dancing. The town built a stage and hired a band. Some dancers collapsed. By some accounts, some died. Locals feared Saint Vitus's curse, or possession. Later scholars blamed ergot, a rye fungus that causes spasms and hallucinations. Wait. Ergot poisoning usually brings gangrene. Nobody reported any. The best guess? Strasbourg had suffered years of famine and disease. Frightened people who believed in the curse may have slipped into stress-induced mass hysteria. Historians still debate it. In September, the dancers were taken to Saint Vitus's shrine. And it faded. A city hired a band to cure dancing. Bold choice. Case closed. Hex out.",
  "sources": [
   {
    "title": "What Was the Dancing Plague of 1518? (History.com)",
@@ -97,7 +97,7 @@
    "kind": "near",
    "ref": "sky_hot_summer_day",
    "seat": true,
-   "prompt": "a low old sun-warmed stone wall crossing the lower third of the frame edge to edge, its flat top just below the middle, moss and a few weeds in the cracks",
+   "prompt": "a thick old sun-warmed stone wall seen close up in the foreground, its flat top just below the middle of the frame, its solid stone face running all the way down to the very bottom edge of the frame and from the left edge to the right edge, no gap and no street visible beneath it, moss and a few weeds in the cracks",
    "tags": [
     "wall",
     "stone",
@@ -225,7 +225,7 @@
   },
   {
    "id": "empty_bread_basket",
-   "prompt": "an empty woven bread basket with only a few crumbs in it, on a rough wooden board",
+   "prompt": "an empty woven bread basket with only a few crumbs in it, the basket alone, no board, no table, no surface under it",
    "tags": [
     "basket",
     "empty",
@@ -361,7 +361,7 @@
    ]
   },
   {
-   "cue": "She danced on, alone",
+   "cue": "She danced on",
    "scene": "street",
    "move": "pull",
    "cast": [
@@ -433,8 +433,8 @@
     {
      "id": "band_stage_1518",
      "x": 0.5,
-     "y": 0.86,
-     "h": 0.4
+     "y": 0.99,
+     "h": 0.6
     }
    ]
   },
@@ -462,7 +462,7 @@
    }
   },
   {
-   "cue": "Later scholars pointed at",
+   "cue": "Later scholars blamed ergot",
    "scene": "insert:street",
    "move": "push",
    "zoom": 1.25,
@@ -566,8 +566,8 @@
     {
      "id": "band_stage_1518",
      "x": 0.5,
-     "y": 0.86,
-     "h": 0.4
+     "y": 0.99,
+     "h": 0.6
     }
    ]
   },
@@ -581,5 +581,5 @@
   }
  ],
  "applied_insights": [],
- "qa_fixes": 1
+ "qa_fixes": 2
 }

@@ -341,20 +341,6 @@
     "1518"
    ],
    "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
-  },
-  "farmer_thrown_1908": {
-   "file": "cast/farmer_thrown_1908.png",
-   "kind": "cast",
-   "w": 1083,
-   "h": 1448,
-   "tags": [
-    "farmer",
-    "1908",
-    "siberia",
-    "thrown",
-    "surprised"
-   ],
-   "light": "warm morning light through a small window on the left, cool teal shadows inside the log room"
   }
  },
  "props": {
@@ -662,19 +648,6 @@
     "ergot",
     "fungus",
     "grain"
-   ],
-   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
-  },
-  "empty_bread_basket": {
-   "file": "props/empty_bread_basket.png",
-   "kind": "prop",
-   "w": 1136,
-   "h": 1100,
-   "tags": [
-    "basket",
-    "empty",
-    "famine",
-    "bread"
    ],
    "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
   },
@@ -1656,23 +1629,6 @@
    "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
    "horizon": 0.5,
    "camera": "eye level"
-  },
-  "near_old_stone_wall": {
-   "file": "elements/near_old_stone_wall.png",
-   "kind": "near",
-   "w": 1152,
-   "h": 2048,
-   "tags": [
-    "wall",
-    "stone",
-    "ledge",
-    "day"
-   ],
-   "time": "day",
-   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
-   "horizon": 0.5,
-   "camera": "eye level",
-   "seat": true
   },
   "far_hillside_chapel": {
    "file": "elements/far_hillside_chapel.png",

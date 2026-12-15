@@ -25,6 +25,8 @@ A video goes to "Waiting for your review" only when every item passes.
 | C6 | Sky-only shots: the sky painting doesn't fade into an empty band at the bottom | auto (V2) + visual | Ep 006: "night skies glowed" |
 | C7 | Every Hex shot shows Hex | auto (renderer stands him on the ground when a scene has no seat) + visual | Ep 006: Hex silently missing on a rough log |
 | C8 | Hex appears in the story's own settings, never a stock scene from another episode | auto (`check_episode.py`) + visual | Eps 006, 008, 009: Hex on episode 001's lighthouse pier in Siberia, Greece and Death Valley |
+| C9 | Nothing floats: walls, logs, stages, tables and boards under props rest on the ground or run off the frame edge; no slab with the street or ground visible beneath it | visual (machine check wanted, see qa_history "Needs the owner") | Ep 005: stone wall, band stage and bread board hovering over the street |
+| C10 | Hex is drawn whole and in front of the scene: never just a head and hat above the horizon with his body hidden behind the ground | visual (renderer fix wanted) | Ep 006: Hex a floating head over the taiga in all three Hex shots |
 | T1 | Captions readable, never over Hex's face, keywords in gold | visual | Format rule |
 | T2 | Captions lift above Hex in every Hex shot, including scenes with no seat where he stands on the ground | visual (machine check wanted: plan_edit should use the C7 fallback seat; until then set `hex.seat` in episode.json) | Ep 007: "Theories?", "Wait", "Hex out" over Hex's eyes in the seatless study |
 | A1 | Sound present at a normal level, Hex's voice clear | auto | Format rule |
