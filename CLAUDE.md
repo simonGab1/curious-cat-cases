@@ -98,3 +98,6 @@ Rules that follow from it:
 - Keys live only in GitHub Actions secrets: ARK_API_KEY, ELEVENLABS_API_KEY, R2_ACCESS_KEY_ID,
   R2_SECRET_ACCESS_KEY. Never commit or print them.
 - Renders must be resumable (chunked), since the environment can stop mid-job.
+- **Episodes are made in parallel**, one GitHub job each, up to 3 at once (owner, 2026-12-15). Anything a job
+  writes to a shared place (main, the bank index, the pipeline-status branch) must merge with other jobs' writes,
+  never overwrite them (`run_pending.commit`, `live_status.report`).

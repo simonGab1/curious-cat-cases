@@ -48,15 +48,23 @@ def report(ep_id, **fields):
     if not new_stage and time.time() - h['last_push'] < 30: return
     h['last_push'] = time.time()
     try:
-        _init()
         run = f"{os.environ.get('GITHUB_SERVER_URL')}/{os.environ.get('GITHUB_REPOSITORY')}/actions/runs/{os.environ.get('GITHUB_RUN_ID')}"
         data = {'id': ep_id, 'updated': _now(), 'run_url': run, 'started': h['started'], 'stages': h['stages'], **fields}
         blob = _git('hash-object', '-w', '--stdin', inp=json.dumps(data))
-        _git('update-index', '--add', '--cacheinfo', f'100644,{blob},status/{ep_id}.json')
-        tree = _git('write-tree')
-        commit = _git('commit-tree', tree, '-m', f'status {ep_id}: {fields.get("stage")}',
-                      env={'GIT_AUTHOR_NAME': 'pipeline', 'GIT_AUTHOR_EMAIL': 'pipeline@users.noreply.github.com',
-                           'GIT_COMMITTER_NAME': 'pipeline', 'GIT_COMMITTER_EMAIL': 'pipeline@users.noreply.github.com'})
-        subprocess.run(['git', 'push', '-q', '-f', 'origin', f'{commit}:refs/heads/pipeline-status'], cwd=ROOT, capture_output=True)
+        # several episodes render at once (one job each), so start from the branch as it is now and push
+        # only if nobody else pushed in between; otherwise try again
+        for _ in range(4):
+            ok = subprocess.run(['git', 'fetch', '-q', 'origin', 'pipeline-status'], cwd=ROOT, capture_output=True).returncode == 0
+            base = _git('rev-parse', 'FETCH_HEAD') if ok else ''
+            _git('read-tree', 'FETCH_HEAD') if ok else _git('read-tree', '--empty')
+            _git('update-index', '--add', '--cacheinfo', f'100644,{blob},status/{ep_id}.json')
+            tree = _git('write-tree')
+            commit = _git('commit-tree', tree, '-m', f'status {ep_id}: {fields.get("stage")}',
+                          env={'GIT_AUTHOR_NAME': 'pipeline', 'GIT_AUTHOR_EMAIL': 'pipeline@users.noreply.github.com',
+                               'GIT_COMMITTER_NAME': 'pipeline', 'GIT_COMMITTER_EMAIL': 'pipeline@users.noreply.github.com'})
+            lease = f'--force-with-lease=refs/heads/pipeline-status:{base}' if base else '--force'
+            if subprocess.run(['git', 'push', '-q', lease, 'origin', f'{commit}:refs/heads/pipeline-status'],
+                              cwd=ROOT, capture_output=True).returncode == 0: break
+            time.sleep(1)
     except Exception as e:      # progress is nice to have; never let it break production
         print('live status skipped:', e)

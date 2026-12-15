@@ -8,26 +8,55 @@ on:
   schedule:
     - cron: '17 */3 * * *'
   workflow_dispatch:
-concurrency:
-  group: produce
-  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
+  # Lists the episodes to make now; each then gets its own machine, up to 3 at once.
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      episodes: ${{ steps.list.outputs.episodes }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - id: list
+        run: echo "episodes=$(python3 pipeline/run_pending.py --list)" >> "$GITHUB_OUTPUT"
   produce:
+    needs: plan
+    if: needs.plan.outputs.episodes != '[]'
+    name: ${{ matrix.episode }}
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        episode: ${{ fromJSON(needs.plan.outputs.episodes) }}
+    # one job per episode at a time, even across runs (a later run waits, then sees it is done)
+    concurrency:
+      group: produce-${{ matrix.episode }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
+      - name: Package caches
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/ms-playwright
+            ~/.u2net
+          key: tools-${{ hashFiles('.github/workflows/produce.yml') }}
       - name: System tools
         run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
       - name: Python and JS packages
         run: |
-          pip install -q numpy opencv-python-headless onnxruntime pillow boto3 playwright "rembg[cpu]"
+          pip install -q --cache-dir ~/.cache/pip numpy opencv-python-headless onnxruntime pillow boto3 playwright "rembg[cpu]"
           cd renderer && npm ci --silent
       - name: Depth model (cached)
         uses: actions/cache@v4
@@ -38,11 +67,11 @@ jobs:
           mkdir -p renderer/models
           [ -f renderer/models/depth_anything_v2_vits.onnx ] || curl -sSL -o renderer/models/depth_anything_v2_vits.onnx \
             https://github.com/fabio-sim/Depth-Anything-ONNX/releases/download/v2.0.0/depth_anything_v2_vits.onnx
-      - name: Produce pending episodes
+      - name: Produce ${{ matrix.episode }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python pipeline/run_pending.py
+          python pipeline/run_pending.py --only ${{ matrix.episode }}
         env:
           ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
