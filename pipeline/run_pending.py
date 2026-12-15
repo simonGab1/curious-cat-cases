@@ -28,6 +28,8 @@ def commit(ep, msg):
     """Commit this episode's results and the art it added to the bank, on top of whatever other jobs pushed."""
     ours = json.load(open(os.path.join(ROOT, 'bank', 'index.json')))
     files = [os.path.join(ep, f) for f in ('status.json', 'edit.json', 'captions.json') if os.path.exists(os.path.join(ROOT, ep, f))]
+    if os.path.isdir(os.path.join(ROOT, ep, 'voice_cache')):
+        files.append(os.path.join(ep, 'voice_cache'))      # the recording, reused by re-renders (git add also records removals)
     for attempt in range(5):
         git('fetch', '-q', 'origin', '+refs/heads/main:refs/remotes/origin/main')
         git('reset', '-q', 'origin/main')                     # index = latest main; our files stay in the working tree

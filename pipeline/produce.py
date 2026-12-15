@@ -159,9 +159,22 @@ def compose_scenes(ep, E):
 def voice(ep, E):
     ad = os.path.join(ep, 'audio'); os.makedirs(ad, exist_ok=True)
     if os.path.exists(os.path.join(ad, 'words.json')): return
-    log('recording Hex')
     os.environ['ELEVENLABS_VOICE'] = CFG['elevenlabs_voice']
-    apis.elevenlabs_tts(E['script'], os.path.join(ad, 'raw.mp3'), os.path.join(ad, 'alignment.json'))
+    # The recording is kept in the repository and reused while the script and voice stay the same: a
+    # re-render to fix a picture must not spend voice credits again (ep 008/009 ran the key dry, 2026-12-15)
+    import hashlib, shutil
+    key = hashlib.sha1((CFG['elevenlabs_voice'] + '\n' + E['script']).encode()).hexdigest()[:12]
+    vc = os.path.join(ep, 'voice_cache')
+    cached = os.path.join(vc, key + '.mp3'), os.path.join(vc, key + '.json')
+    if all(os.path.exists(f) for f in cached):
+        log('reusing the recorded voice (script unchanged)')
+        shutil.copy(cached[0], os.path.join(ad, 'raw.mp3')); shutil.copy(cached[1], os.path.join(ad, 'alignment.json'))
+    else:
+        log('recording Hex')
+        apis.elevenlabs_tts(E['script'], os.path.join(ad, 'raw.mp3'), os.path.join(ad, 'alignment.json'))
+        if os.path.isdir(vc): shutil.rmtree(vc)          # keep only the recording of the current script
+        os.makedirs(vc)
+        shutil.copy(os.path.join(ad, 'raw.mp3'), cached[0]); shutil.copy(os.path.join(ad, 'alignment.json'), cached[1])
     al = json.load(open(os.path.join(ad, 'alignment.json')))
     ch, st, en = al['characters'], al['character_start_times_seconds'], al['character_end_times_seconds']
     words, cur = [], None
@@ -199,6 +212,11 @@ def voice(ep, E):
                     '-af', 'loudnorm=I=-15:TP=-1.5:LRA=9', '-ar', '44100', os.path.join(ad, 'voice.wav')], input=y.tobytes(), check=True)
     json.dump(words, open(os.path.join(ad, 'words.json'), 'w'))
     log(f'voice {t_new:.1f}s, {len(words)} words')
+    # QA S3/F2: the finished video runs about 1.5 s longer than the voice; the limit is 82 s. Stop here,
+    # before an hour of rendering, rather than at the quality check (eps 005, 006, 008 failed F2)
+    if t_new > 80.0:
+        raise RuntimeError(f'voice runs {t_new:.1f} s, over the 80 s limit (QA S3): cut a line from the script; '
+                           f'the recording is kept, so only the new script costs voice credits')
 
 
 def paint_detail(E):
