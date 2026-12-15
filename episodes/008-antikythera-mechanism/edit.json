@@ -2,7 +2,7 @@
  "shots": [
   {
    "start": 0.0,
-   "end": 2.033,
+   "end": 1.8820000000000001,
    "loc": "../episodes/008-antikythera-mechanism/scenes/seabed",
    "move": "push",
    "grade": 12371164,
@@ -24,8 +24,8 @@
    ]
   },
   {
-   "start": 2.033,
-   "end": 5.005,
+   "start": 1.882,
+   "end": 4.645,
    "loc": "../episodes/008-antikythera-mechanism/scenes/seabed",
    "move": "hold",
    "grade": 12371164,
@@ -39,8 +39,8 @@
    }
   },
   {
-   "start": 5.005,
-   "end": 6.247,
+   "start": 4.645,
+   "end": 6.015,
    "loc": "../episodes/008-antikythera-mechanism/scenes/aegean",
    "move": "pull",
    "grade": 15921128,
@@ -58,8 +58,8 @@
    }
   },
   {
-   "start": 6.247,
-   "end": 10.961,
+   "start": 6.015,
+   "end": 11.158,
    "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "push",
    "grade": 15921128,
@@ -73,8 +73,8 @@
    }
   },
   {
-   "start": 10.961,
-   "end": 14.548,
+   "start": 11.158,
+   "end": 14.943,
    "loc": "../episodes/008-antikythera-mechanism/scenes/storm",
    "move": "push",
    "grade": 15921128,
@@ -92,16 +92,16 @@
    }
   },
   {
-   "start": 14.548,
-   "end": 16.766000000000002,
+   "start": 14.943,
+   "end": 17.253,
    "loc": "../episodes/008-antikythera-mechanism/scenes/storm",
    "move": "pull",
    "grade": 15921128,
    "cue": "off the Greek island"
   },
   {
-   "start": 16.766,
-   "end": 20.529,
+   "start": 17.253,
+   "end": 21.932000000000002,
    "loc": "../episodes/008-antikythera-mechanism/scenes/seabed",
    "move": "push",
    "grade": 12371164,
@@ -123,8 +123,8 @@
    ]
   },
   {
-   "start": 20.529,
-   "end": 23.454,
+   "start": 21.932,
+   "end": 24.974,
    "loc": "../episodes/008-antikythera-mechanism/scenes/seabed",
    "move": "push",
    "grade": 12371164,
@@ -138,8 +138,8 @@
    }
   },
   {
-   "start": 23.454,
-   "end": 25.997,
+   "start": 24.974,
+   "end": 28.004,
    "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "hold",
    "grade": 15921128,
@@ -153,8 +153,8 @@
    }
   },
   {
-   "start": 25.997,
-   "end": 28.202,
+   "start": 28.004,
+   "end": 30.442,
    "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "push",
    "grade": 15921128,
@@ -176,8 +176,8 @@
    ]
   },
   {
-   "start": 28.202,
-   "end": 30.757,
+   "start": 30.442,
+   "end": 32.996,
    "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "push",
    "grade": 15921128,
@@ -191,8 +191,8 @@
    }
   },
   {
-   "start": 30.757,
-   "end": 33.799,
+   "start": 32.996,
+   "end": 36.038000000000004,
    "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "hold",
    "grade": 15921128,
@@ -211,21 +211,20 @@
    }
   },
   {
-   "start": 33.799,
-   "end": 36.852000000000004,
-   "loc": "../episodes/008-antikythera-mechanism/scenes/pier",
+   "start": 36.038,
+   "end": 39.079,
+   "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "push",
-   "grade": 12371164,
+   "grade": 15921128,
    "cue": "Over the next century",
-   "fog": 0.4,
    "hex": {
     "size": 0.27,
     "mood": "smug"
    }
   },
   {
-   "start": 36.852,
-   "end": 38.675000000000004,
+   "start": 39.079,
+   "end": 40.821,
    "loc": "../episodes/008-antikythera-mechanism/scenes/storm",
    "move": "push",
    "grade": 15921128,
@@ -239,8 +238,8 @@
    }
   },
   {
-   "start": 38.675,
-   "end": 40.266,
+   "start": 40.821,
+   "end": 42.412,
    "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "hold",
    "grade": 15921128,
@@ -254,21 +253,20 @@
    }
   },
   {
-   "start": 40.266,
-   "end": 41.009,
-   "loc": "../episodes/008-antikythera-mechanism/scenes/pier",
+   "start": 42.412,
+   "end": 43.259,
+   "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "pushFast",
-   "grade": 12371164,
+   "grade": 15921128,
    "cue": "Wait.",
-   "fog": 0.4,
    "hex": {
     "size": 0.27,
     "mood": "wide"
    }
   },
   {
-   "start": 41.009,
-   "end": 42.716,
+   "start": 43.259,
+   "end": 44.989000000000004,
    "loc": "../episodes/008-antikythera-mechanism/scenes/lab",
    "move": "push",
    "grade": 15921128,
@@ -281,8 +279,8 @@
    }
   },
   {
-   "start": 42.716,
-   "end": 45.386,
+   "start": 44.989,
+   "end": 47.822,
    "loc": "../episodes/008-antikythera-mechanism/scenes/lab",
    "move": "push",
    "grade": 15921128,
@@ -296,8 +294,8 @@
    }
   },
   {
-   "start": 45.386,
-   "end": 47.499,
+   "start": 47.822,
+   "end": 49.923,
    "loc": "../episodes/008-antikythera-mechanism/scenes/lab",
    "move": "hold",
    "grade": 15921128,
@@ -316,8 +314,8 @@
    }
   },
   {
-   "start": 47.499,
-   "end": 49.995000000000005,
+   "start": 49.923,
+   "end": 52.35,
    "loc": "../episodes/008-antikythera-mechanism/scenes/lab",
    "move": "push",
    "grade": 15921128,
@@ -331,8 +329,8 @@
    }
   },
   {
-   "start": 49.995,
-   "end": 54.175000000000004,
+   "start": 52.35,
+   "end": 56.309000000000005,
    "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "push",
    "grade": 15921128,
@@ -346,8 +344,8 @@
    }
   },
   {
-   "start": 54.175,
-   "end": 55.673,
+   "start": 56.309,
+   "end": 57.690000000000005,
    "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "hold",
    "grade": 15921128,
@@ -361,8 +359,8 @@
    }
   },
   {
-   "start": 55.673,
-   "end": 58.482,
+   "start": 57.69,
+   "end": 60.674,
    "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "push",
    "grade": 15921128,
@@ -376,16 +374,16 @@
    }
   },
   {
-   "start": 58.482,
-   "end": 61.791000000000004,
+   "start": 60.674,
+   "end": 63.832,
    "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "pull",
    "grade": 15921128,
    "cue": "Who built it is"
   },
   {
-   "start": 61.791,
-   "end": 67.515,
+   "start": 63.832,
+   "end": 69.904,
    "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "push",
    "grade": 15921128,
@@ -399,8 +397,8 @@
    }
   },
   {
-   "start": 67.515,
-   "end": 73.48299999999999,
+   "start": 69.904,
+   "end": 75.975,
    "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "push",
    "grade": 15921128,
@@ -413,8 +411,8 @@
    }
   },
   {
-   "start": 73.483,
-   "end": 76.571,
+   "start": 75.975,
+   "end": 78.79599999999999,
    "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "hold",
    "grade": 15921128,
@@ -433,21 +431,20 @@
    }
   },
   {
-   "start": 76.571,
-   "end": 78.011,
+   "start": 78.796,
+   "end": 79.83,
    "loc": "../episodes/008-antikythera-mechanism/scenes/seabed",
    "move": "drop",
    "grade": 12371164,
    "cue": "Then it sank"
   },
   {
-   "start": 78.011,
-   "end": 81.49,
-   "loc": "../episodes/008-antikythera-mechanism/scenes/pier",
+   "start": 79.83,
+   "end": 82.24,
+   "loc": "../episodes/008-antikythera-mechanism/scenes/museum",
    "move": "hold",
-   "grade": 12371164,
+   "grade": 15921128,
    "cue": "Case closed",
-   "fog": 0.4,
    "hex": {
     "size": 0.27,
     "mood": "smug"
