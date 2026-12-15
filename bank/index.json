@@ -288,6 +288,20 @@
     "vial"
    ],
    "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
+  },
+  "farmer_thrown_1908": {
+   "file": "cast/farmer_thrown_1908.png",
+   "kind": "cast",
+   "w": 1046,
+   "h": 1205,
+   "tags": [
+    "farmer",
+    "1908",
+    "siberia",
+    "thrown",
+    "surprised"
+   ],
+   "light": "warm morning light through a small window on the left, cool teal shadows inside the log room"
   }
  },
  "props": {
@@ -830,6 +844,19 @@
     "dish"
    ],
    "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
+  },
+  "fireball_streak": {
+   "file": "props/fireball_streak.png",
+   "kind": "prop",
+   "w": 1022,
+   "h": 1020,
+   "tags": [
+    "fireball",
+    "meteor",
+    "streak",
+    "sky"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
   }
  },
  "elements": {
