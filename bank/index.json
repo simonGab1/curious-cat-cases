@@ -261,6 +261,33 @@
     "1518"
    ],
    "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  "farmer_thrown_1908": {
+   "file": "cast/farmer_thrown_1908.png",
+   "kind": "cast",
+   "w": 1123,
+   "h": 1485,
+   "tags": [
+    "farmer",
+    "1908",
+    "siberia",
+    "thrown",
+    "surprised"
+   ],
+   "light": "warm morning light through a small window on the left, cool teal shadows inside the log room"
+  },
+  "expedition_1927": {
+   "file": "cast/expedition_1927.png",
+   "kind": "cast",
+   "w": 1101,
+   "h": 912,
+   "tags": [
+    "expedition",
+    "1927",
+    "scientists",
+    "explorers"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
   }
  },
  "props": {
@@ -609,6 +636,45 @@
     "bread"
    ],
    "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  "fireball_streak": {
+   "file": "props/fireball_streak.png",
+   "kind": "prop",
+   "w": 1152,
+   "h": 1152,
+   "tags": [
+    "fireball",
+    "meteor",
+    "streak",
+    "sky"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
+  },
+  "blast_flash": {
+   "file": "props/blast_flash.png",
+   "kind": "prop",
+   "w": 1101,
+   "h": 1049,
+   "tags": [
+    "flash",
+    "explosion",
+    "light",
+    "blast"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
+  },
+  "window_cracking": {
+   "file": "props/window_cracking.png",
+   "kind": "prop",
+   "w": 962,
+   "h": 919,
+   "tags": [
+    "window",
+    "glass",
+    "cracking",
+    "shattering"
+   ],
+   "light": "warm morning light through a small window on the left, cool teal shadows inside the log room"
   }
  },
  "elements": {
@@ -1058,6 +1124,122 @@
    "time": "day",
    "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
    "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "sky_siberia_morning": {
+   "file": "elements/sky_siberia_morning.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "morning",
+    "summer",
+    "siberia",
+    "clear"
+   ],
+   "time": "dawn",
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "far_taiga_river": {
+   "file": "elements/far_taiga_river.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "taiga",
+    "forest",
+    "river",
+    "siberia",
+    "hills"
+   ],
+   "time": "dawn",
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_taiga_floor": {
+   "file": "elements/ground_taiga_floor.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "taiga",
+    "forest floor",
+    "moss",
+    "pines"
+   ],
+   "time": "dawn",
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_flattened_forest": {
+   "file": "elements/ground_flattened_forest.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "forest",
+    "fallen trees",
+    "flattened",
+    "tunguska",
+    "devastation"
+   ],
+   "time": "dawn",
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "near_fallen_log": {
+   "file": "elements/near_fallen_log.png",
+   "kind": "near",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "log",
+    "forest",
+    "moss",
+    "seat"
+   ],
+   "time": "dawn",
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level",
+   "seat": true
+  },
+  "sky_glowing_night": {
+   "file": "elements/sky_glowing_night.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "night",
+    "glow",
+    "bright night",
+    "clouds"
+   ],
+   "time": "night",
+   "light": "soft silvery glow across the whole night sky, cool indigo shadows, faint gold highlights",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "room_log_trading_post": {
+   "file": "elements/room_log_trading_post.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "interior",
+    "log cabin",
+    "trading post",
+    "siberia",
+    "1908",
+    "breakfast"
+   ],
+   "time": "dawn",
+   "light": "warm morning light through a small window on the left, cool teal shadows inside the log room",
    "camera": "eye level"
   }
  }
