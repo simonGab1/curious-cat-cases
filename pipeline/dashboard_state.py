@@ -51,7 +51,7 @@ for d in api('contents/episodes') or []:
     if E is None: continue          # not a pipeline episode (e.g. an old hand-made test)
     S = file_json(f'episodes/{eid}/status.json') or {}
     L = live.get(eid, {})
-    if not S and L.get('stage') in ('ready', 'posted', 'skipped', 'failed'):
+    if not S and L.get('stage') in ('qa', 'qa_failed', 'ready', 'posted', 'skipped', 'failed'):
         L = {}       # the episode was reset for a re-render: its old live record no longer applies
     final = S.get('state') in ('qa', 'qa_failed', 'ready', 'posted', 'skipped')
     J = jobs.get(eid) if not final else None
