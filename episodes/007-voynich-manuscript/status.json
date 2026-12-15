@@ -1,0 +1,66 @@
+{
+ "attempts": 1,
+ "state": "qa",
+ "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/007-voynich-manuscript.mp4",
+ "title": "The Book Nobody Can Read #shorts",
+ "description": "A 600-year-old book in a script nobody can read: the Voynich manuscript has beaten every codebreaker since 1912, and it's still unsolved.\n\nSources:\nVoynich Manuscript (Beinecke Rare Book & Manuscript Library, Yale) https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript\nMysterious Voynich manuscript reborn in facsimile edition (Yale News, 2016) https://news.yale.edu/2016/10/31/mysterious-voynich-manuscript-reborn-facsimile-edition\nDeciphering a mysterious manuscript (Yale News, 2025) https://news.yale.edu/2025/02/21/deciphering-mysterious-manuscript\nExperts determine age of book 'nobody can read' (ScienceDaily / University of Arizona, 2011) https://www.sciencedaily.com/releases/2011/02/110210153016.htm\nThe Voynich Manuscript mystery (History.com) https://www.history.com/articles/voynich-manuscript-mystery\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "unsolved",
+  "true story",
+  "history",
+  "shorts",
+  "curious cat cases",
+  "voynich manuscript",
+  "codebreaking",
+  "medieval",
+  "yale"
+ ],
+ "publish_at": null,
+ "finished": "2026-12-15T11:42:41Z",
+ "qa": {
+  "auto": [
+   {
+    "id": "F1",
+    "ok": true,
+    "detail": "1080x1920"
+   },
+   {
+    "id": "F2",
+    "ok": true,
+    "detail": "80.9 s (aim 60-70, allowed 50-82)"
+   },
+   {
+    "id": "F3",
+    "ok": true,
+    "detail": "65.1 MB"
+   },
+   {
+    "id": "A1",
+    "ok": true,
+    "detail": "mean volume -16.2 dB"
+   },
+   {
+    "id": "V1",
+    "ok": true,
+    "detail": "0 black stretch(es)"
+   },
+   {
+    "id": "S1",
+    "ok": true,
+    "detail": "last captions: Case / closed / Hex out"
+   },
+   {
+    "id": "V2",
+    "ok": true,
+    "detail": "no flat empty areas in the lower frame"
+   },
+   {
+    "id": "C5",
+    "ok": true,
+    "detail": "new cutouts are clean"
+   }
+  ],
+  "auto_at": "2026-12-15T11:43:05Z"
+ }
+}

@@ -2,7 +2,7 @@
  "shots": [
   {
    "start": 0.0,
-   "end": 2.218,
+   "end": 2.6710000000000003,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "push",
    "grade": 12371164,
@@ -15,8 +15,8 @@
    }
   },
   {
-   "start": 2.218,
-   "end": 5.667,
+   "start": 2.671,
+   "end": 5.794,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "hold",
    "grade": 12371164,
@@ -30,8 +30,8 @@
    }
   },
   {
-   "start": 5.667,
-   "end": 8.86,
+   "start": 5.794,
+   "end": 8.696,
    "loc": "../episodes/007-voynich-manuscript/scenes/study",
    "move": "push",
    "grade": 15129805,
@@ -53,24 +53,24 @@
    ]
   },
   {
-   "start": 8.86,
-   "end": 11.229,
+   "start": 8.696,
+   "end": 10.866999999999999,
    "loc": "../episodes/007-voynich-manuscript/scenes/italy",
    "move": "pull",
    "grade": 14272964,
    "cue": "bought it from Jesuits"
   },
   {
-   "start": 11.229,
-   "end": 14.84,
+   "start": 10.867,
+   "end": 14.106,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "push",
    "grade": 12371164,
    "cue": "It sleeps in a"
   },
   {
-   "start": 14.84,
-   "end": 17.081000000000003,
+   "start": 14.106,
+   "end": 16.544,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "pull",
    "grade": 12371164,
@@ -84,8 +84,8 @@
    }
   },
   {
-   "start": 17.081,
-   "end": 20.588,
+   "start": 16.544,
+   "end": 19.969,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "push",
    "grade": 12371164,
@@ -99,8 +99,8 @@
    }
   },
   {
-   "start": 20.588,
-   "end": 21.958000000000002,
+   "start": 19.969,
+   "end": 21.200000000000003,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "hold",
    "grade": 12371164,
@@ -114,8 +114,8 @@
    }
   },
   {
-   "start": 21.958,
-   "end": 23.92,
+   "start": 21.2,
+   "end": 23.429000000000002,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "push",
    "grade": 12371164,
@@ -129,8 +129,8 @@
    }
   },
   {
-   "start": 23.92,
-   "end": 27.740000000000002,
+   "start": 23.429,
+   "end": 26.982000000000003,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "hold",
    "grade": 12371164,
@@ -149,8 +149,8 @@
    }
   },
   {
-   "start": 27.74,
-   "end": 33.382,
+   "start": 26.982,
+   "end": 32.206,
    "loc": "../episodes/007-voynich-manuscript/scenes/study",
    "move": "push",
    "grade": 15129805,
@@ -172,8 +172,8 @@
    ]
   },
   {
-   "start": 33.382,
-   "end": 35.785000000000004,
+   "start": 32.206,
+   "end": 35.097,
    "loc": "../episodes/007-voynich-manuscript/scenes/office",
    "move": "push",
    "grade": 15129805,
@@ -195,8 +195,8 @@
    ]
   },
   {
-   "start": 35.785,
-   "end": 38.955,
+   "start": 35.097,
+   "end": 38.603,
    "loc": "../episodes/007-voynich-manuscript/scenes/office",
    "move": "push",
    "grade": 15129805,
@@ -210,8 +210,8 @@
    }
   },
   {
-   "start": 38.955,
-   "end": 40.383,
+   "start": 38.603,
+   "end": 40.043,
    "loc": "../episodes/007-voynich-manuscript/scenes/office",
    "move": "hold",
    "grade": 15129805,
@@ -238,29 +238,28 @@
    ]
   },
   {
-   "start": 40.383,
-   "end": 41.126000000000005,
+   "start": 40.043,
+   "end": 40.681000000000004,
    "loc": "../episodes/007-voynich-manuscript/scenes/office",
    "move": "pull",
    "grade": 15129805,
    "cue": "Nothing"
   },
   {
-   "start": 41.126,
-   "end": 42.183,
-   "loc": "../episodes/007-voynich-manuscript/scenes/pier",
+   "start": 40.681,
+   "end": 41.366,
+   "loc": "../episodes/007-voynich-manuscript/scenes/study",
    "move": "push",
-   "grade": 12371164,
+   "grade": 15129805,
    "cue": "Theories",
-   "fog": 0.4,
    "hex": {
     "size": 0.27,
     "mood": "smug"
    }
   },
   {
-   "start": 42.183,
-   "end": 44.133,
+   "start": 41.366,
+   "end": 42.969,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "hold",
    "grade": 12371164,
@@ -274,8 +273,8 @@
    }
   },
   {
-   "start": 44.133,
-   "end": 45.073,
+   "start": 42.969,
+   "end": 43.723,
    "loc": "../episodes/007-voynich-manuscript/scenes/office",
    "move": "push",
    "grade": 15129805,
@@ -289,8 +288,8 @@
    }
   },
   {
-   "start": 45.073,
-   "end": 46.583,
+   "start": 43.723,
+   "end": 45.163000000000004,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "push",
    "grade": 12371164,
@@ -304,8 +303,8 @@
    }
   },
   {
-   "start": 46.583,
-   "end": 48.951,
+   "start": 45.163,
+   "end": 47.253,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "hold",
    "grade": 12371164,
@@ -319,21 +318,20 @@
    }
   },
   {
-   "start": 48.951,
-   "end": 49.822,
-   "loc": "../episodes/007-voynich-manuscript/scenes/pier",
+   "start": 47.253,
+   "end": 48.031,
+   "loc": "../episodes/007-voynich-manuscript/scenes/study",
    "move": "pushFast",
-   "grade": 12371164,
+   "grade": 15129805,
    "cue": "Wait.",
-   "fog": 0.4,
    "hex": {
     "size": 0.27,
     "mood": "wide"
    }
   },
   {
-   "start": 49.822,
-   "end": 52.249,
+   "start": 48.031,
+   "end": 50.841,
    "loc": "../episodes/007-voynich-manuscript/scenes/lab",
    "move": "push",
    "grade": 15921128,
@@ -355,8 +353,8 @@
    ]
   },
   {
-   "start": 52.249,
-   "end": 55.952,
+   "start": 50.841,
+   "end": 54.661,
    "loc": "../episodes/007-voynich-manuscript/scenes/lab",
    "move": "push",
    "grade": 15921128,
@@ -370,16 +368,16 @@
    }
   },
   {
-   "start": 55.952,
-   "end": 57.647,
+   "start": 54.661,
+   "end": 56.496,
    "loc": "../episodes/007-voynich-manuscript/scenes/lab",
    "move": "pull",
    "grade": 15921128,
    "cue": "No modern forger"
   },
   {
-   "start": 57.647,
-   "end": 60.736000000000004,
+   "start": 56.496,
+   "end": 60.072,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "push",
    "grade": 12371164,
@@ -393,8 +391,8 @@
    }
   },
   {
-   "start": 60.736,
-   "end": 69.41999999999999,
+   "start": 60.072,
+   "end": 69.405,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "push",
    "grade": 12371164,
@@ -407,16 +405,16 @@
    }
   },
   {
-   "start": 69.42,
-   "end": 70.81299999999999,
+   "start": 69.405,
+   "end": 71.42599999999999,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "pull",
    "grade": 12371164,
    "cue": "Still unsolved"
   },
   {
-   "start": 70.813,
-   "end": 77.651,
+   "start": 71.426,
+   "end": 78.05499999999999,
    "loc": "../episodes/007-voynich-manuscript/scenes/vault",
    "move": "hold",
    "grade": 12371164,
@@ -435,13 +433,12 @@
    }
   },
   {
-   "start": 77.651,
-   "end": 80.631,
-   "loc": "../episodes/007-voynich-manuscript/scenes/pier",
+   "start": 78.055,
+   "end": 80.929,
+   "loc": "../episodes/007-voynich-manuscript/scenes/study",
    "move": "hold",
-   "grade": 12371164,
+   "grade": 15129805,
    "cue": "Case closed",
-   "fog": 0.4,
    "hex": {
     "size": 0.27,
     "mood": "smug"
