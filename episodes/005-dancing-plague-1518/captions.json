@@ -1,940 +1,940 @@
 [
  {
   "start": 0.035,
-  "end": 0.569,
+  "end": 0.662,
   "text": "In July",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 0.569,
-  "end": 1.567,
+  "start": 0.662,
+  "end": 1.834,
   "text": "1518",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 1.567,
-  "end": 2.009,
+  "start": 1.834,
+  "end": 2.264,
   "text": "a woman",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 2.009,
-  "end": 2.844,
+  "start": 2.264,
+  "end": 3.077,
   "text": "in Strasbourg",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 2.844,
-  "end": 3.286,
+  "start": 3.077,
+  "end": 3.587,
   "text": "started",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 3.286,
-  "end": 4.063,
+  "start": 3.587,
+  "end": 4.54,
   "text": "dancing",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 4.063,
-  "end": 4.447,
+  "start": 4.54,
+  "end": 4.923,
   "text": "And she",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 4.447,
-  "end": 4.737,
+  "start": 4.923,
+  "end": 5.155,
   "text": "could",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 4.737,
-  "end": 5.863,
+  "start": 5.155,
+  "end": 6.211,
   "text": "not stop",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 5.863,
-  "end": 6.409,
+  "start": 6.211,
+  "end": 6.676,
   "text": "Her name",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 6.409,
-  "end": 7.001,
+  "start": 6.676,
+  "end": 7.291,
   "text": "was Frau",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 7.001,
-  "end": 8.081,
+  "start": 7.291,
+  "end": 8.44,
   "text": "Troffea",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 8.081,
-  "end": 8.592,
+  "start": 8.44,
+  "end": 9.009,
   "text": "She stepped",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 8.592,
-  "end": 8.801,
+  "start": 9.009,
+  "end": 9.253,
   "text": "into",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 8.801,
-  "end": 9.335,
+  "start": 9.253,
+  "end": 9.741,
   "text": "the street",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 9.335,
-  "end": 9.962,
+  "start": 9.741,
+  "end": 10.472,
   "text": "and danced",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 9.962,
-  "end": 11.146,
+  "start": 10.472,
+  "end": 11.656,
   "text": "in silence",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 11.146,
-  "end": 11.854,
+  "start": 11.656,
+  "end": 12.446,
   "text": "Her husband",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 11.854,
-  "end": 12.237,
+  "start": 12.446,
+  "end": 12.899,
   "text": "begged",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 12.237,
-  "end": 12.621,
+  "start": 12.899,
+  "end": 13.259,
   "text": "her to",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 12.621,
-  "end": 13.422,
+  "start": 13.259,
+  "end": 14.002,
   "text": "quit",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 13.422,
-  "end": 14.037,
+  "start": 14.002,
+  "end": 14.733,
   "text": "Her feet",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 14.037,
-  "end": 14.699,
+  "start": 14.733,
+  "end": 15.43,
   "text": "swelled",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 14.699,
-  "end": 15.686,
+  "start": 15.43,
+  "end": 16.242,
   "text": "and bled",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 15.686,
-  "end": 16.266,
+  "start": 16.242,
+  "end": 16.916,
   "text": "She danced",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 16.266,
-  "end": 16.8,
+  "start": 16.916,
+  "end": 17.264,
   "text": "on",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 16.8,
-  "end": 17.555,
+  "start": 17.264,
+  "end": 18.018,
   "text": "alone",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 17.555,
-  "end": 18.101,
+  "start": 18.018,
+  "end": 18.622,
   "text": "for nearly",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 18.101,
-  "end": 18.936,
+  "start": 18.622,
+  "end": 19.574,
   "text": "a week",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 18.936,
-  "end": 19.262,
+  "start": 19.574,
+  "end": 19.864,
   "text": "Then",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 19.262,
-  "end": 19.68,
+  "start": 19.864,
+  "end": 20.329,
   "text": "others",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 19.68,
-  "end": 20.353,
+  "start": 20.329,
+  "end": 21.002,
   "text": "joined",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 20.353,
-  "end": 20.55,
+  "start": 21.002,
+  "end": 21.223,
   "text": "More",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 20.55,
-  "end": 20.759,
+  "start": 21.223,
+  "end": 21.432,
   "text": "than",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 20.759,
-  "end": 21.351,
+  "start": 21.432,
+  "end": 22.024,
   "text": "thirty",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 21.351,
-  "end": 21.665,
+  "start": 22.024,
+  "end": 22.337,
   "text": "by the",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 21.665,
-  "end": 21.943,
+  "start": 22.337,
+  "end": 22.662,
   "text": "end of",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 21.943,
-  "end": 22.164,
+  "start": 22.662,
+  "end": 22.895,
   "text": "that",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 22.164,
-  "end": 22.884,
+  "start": 22.895,
+  "end": 23.417,
   "text": "week",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 22.884,
-  "end": 23.186,
+  "start": 23.417,
+  "end": 23.777,
   "text": "Within",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 23.186,
-  "end": 23.801,
+  "start": 23.777,
+  "end": 24.299,
   "text": "a month",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 23.801,
-  "end": 24.231,
+  "start": 24.299,
+  "end": 24.729,
   "text": "by some",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 24.231,
-  "end": 24.869,
+  "start": 24.729,
+  "end": 25.275,
   "text": "accounts",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 24.869,
-  "end": 25.287,
+  "start": 25.275,
+  "end": 25.704,
   "text": "around",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 25.287,
-  "end": 25.566,
+  "start": 25.704,
+  "end": 26.006,
   "text": "four",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 25.566,
-  "end": 26.297,
+  "start": 26.006,
+  "end": 26.9,
   "text": "hundred",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 26.297,
-  "end": 26.913,
+  "start": 26.9,
+  "end": 27.562,
   "text": "Doctors",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 26.913,
-  "end": 27.481,
+  "start": 27.562,
+  "end": 28.119,
   "text": "blamed",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 27.481,
-  "end": 28.573,
+  "start": 28.119,
+  "end": 29.164,
   "text": "hot blood",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 28.573,
-  "end": 28.84,
+  "start": 29.164,
+  "end": 29.466,
   "text": "Their",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 28.84,
-  "end": 29.722,
+  "start": 29.466,
+  "end": 30.337,
   "text": "cure?",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 29.722,
-  "end": 29.989,
+  "start": 30.337,
+  "end": 30.627,
   "text": "More",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 29.989,
-  "end": 30.93,
+  "start": 30.627,
+  "end": 31.568,
   "text": "dancing",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 30.93,
-  "end": 31.649,
+  "start": 31.568,
+  "end": 32.102,
   "text": "The town",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 31.649,
-  "end": 31.974,
+  "start": 32.102,
+  "end": 32.38,
   "text": "built",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 31.974,
-  "end": 32.636,
+  "start": 32.38,
+  "end": 33.042,
   "text": "a stage",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 32.636,
-  "end": 33.124,
+  "start": 33.042,
+  "end": 33.599,
   "text": "and hired",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 33.124,
-  "end": 34.006,
+  "start": 33.599,
+  "end": 34.389,
   "text": "a band",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 34.006,
-  "end": 34.354,
+  "start": 34.389,
+  "end": 34.783,
   "text": "Some",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 34.354,
-  "end": 34.935,
+  "start": 34.783,
+  "end": 35.364,
   "text": "dancers",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 34.935,
-  "end": 35.829,
+  "start": 35.364,
+  "end": 36.304,
   "text": "collapsed",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 35.829,
-  "end": 36.235,
+  "start": 36.304,
+  "end": 36.711,
   "text": "By some",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 36.235,
-  "end": 37.06,
+  "start": 36.711,
+  "end": 37.105,
   "text": "accounts",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 37.06,
-  "end": 37.361,
+  "start": 37.105,
+  "end": 37.396,
   "text": "some",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 37.361,
-  "end": 38.174,
+  "start": 37.396,
+  "end": 38.197,
   "text": "died",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 38.174,
-  "end": 38.65,
+  "start": 38.197,
+  "end": 38.719,
   "text": "Locals",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 38.65,
-  "end": 39.103,
+  "start": 38.719,
+  "end": 39.102,
   "text": "feared",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 39.103,
-  "end": 39.393,
+  "start": 39.102,
+  "end": 39.358,
   "text": "Saint",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 39.393,
-  "end": 39.985,
+  "start": 39.358,
+  "end": 39.996,
   "text": "Vitus's",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 39.985,
-  "end": 40.45,
+  "start": 39.996,
+  "end": 40.716,
   "text": "curse",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 40.45,
-  "end": 41.634,
+  "start": 40.716,
+  "end": 41.993,
   "text": "or possession",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 41.634,
-  "end": 42.017,
+  "start": 41.993,
+  "end": 42.376,
   "text": "Later",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 42.017,
-  "end": 42.528,
+  "start": 42.376,
+  "end": 42.841,
   "text": "scholars",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 42.528,
-  "end": 42.934,
+  "start": 42.841,
+  "end": 43.328,
   "text": "pointed",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 42.934,
-  "end": 43.909,
+  "start": 43.328,
+  "end": 44.408,
   "text": "at ergot",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 43.909,
-  "end": 44.653,
+  "start": 44.408,
+  "end": 45.151,
   "text": "a fungus",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 44.653,
-  "end": 45.338,
+  "start": 45.151,
+  "end": 45.871,
   "text": "on damp",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 45.338,
-  "end": 45.906,
+  "start": 45.871,
+  "end": 46.475,
   "text": "rye that",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 45.906,
-  "end": 46.394,
+  "start": 46.475,
+  "end": 46.997,
   "text": "causes",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 46.394,
-  "end": 47.079,
+  "start": 46.997,
+  "end": 47.682,
   "text": "spasms",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 47.079,
-  "end": 48.646,
+  "start": 47.682,
+  "end": 49.273,
   "text": "and hallucinations",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 48.646,
-  "end": 49.413,
+  "start": 49.273,
+  "end": 50.132,
   "text": "Wait",
-  "y": 0.775,
+  "y": 0.16,
   "gold": false
  },
  {
-  "start": 49.413,
-  "end": 49.877,
+  "start": 50.132,
+  "end": 50.666,
   "text": "Ergot",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 49.877,
-  "end": 50.399,
+  "start": 50.666,
+  "end": 51.375,
   "text": "poisoning",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 50.399,
-  "end": 50.84,
+  "start": 51.375,
+  "end": 52.048,
   "text": "usually",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 50.84,
-  "end": 51.27,
+  "start": 52.048,
+  "end": 52.501,
   "text": "brings",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 51.27,
-  "end": 52.315,
+  "start": 52.501,
+  "end": 53.615,
   "text": "gangrene",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 52.315,
-  "end": 52.803,
+  "start": 53.615,
+  "end": 54.08,
   "text": "Nobody",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 52.803,
-  "end": 53.546,
-  "text": "reported",
-  "y": 0.775,
-  "gold": false
- },
- {
-  "start": 53.546,
-  "end": 54.254,
-  "text": "any",
-  "y": 0.775,
-  "gold": false
- },
- {
-  "start": 54.254,
+  "start": 54.08,
   "end": 54.707,
-  "text": "The best",
+  "text": "reported",
   "y": 0.775,
   "gold": false
  },
  {
   "start": 54.707,
   "end": 55.357,
-  "text": "guess?",
+  "text": "any",
   "y": 0.775,
   "gold": false
  },
  {
   "start": 55.357,
-  "end": 56.158,
+  "end": 55.821,
+  "text": "The best",
+  "y": 0.16,
+  "gold": false
+ },
+ {
+  "start": 55.821,
+  "end": 56.495,
+  "text": "guess?",
+  "y": 0.16,
+  "gold": false
+ },
+ {
+  "start": 56.495,
+  "end": 57.238,
   "text": "Strasbourg",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 56.158,
-  "end": 56.762,
+  "start": 57.238,
+  "end": 57.795,
   "text": "had suffered",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 56.762,
-  "end": 57.238,
+  "start": 57.795,
+  "end": 58.283,
   "text": "years",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 57.238,
-  "end": 57.911,
+  "start": 58.283,
+  "end": 58.886,
   "text": "of famine",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 57.911,
-  "end": 59.142,
+  "start": 58.886,
+  "end": 60.059,
   "text": "and disease",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 59.142,
-  "end": 59.641,
+  "start": 60.059,
+  "end": 60.57,
   "text": "Frightened",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 59.641,
-  "end": 59.978,
+  "start": 60.57,
+  "end": 60.872,
   "text": "people",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 59.978,
-  "end": 60.581,
+  "start": 60.872,
+  "end": 61.417,
   "text": "who believed",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 60.581,
-  "end": 60.93,
+  "start": 61.417,
+  "end": 61.742,
   "text": "in that",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 60.93,
-  "end": 61.533,
+  "start": 61.742,
+  "end": 62.288,
   "text": "dancing",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 61.533,
-  "end": 62.137,
+  "start": 62.288,
+  "end": 62.845,
   "text": "curse",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 62.137,
-  "end": 62.497,
+  "start": 62.845,
+  "end": 63.217,
   "text": "may have",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 62.497,
-  "end": 62.892,
+  "start": 63.217,
+  "end": 63.53,
   "text": "slipped",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 62.892,
-  "end": 63.229,
+  "start": 63.53,
+  "end": 63.786,
   "text": "into",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 63.229,
-  "end": 64.343,
+  "start": 63.786,
+  "end": 64.819,
   "text": "stress-induced",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 64.343,
-  "end": 64.715,
+  "start": 64.819,
+  "end": 65.191,
   "text": "mass",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 64.715,
-  "end": 65.806,
+  "start": 65.191,
+  "end": 66.258,
   "text": "hysteria",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 65.806,
-  "end": 66.746,
+  "start": 66.258,
+  "end": 67.234,
   "text": "Historians",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 66.746,
-  "end": 67.164,
+  "start": 67.234,
+  "end": 67.652,
   "text": "still",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 67.164,
-  "end": 67.64,
+  "start": 67.652,
+  "end": 68.058,
   "text": "debate",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 67.64,
-  "end": 68.116,
+  "start": 68.058,
+  "end": 68.662,
   "text": "it",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 68.116,
-  "end": 69.068,
+  "start": 68.662,
+  "end": 69.869,
   "text": "In September",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 69.068,
-  "end": 69.707,
+  "start": 69.869,
+  "end": 70.438,
   "text": "the dancers",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 69.707,
-  "end": 69.87,
+  "start": 70.438,
+  "end": 70.589,
   "text": "were",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 69.87,
-  "end": 70.253,
+  "start": 70.589,
+  "end": 70.949,
   "text": "taken",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 70.253,
-  "end": 70.508,
+  "start": 70.949,
+  "end": 71.193,
   "text": "to a",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 70.508,
-  "end": 71.031,
+  "start": 71.193,
+  "end": 71.715,
   "text": "shrine",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 71.031,
-  "end": 71.507,
+  "start": 71.715,
+  "end": 72.226,
   "text": "of Saint",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 71.507,
-  "end": 72.041,
+  "start": 72.226,
+  "end": 72.864,
   "text": "Vitus",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 72.041,
-  "end": 72.795,
+  "start": 72.864,
+  "end": 73.863,
   "text": "to pray",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 72.795,
-  "end": 73.155,
+  "start": 73.863,
+  "end": 74.246,
   "text": "And it",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 73.155,
-  "end": 73.945,
+  "start": 74.246,
+  "end": 75.082,
   "text": "faded",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 73.945,
-  "end": 74.583,
+  "start": 75.082,
+  "end": 75.767,
   "text": "A city",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 74.583,
-  "end": 75.001,
+  "start": 75.767,
+  "end": 76.115,
   "text": "hired",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 75.001,
-  "end": 75.57,
+  "start": 76.115,
+  "end": 76.731,
   "text": "a band",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 75.57,
-  "end": 76.185,
+  "start": 76.731,
+  "end": 77.276,
   "text": "to cure",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 76.185,
-  "end": 77.103,
+  "start": 77.276,
+  "end": 78.333,
   "text": "dancing",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 77.103,
-  "end": 77.59,
+  "start": 78.333,
+  "end": 78.786,
   "text": "Bold",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 77.59,
-  "end": 78.415,
+  "start": 78.786,
+  "end": 79.657,
   "text": "choice",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 78.415,
-  "end": 78.844,
+  "start": 79.657,
+  "end": 80.086,
   "text": "Case",
-  "y": 0.366,
+  "y": 0.16,
   "gold": false
  },
  {
-  "start": 78.844,
-  "end": 79.634,
+  "start": 80.086,
+  "end": 80.969,
   "text": "closed",
-  "y": 0.366,
+  "y": 0.16,
   "gold": false
  },
  {
-  "start": 79.634,
-  "end": 81.055,
+  "start": 80.969,
+  "end": 82.181,
   "text": "Hex out",
-  "y": 0.366,
+  "y": 0.16,
   "gold": false
  }
 ]

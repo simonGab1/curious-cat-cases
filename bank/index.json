@@ -328,6 +328,19 @@
     "gps"
    ],
    "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
+  },
+  "band_stage_1518": {
+   "file": "cast/band_stage_1518.png",
+   "kind": "cast",
+   "w": 1093,
+   "h": 1037,
+   "tags": [
+    "band",
+    "musicians",
+    "stage",
+    "1518"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
   }
  },
  "props": {
