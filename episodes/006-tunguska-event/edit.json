@@ -2,31 +2,31 @@
  "shots": [
   {
    "start": 0.0,
-   "end": 5.411,
+   "end": 6.803999999999999,
    "loc": "../episodes/006-tunguska-event/scenes/flat",
    "move": "push",
    "grade": 16777215,
    "cue": "In 1908, something flattened"
   },
   {
-   "start": 5.411,
-   "end": 7.7219999999999995,
+   "start": 6.804,
+   "end": 9.661,
    "loc": "../episodes/006-tunguska-event/scenes/wide",
    "move": "push",
    "grade": 16777215,
    "cue": "June 30th"
   },
   {
-   "start": 7.722,
-   "end": 11.657,
+   "start": 9.661,
+   "end": 13.898,
    "loc": "../episodes/006-tunguska-event/scenes/taiga",
    "move": "pull",
    "grade": 16777215,
    "cue": "Remote taiga near the"
   },
   {
-   "start": 11.657,
-   "end": 14.304,
+   "start": 13.898,
+   "end": 16.289,
    "loc": "../episodes/006-tunguska-event/scenes/wide",
    "move": "hold",
    "grade": 16777215,
@@ -44,8 +44,8 @@
    }
   },
   {
-   "start": 14.304,
-   "end": 15.245,
+   "start": 16.289,
+   "end": 17.218,
    "loc": "../episodes/006-tunguska-event/scenes/taiga",
    "move": "hold",
    "grade": 16777215,
@@ -61,8 +61,8 @@
    }
   },
   {
-   "start": 15.245,
-   "end": 16.429000000000002,
+   "start": 17.218,
+   "end": 18.205000000000002,
    "loc": "../episodes/006-tunguska-event/scenes/taiga",
    "move": "pushFast",
    "grade": 16777215,
@@ -71,8 +71,8 @@
    "shakeRamp": true
   },
   {
-   "start": 16.429,
-   "end": 19.739,
+   "start": 18.205,
+   "end": 21.966,
    "loc": "../episodes/006-tunguska-event/scenes/cabin",
    "move": "push",
    "grade": 15129805,
@@ -94,8 +94,8 @@
    ]
   },
   {
-   "start": 19.739,
-   "end": 21.457,
+   "start": 21.966,
+   "end": 23.789,
    "loc": "../episodes/006-tunguska-event/scenes/cabin",
    "move": "hold",
    "grade": 15129805,
@@ -119,8 +119,8 @@
    ]
   },
   {
-   "start": 21.457,
-   "end": 23.744,
+   "start": 23.789,
+   "end": 26.227,
    "loc": "../episodes/006-tunguska-event/scenes/cabin",
    "move": "hold",
    "grade": 15129805,
@@ -149,8 +149,8 @@
    ]
   },
   {
-   "start": 23.744,
-   "end": 26.553,
+   "start": 26.227,
+   "end": 29.211000000000002,
    "loc": "../episodes/006-tunguska-event/scenes/cabin",
    "move": "push",
    "grade": 15129805,
@@ -164,16 +164,17 @@
    }
   },
   {
-   "start": 26.553,
-   "end": 30.779,
+   "start": 29.211,
+   "end": 33.635,
    "loc": "../episodes/006-tunguska-event/scenes/glow",
    "move": "rise",
    "grade": 12371164,
-   "cue": "For days, night skies"
+   "cue": "For days, night skies",
+   "tint": "#7584b8"
   },
   {
-   "start": 30.779,
-   "end": 33.519,
+   "start": 33.635,
+   "end": 36.793,
    "loc": "../episodes/006-tunguska-event/scenes/taiga",
    "move": "push",
    "grade": 16777215,
@@ -195,8 +196,8 @@
    ]
   },
   {
-   "start": 33.519,
-   "end": 36.479,
+   "start": 36.793,
+   "end": 39.672000000000004,
    "loc": "../episodes/006-tunguska-event/scenes/taiga",
    "move": "hold",
    "grade": 16777215,
@@ -223,24 +224,24 @@
    ]
   },
   {
-   "start": 36.479,
-   "end": 39.973,
+   "start": 39.672,
+   "end": 43.550000000000004,
    "loc": "../episodes/006-tunguska-event/scenes/flat",
    "move": "pull",
    "grade": 16777215,
    "cue": "Trees lay flat across"
   },
   {
-   "start": 39.973,
-   "end": 42.377,
+   "start": 43.55,
+   "end": 46.185,
    "loc": "../episodes/006-tunguska-event/scenes/flat",
    "move": "push",
    "grade": 16777215,
    "cue": "all pointing away from"
   },
   {
-   "start": 42.377,
-   "end": 45.071,
+   "start": 46.185,
+   "end": 49.274,
    "loc": "../episodes/006-tunguska-event/scenes/flat",
    "move": "push",
    "grade": 16777215,
@@ -253,28 +254,32 @@
    }
   },
   {
-   "start": 45.071,
-   "end": 47.927,
+   "start": 49.274,
+   "end": 52.49,
    "loc": "../episodes/006-tunguska-event/scenes/flat",
    "move": "hold",
    "grade": 16777215,
    "cue": "No crater"
   },
   {
-   "start": 47.927,
-   "end": 50.028,
-   "loc": "../episodes/006-tunguska-event/scenes/taiga",
+   "start": 52.49,
+   "end": 54.800000000000004,
+   "loc": "../episodes/006-tunguska-event/scenes/cabin",
    "move": "push",
-   "grade": 16777215,
+   "grade": 15129805,
    "cue": "So people proposed theories",
    "hex": {
     "size": 0.27,
-    "mood": "smug"
+    "mood": "smug",
+    "seat": [
+     518.4,
+     1638.4
+    ]
    }
   },
   {
-   "start": 50.028,
-   "end": 51.236000000000004,
+   "start": 54.8,
+   "end": 55.869,
    "loc": "../episodes/006-tunguska-event/scenes/glow",
    "move": "hold",
    "grade": 12371164,
@@ -288,8 +293,8 @@
    }
   },
   {
-   "start": 51.236,
-   "end": 52.385,
+   "start": 55.869,
+   "end": 57.088,
    "loc": "../episodes/006-tunguska-event/scenes/glow",
    "move": "push",
    "grade": 12371164,
@@ -303,8 +308,8 @@
    }
   },
   {
-   "start": 52.385,
-   "end": 54.649,
+   "start": 57.088,
+   "end": 59.433,
    "loc": "../episodes/006-tunguska-event/scenes/flat",
    "move": "push",
    "grade": 16777215,
@@ -318,28 +323,32 @@
    }
   },
   {
-   "start": 54.649,
-   "end": 55.149,
-   "loc": "../episodes/006-tunguska-event/scenes/taiga",
+   "start": 59.433,
+   "end": 60.222,
+   "loc": "../episodes/006-tunguska-event/scenes/cabin",
    "move": "pushFast",
-   "grade": 16777215,
+   "grade": 15129805,
    "cue": "Wait.",
    "hex": {
     "size": 0.27,
-    "mood": "wide"
+    "mood": "wide",
+    "seat": [
+     518.4,
+     1638.4
+    ]
    }
   },
   {
-   "start": 55.149,
-   "end": 57.214,
+   "start": 60.222,
+   "end": 62.486000000000004,
    "loc": "../episodes/006-tunguska-event/scenes/wide",
    "move": "push",
    "grade": 16777215,
    "cue": "The leading explanation is"
   },
   {
-   "start": 57.214,
-   "end": 61.336,
+   "start": 62.486,
+   "end": 66.36399999999999,
    "loc": "../episodes/006-tunguska-event/scenes/wide",
    "move": "hold",
    "grade": 16777215,
@@ -357,8 +366,8 @@
    }
   },
   {
-   "start": 61.336,
-   "end": 65.318,
+   "start": 66.364,
+   "end": 70.24199999999999,
    "loc": "../episodes/006-tunguska-event/scenes/taiga",
    "move": "hold",
    "grade": 16777215,
@@ -374,8 +383,8 @@
    }
   },
   {
-   "start": 65.318,
-   "end": 67.199,
+   "start": 70.242,
+   "end": 71.821,
    "loc": "../episodes/006-tunguska-event/scenes/flat",
    "move": "pull",
    "grade": 16777215,
@@ -384,8 +393,8 @@
    "shakeRamp": true
   },
   {
-   "start": 67.199,
-   "end": 70.66999999999999,
+   "start": 71.821,
+   "end": 75.12899999999999,
    "loc": "../episodes/006-tunguska-event/scenes/glow",
    "move": "hold",
    "grade": 12371164,
@@ -399,23 +408,27 @@
    }
   },
   {
-   "start": 70.67,
-   "end": 75.47699999999999,
+   "start": 75.129,
+   "end": 79.657,
    "loc": "../episodes/006-tunguska-event/scenes/flat",
    "move": "pull",
    "grade": 16777215,
    "cue": "A forest-sized crime"
   },
   {
-   "start": 75.477,
-   "end": 77.934,
-   "loc": "../episodes/006-tunguska-event/scenes/taiga",
+   "start": 79.657,
+   "end": 82.602,
+   "loc": "../episodes/006-tunguska-event/scenes/cabin",
    "move": "hold",
-   "grade": 16777215,
+   "grade": 15129805,
    "cue": "Case closed",
    "hex": {
     "size": 0.27,
-    "mood": "smug"
+    "mood": "smug",
+    "seat": [
+     518.4,
+     1638.4
+    ]
    }
   }
  ]
