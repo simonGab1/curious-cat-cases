@@ -314,6 +314,34 @@
     "microscope"
    ],
    "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
+  },
+  "sponge_diver_1900": {
+   "file": "cast/sponge_diver_1900.png",
+   "kind": "cast",
+   "w": 766,
+   "h": 1446,
+   "tags": [
+    "diver",
+    "1900",
+    "helmet",
+    "greece",
+    "sponge diver"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo shadows, small warm gold glints"
+  },
+  "museum_curator_1902": {
+   "file": "cast/museum_curator_1902.png",
+   "kind": "cast",
+   "w": 980,
+   "h": 1389,
+   "tags": [
+    "man",
+    "1902",
+    "archaeologist",
+    "museum",
+    "magnifying glass"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
   }
  },
  "props": {
@@ -882,6 +910,183 @@
     "sky"
    ],
    "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
+  },
+  "corroded_lump": {
+   "file": "props/corroded_lump.png",
+   "kind": "prop",
+   "w": 985,
+   "h": 644,
+   "tags": [
+    "lump",
+    "bronze",
+    "corroded",
+    "artifact"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  "sponge_divers_boat": {
+   "file": "props/sponge_divers_boat.png",
+   "kind": "prop",
+   "w": 992,
+   "h": 799,
+   "tags": [
+    "boat",
+    "sailing",
+    "greece",
+    "1900",
+    "divers"
+   ],
+   "light": "bright Mediterranean afternoon sun from the upper left, warm gold highlights, cool teal shadows"
+  },
+  "statues_fallen": {
+   "file": "props/statues_fallen.png",
+   "kind": "prop",
+   "w": 1039,
+   "h": 926,
+   "tags": [
+    "statues",
+    "bronze",
+    "marble",
+    "ancient",
+    "greek"
+   ],
+   "light": "faint blue light filtering from far above, deep indigo shadows, small warm gold glints"
+  },
+  "gear_closeup": {
+   "file": "props/gear_closeup.png",
+   "kind": "prop",
+   "w": 920,
+   "h": 845,
+   "tags": [
+    "gear",
+    "bronze",
+    "ancient",
+    "corroded"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  "astrolabe_brass": {
+   "file": "props/astrolabe_brass.png",
+   "kind": "prop",
+   "w": 860,
+   "h": 1004,
+   "tags": [
+    "navigation",
+    "instrument",
+    "brass",
+    "astrolabe"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  "xray_scan_screen": {
+   "file": "props/xray_scan_screen.png",
+   "kind": "prop",
+   "w": 895,
+   "h": 864,
+   "tags": [
+    "screen",
+    "x-ray",
+    "scan",
+    "gears",
+    "modern"
+   ],
+   "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
+  },
+  "tiny_gears": {
+   "file": "props/tiny_gears.png",
+   "kind": "prop",
+   "w": 940,
+   "h": 863,
+   "tags": [
+    "gears",
+    "tiny",
+    "bronze",
+    "mechanism"
+   ],
+   "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
+  },
+  "engraved_inscription": {
+   "file": "props/engraved_inscription.png",
+   "kind": "prop",
+   "w": 930,
+   "h": 857,
+   "tags": [
+    "inscription",
+    "greek",
+    "bronze",
+    "letters",
+    "instructions"
+   ],
+   "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
+  },
+  "mechanism_reconstruction": {
+   "file": "props/mechanism_reconstruction.png",
+   "kind": "prop",
+   "w": 876,
+   "h": 976,
+   "tags": [
+    "mechanism",
+    "reconstruction",
+    "dials",
+    "planets",
+    "sun",
+    "moon"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  "eclipse_dial": {
+   "file": "props/eclipse_dial.png",
+   "kind": "prop",
+   "w": 976,
+   "h": 984,
+   "tags": [
+    "dial",
+    "eclipse",
+    "spiral",
+    "bronze"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  "olympic_dial": {
+   "file": "props/olympic_dial.png",
+   "kind": "prop",
+   "w": 829,
+   "h": 805,
+   "tags": [
+    "dial",
+    "olympics",
+    "games",
+    "calendar",
+    "bronze"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  "greek_workshop_bench": {
+   "file": "props/greek_workshop_bench.png",
+   "kind": "prop",
+   "w": 1005,
+   "h": 779,
+   "tags": [
+    "workshop",
+    "ancient",
+    "greek",
+    "tools",
+    "gears"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
+  },
+  "fragments_case": {
+   "file": "props/fragments_case.png",
+   "kind": "prop",
+   "w": 1065,
+   "h": 997,
+   "tags": [
+    "museum",
+    "display case",
+    "fragments",
+    "bronze"
+   ],
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
   }
  },
  "elements": {
@@ -1560,6 +1765,141 @@
    "time": "dusk",
    "light": "warm low dusk sun from the right, gold rim light, cool teal shadows",
    "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "sky_aegean_day": {
+   "file": "elements/sky_aegean_day.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "day",
+    "aegean",
+    "greece",
+    "clear",
+    "summer"
+   ],
+   "time": "day",
+   "light": "bright Mediterranean afternoon sun from the upper left, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "far_antikythera_island": {
+   "file": "elements/far_antikythera_island.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "island",
+    "greece",
+    "antikythera",
+    "cliffs",
+    "aegean"
+   ],
+   "time": "day",
+   "light": "bright Mediterranean afternoon sun from the upper left, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_aegean_sea": {
+   "file": "elements/ground_aegean_sea.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "sea",
+    "aegean",
+    "water",
+    "calm",
+    "day"
+   ],
+   "time": "day",
+   "light": "bright Mediterranean afternoon sun from the upper left, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "sky_aegean_storm": {
+   "file": "elements/sky_aegean_storm.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "storm",
+    "clouds",
+    "day",
+    "aegean",
+    "grey"
+   ],
+   "time": "day",
+   "light": "flat grey storm light from the upper left, cool teal and indigo shadows, small warm gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "far_antikythera_island_storm": {
+   "file": "elements/far_antikythera_island_storm.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "island",
+    "greece",
+    "antikythera",
+    "cliffs",
+    "storm"
+   ],
+   "time": "day",
+   "light": "flat grey storm light from the upper left, cool teal and indigo shadows, small warm gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_aegean_rough_sea": {
+   "file": "elements/ground_aegean_rough_sea.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "sea",
+    "storm",
+    "waves",
+    "aegean",
+    "rough"
+   ],
+   "time": "day",
+   "light": "flat grey storm light from the upper left, cool teal and indigo shadows, small warm gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_seabed_wreck": {
+   "file": "elements/ground_seabed_wreck.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "underwater",
+    "seabed",
+    "shipwreck",
+    "ancient",
+    "amphorae"
+   ],
+   "time": "day",
+   "light": "faint blue light filtering from far above, deep indigo shadows, small warm gold glints",
+   "camera": "eye level"
+  },
+  "room_museum_athens": {
+   "file": "elements/room_museum_athens.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "interior",
+    "museum",
+    "athens",
+    "greece",
+    "display cases",
+    "day"
+   ],
+   "time": "day",
+   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows",
    "camera": "eye level"
   }
  }

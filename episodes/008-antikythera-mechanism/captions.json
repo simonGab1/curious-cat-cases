@@ -1,0 +1,933 @@
+[
+ {
+  "start": 0.035,
+  "end": 1.382,
+  "text": "In 1901",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 1.382,
+  "end": 1.858,
+  "text": "divers",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 1.858,
+  "end": 2.183,
+  "text": "pulled",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 2.183,
+  "end": 2.914,
+  "text": "a corroded",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 2.914,
+  "end": 3.355,
+  "text": "lump",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.355,
+  "end": 3.68,
+  "text": "about",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.68,
+  "end": 4.156,
+  "text": "the size",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 4.156,
+  "end": 4.354,
+  "text": "of a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 4.354,
+  "end": 5.155,
+  "text": "shoebox",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 5.155,
+  "end": 5.503,
+  "text": "out of",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 5.503,
+  "end": 6.397,
+  "text": "the sea",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.397,
+  "end": 6.861,
+  "text": "It turned",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.861,
+  "end": 7.129,
+  "text": "out to",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 7.129,
+  "end": 7.361,
+  "text": "be a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 7.361,
+  "end": 8.197,
+  "text": "computer",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 8.197,
+  "end": 8.487,
+  "text": "built",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 8.487,
+  "end": 8.696,
+  "text": "more",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 8.696,
+  "end": 8.928,
+  "text": "than",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 8.928,
+  "end": 9.961,
+  "text": "two thousand",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.961,
+  "end": 10.263,
+  "text": "years",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.263,
+  "end": 11.111,
+  "text": "ago",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.111,
+  "end": 12.318,
+  "text": "In 1900",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 12.318,
+  "end": 12.876,
+  "text": "sponge",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.876,
+  "end": 13.445,
+  "text": "divers",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 13.445,
+  "end": 13.99,
+  "text": "sheltering",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 13.99,
+  "end": 14.164,
+  "text": "from",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.164,
+  "end": 14.698,
+  "text": "a storm",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.698,
+  "end": 14.989,
+  "text": "off the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.989,
+  "end": 15.325,
+  "text": "Greek",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 15.325,
+  "end": 15.697,
+  "text": "island",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 15.697,
+  "end": 16.916,
+  "text": "of Antikythera",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 16.916,
+  "end": 17.195,
+  "text": "found",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.195,
+  "end": 18.275,
+  "text": "a shipwreck",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 18.275,
+  "end": 18.577,
+  "text": "It had",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.577,
+  "end": 18.809,
+  "text": "gone",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.809,
+  "end": 19.088,
+  "text": "down",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.088,
+  "end": 19.46,
+  "text": "around",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.46,
+  "end": 19.947,
+  "text": "sixty",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.947,
+  "end": 20.679,
+  "text": "B.C",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 20.679,
+  "end": 21.108,
+  "text": "loaded",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.108,
+  "end": 21.317,
+  "text": "with",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.317,
+  "end": 21.84,
+  "text": "bronze",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.84,
+  "end": 22.478,
+  "text": "and marble",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 22.478,
+  "end": 23.604,
+  "text": "statues",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 23.604,
+  "end": 24.394,
+  "text": "The lump",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.394,
+  "end": 25.16,
+  "text": "sat almost",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 25.16,
+  "end": 26.147,
+  "text": "ignored",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 26.147,
+  "end": 26.507,
+  "text": "Then",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 26.507,
+  "end": 27.888,
+  "text": "in 1902",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 27.888,
+  "end": 28.352,
+  "text": "someone",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.352,
+  "end": 28.84,
+  "text": "noticed",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.84,
+  "end": 29.711,
+  "text": "gearwheels",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 29.711,
+  "end": 30.21,
+  "text": "inside",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 30.21,
+  "end": 30.907,
+  "text": "it",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 30.907,
+  "end": 31.836,
+  "text": "Gears",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 31.836,
+  "end": 32.068,
+  "text": "from",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.068,
+  "end": 32.869,
+  "text": "the ancient",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.869,
+  "end": 33.949,
+  "text": "world",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 33.949,
+  "end": 34.193,
+  "text": "Over",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 34.193,
+  "end": 34.645,
+  "text": "the next",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 34.645,
+  "end": 35.284,
+  "text": "century",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 35.284,
+  "end": 35.876,
+  "text": "the guesses",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 35.876,
+  "end": 36.306,
+  "text": "piled",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 36.306,
+  "end": 37.002,
+  "text": "up",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 37.002,
+  "end": 37.769,
+  "text": "A navigation",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 37.769,
+  "end": 38.825,
+  "text": "instrument?",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.825,
+  "end": 39.22,
+  "text": "A much",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 39.22,
+  "end": 39.534,
+  "text": "later",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 39.534,
+  "end": 40.416,
+  "text": "clock?",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 40.416,
+  "end": 41.159,
+  "text": "Wait",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 41.159,
+  "end": 41.821,
+  "text": "X-rays",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 41.821,
+  "end": 42.448,
+  "text": "and computer",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 42.448,
+  "end": 42.866,
+  "text": "scans",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 42.866,
+  "end": 43.203,
+  "text": "found",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 43.203,
+  "end": 43.713,
+  "text": "dozens",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 43.713,
+  "end": 44.398,
+  "text": "of tiny",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 44.398,
+  "end": 44.874,
+  "text": "bronze",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 44.874,
+  "end": 45.536,
+  "text": "gears",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 45.536,
+  "end": 45.78,
+  "text": "with",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 45.78,
+  "end": 46.175,
+  "text": "teeth",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 46.175,
+  "end": 46.43,
+  "text": "about",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 46.43,
+  "end": 47.034,
+  "text": "a millimeter",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.034,
+  "end": 47.649,
+  "text": "long",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.649,
+  "end": 48.253,
+  "text": "and hidden",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 48.253,
+  "end": 48.88,
+  "text": "engraved",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 48.88,
+  "end": 50.145,
+  "text": "instructions",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 50.145,
+  "end": 50.621,
+  "text": "It showed",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 50.621,
+  "end": 51.388,
+  "text": "the sun",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 51.388,
+  "end": 52.224,
+  "text": "the moon",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 52.224,
+  "end": 52.607,
+  "text": "and the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 52.607,
+  "end": 53.06,
+  "text": "five",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 53.06,
+  "end": 53.408,
+  "text": "known",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 53.408,
+  "end": 54.325,
+  "text": "planets",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 54.325,
+  "end": 54.859,
+  "text": "predicted",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 54.859,
+  "end": 55.823,
+  "text": "eclipses",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 55.823,
+  "end": 56.392,
+  "text": "and kept",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 56.392,
+  "end": 56.902,
+  "text": "count",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 56.902,
+  "end": 57.193,
+  "text": "of the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 57.193,
+  "end": 57.622,
+  "text": "Olympic",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 57.622,
+  "end": 58.632,
+  "text": "Games",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 58.632,
+  "end": 59.212,
+  "text": "Who built",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 59.212,
+  "end": 59.99,
+  "text": "it is",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 59.99,
+  "end": 60.652,
+  "text": "still",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 60.652,
+  "end": 61.941,
+  "text": "unsolved",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 61.941,
+  "end": 62.429,
+  "text": "The best",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 62.429,
+  "end": 63.114,
+  "text": "guess",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 63.114,
+  "end": 63.474,
+  "text": "is a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 63.474,
+  "end": 64.02,
+  "text": "single",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 64.02,
+  "end": 64.6,
+  "text": "high-end",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 64.6,
+  "end": 64.937,
+  "text": "Greek",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 64.937,
+  "end": 65.761,
+  "text": "workshop",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 65.761,
+  "end": 66.156,
+  "text": "around",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 66.156,
+  "end": 66.644,
+  "text": "a hundred",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 66.644,
+  "end": 67.665,
+  "text": "B.C",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 67.665,
+  "end": 68.327,
+  "text": "Today",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 68.327,
+  "end": 69.14,
+  "text": "its eighty-two",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 69.14,
+  "end": 69.79,
+  "text": "fragments",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 69.79,
+  "end": 70.173,
+  "text": "rest",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 70.173,
+  "end": 70.452,
+  "text": "in the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 70.452,
+  "end": 70.974,
+  "text": "National",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 70.974,
+  "end": 71.787,
+  "text": "Archaeological",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 71.787,
+  "end": 72.356,
+  "text": "Museum",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 72.356,
+  "end": 73.633,
+  "text": "in Athens",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 73.633,
+  "end": 74.132,
+  "text": "Ancient",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 74.132,
+  "end": 74.817,
+  "text": "Greece",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 74.817,
+  "end": 75.119,
+  "text": "built",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 75.119,
+  "end": 75.711,
+  "text": "a pocket",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 75.711,
+  "end": 76.721,
+  "text": "universe",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 76.721,
+  "end": 77.023,
+  "text": "Then",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 77.023,
+  "end": 78.161,
+  "text": "it sank",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 78.161,
+  "end": 78.788,
+  "text": "Case",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 78.788,
+  "end": 79.961,
+  "text": "closed",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 79.961,
+  "end": 81.29,
+  "text": "Hex out",
+  "y": 0.366,
+  "gold": false
+ }
+]

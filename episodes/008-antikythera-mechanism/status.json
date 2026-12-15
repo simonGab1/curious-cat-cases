@@ -1,0 +1,61 @@
+{
+ "attempts": 1,
+ "state": "qa",
+ "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/008-antikythera-mechanism.mp4",
+ "title": "The 2,000-Year-Old Computer From the Sea #shorts",
+ "description": "In 1901 divers raised a shoebox-sized lump from a Greek shipwreck. Inside were gears that modelled the sky. Hex opens the oldest computer we know.\n\nSources:\nScience Museum blog: Ancient Greek computing https://blog.sciencemuseum.org.uk/ancient-greek-computing/\nComputer History Museum: A Classical Wonder, the Antikythera Mechanism https://www.computerhistory.org/revolution/calculators/1/42\nLinda Hall Library: Scientist of the Day, the Antikythera Mechanism https://www.lindahall.org/about/news/scientist-of-the-day/the-antikythera-mechanism/\nHistory.com: The Antikythera mechanism, an ancient computer https://history.com/news/antikythera-mechanism-ancient-computer-secrets\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "unsolved",
+  "true story",
+  "history",
+  "shorts",
+  "curious cat cases",
+  "antikythera mechanism",
+  "ancient greece",
+  "archaeology",
+  "shipwreck"
+ ],
+ "publish_at": null,
+ "finished": "2026-12-15T06:44:55Z",
+ "qa": {
+  "auto": [
+   {
+    "id": "F1",
+    "ok": true,
+    "detail": "1080x1920"
+   },
+   {
+    "id": "F2",
+    "ok": true,
+    "detail": "81.5 s (aim 60-70, allowed 50-82)"
+   },
+   {
+    "id": "F3",
+    "ok": true,
+    "detail": "63.9 MB"
+   },
+   {
+    "id": "A1",
+    "ok": true,
+    "detail": "mean volume -16.4 dB"
+   },
+   {
+    "id": "V1",
+    "ok": true,
+    "detail": "0 black stretch(es)"
+   },
+   {
+    "id": "S1",
+    "ok": true,
+    "detail": "last captions: Case / closed / Hex out"
+   },
+   {
+    "id": "V2",
+    "ok": true,
+    "detail": "no flat empty areas in the lower frame"
+   }
+  ],
+  "auto_at": "2026-12-15T06:45:18Z"
+ }
+}
