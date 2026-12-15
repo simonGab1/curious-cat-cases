@@ -14,6 +14,12 @@ MAX_IMAGES_PER_RUN = int(os.environ.get('MAX_IMAGES_PER_RUN', '14'))
 _images_made = 0
 
 
+def new_episode_budget():
+    """The image cap applies per episode (a run can produce several episodes)."""
+    global _images_made
+    _images_made = 0
+
+
 def _post(url, body, headers, timeout=300):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={'Content-Type': 'application/json', **headers})
     for attempt in range(3):
@@ -44,7 +50,7 @@ def seedream(prompt, out_path, size='1152x2048', transparent=False, reference_ur
     """One Seedream image saved to out_path (PNG). size: WxH."""
     global _images_made
     if _images_made >= MAX_IMAGES_PER_RUN:
-        raise RuntimeError(f'image budget reached ({MAX_IMAGES_PER_RUN}); refusing to generate more this run')
+        raise RuntimeError(f'image budget reached ({MAX_IMAGES_PER_RUN}); refusing to generate more for this episode')
     body = {'model': os.environ['SEEDREAM_MODEL'], 'prompt': prompt, 'size': size,
             'response_format': 'url', 'watermark': False, 'output_format': 'png'}
     if transparent: body['background'] = 'transparent'

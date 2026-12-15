@@ -49,4 +49,4 @@ jobs:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           SEEDREAM_MODEL: dola-seedream-5-5-261028
-          MAX_IMAGES_PER_RUN: '40'
+          MAX_IMAGES_PER_RUN: '30'

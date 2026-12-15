@@ -204,6 +204,7 @@ def produce(ep):
     base = {'title': E.get('title', eid), 'test': bool(E.get('test')), 'attempt': st['attempts'], 'state': 'producing'}
     try:
         E = normalize(ep, E)
+        apis.new_episode_budget()
         report(eid, stage='painting', progress=0.0, detail=paint_detail(E), **base); paint_missing(E)
         report(eid, stage='composing', progress=0.0, detail=f"{len(E.get('scenes', {}))} scenes", **base); compose_scenes(ep, E)
         report(eid, stage='voice', progress=0.0, detail=f"{len(E.get('script', '').split())} words", **base); voice(ep, E)
