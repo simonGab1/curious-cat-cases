@@ -1,19 +1,25 @@
 {
-  "generated_at": "2026-12-14T10:30:00Z",
+  "generated_at": "2026-12-15T10:30:00Z",
   "episodes_considered": 0,
-  "data_note": "Two public Shorts, both under 24 hours old with 1 and 0 lifetime views; YouTube Analytics returned no per-video rows, retention or traffic sources yet, so no episode has enough data.",
-  "summary": "Not enough data yet: the channel has 2 public videos (published Dec 13 and Dec 14), 1 total view and 0 subscribers, and analytics have not caught up. No recommendations until at least 5 episodes are 48+ hours old with 100+ views each.",
+  "data_note": "Two public Shorts (1 and 0 lifetime views) plus one private upload; YouTube Analytics returned no per-video rows, retention, traffic sources or comments for the last 30 days, so no episode has enough data.",
+  "summary": "Not enough data yet: the channel still shows 2 public videos, 1 total view and 0 subscribers, unchanged since yesterday, and analytics have no rows. No writer or editor recommendations until at least 5 episodes are 48+ hours old with 100+ views each.",
   "writer": [],
   "editor": [],
   "owner": [
     {
-      "rec": "Record the YouTube id of 'The Ship Nobody Could See' (xq89iErt5Uk) in episode 001's status, which still shows state 'ready' with no youtube_id, so later runs match it without relying on the title.",
-      "evidence": "YouTube lists xq89iErt5Uk 'The Ship Nobody Could See', public, published 2026-12-14T00:00Z; episodes/001-ship-nobody-could-see/status.json has youtube_id null. Its title also lacks the ' #shorts' suffix that episode 002 uses.",
+      "rec": "Check episode 004 'The Sound From the Bottom of the World': it is on YouTube as Qe19etY3Cec but private (shown as published 2026-12-14 23:59:59 UTC), while episodes/004-the-bloop/status.json says state 'ready' with no youtube_id. If it was meant to go public on Dec 14 or 15, the scheduled publish may not have happened; recording the id would also let later runs match it.",
+      "evidence": "Windsor video list (last 30 days): Qe19etY3Cec, privacy_status 'private', 0 views, 64 s. Repo status.json for 004: state 'ready', youtube_id null.",
+      "confidence": "low"
+    },
+    {
+      "rec": "Views have not moved in 24 hours (channel total 1 view across 2 public Shorts). Worth checking in YouTube Studio that both Shorts are eligible for the Shorts feed (vertical, under 3 min, not age-restricted or limited) before reading anything into content.",
+      "evidence": "Channel stats: view_count 1, subscriber_count 0, video_count 2, same as the 2026-12-14 run; 002 published 2026-12-13 15:48 UTC (~43 h ago) has 1 view, 001 published 2026-12-14 00:00 UTC (~34 h ago) has 0. Traffic-source report is empty.",
       "confidence": "low"
     }
   ],
   "per_episode": [
     {"id": "002-the-bell-under-the-lake", "youtube_id": "8HUeigp27_k", "views": 1, "engaged_views": null, "avg_pct": null, "drop_off": "no retention data yet (published 2026-12-13 15:48 UTC, 74 s)"},
-    {"id": "001-ship-nobody-could-see", "youtube_id": "xq89iErt5Uk", "views": 0, "engaged_views": null, "avg_pct": null, "drop_off": "no retention data yet (published 2026-12-14 00:00 UTC, 77 s)"}
+    {"id": "001-ship-nobody-could-see", "youtube_id": "xq89iErt5Uk", "views": 0, "engaged_views": null, "avg_pct": null, "drop_off": "no retention data yet (published 2026-12-14 00:00 UTC, 77 s)"},
+    {"id": "004-the-bloop", "youtube_id": "Qe19etY3Cec", "views": 0, "engaged_views": null, "avg_pct": null, "drop_off": "private on YouTube, no data (64 s)"}
   ]
 }
