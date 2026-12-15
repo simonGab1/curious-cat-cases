@@ -289,7 +289,14 @@ async function buildShot(s) {
     const seat = s.hex.seat || (loc.meta.seat && [loc.meta.seat.x, loc.meta.seat.y]) || [loc.meta.w * 0.45, loc.meta.h * 0.8];
     if (!loc.meta.seat && !s.hex.seat) console.warn(`shot ${s.cue}: scene has no seat for Hex, standing him on the ground`);
     if (seat) {
-      const q = placeAt(loc, seat[0], seat[1] + loc.meta.h * 0.012);
+      let q = placeAt(loc, seat[0], seat[1] + loc.meta.h * 0.012);
+      if (!loc.meta.seat && !s.hex.seat) {
+        // standing on the ground (C7 fallback): his feet point can fall on a far layer in an outdoor scene,
+        // which drew him behind the ground with only his head showing (QA C10, eps 006, 009). Take the depth
+        // and layer of the ground just below him instead, so he stands in front of it.
+        const g = placeAt(loc, seat[0], Math.min(loc.meta.h * 0.985, seat[1] + loc.meta.h * 0.1));
+        if (g.layer > q.layer) q = { ...q, z: g.z, layer: g.layer };
+      }
       const z = q.z - 0.05, h = (s.hex.size || 0.27) * 2 * T0 * z, pad = 24 / 1216;
       const p = world(q.u, q.v, z);
       const rig = makeHexRig(h, { pos: new THREE.Vector3(p.x, p.y + h / 2 - h * pad - h * 0.012, p.z), grade: s.hex.grade || s.grade || 0xbcc4dc, mood: s.hex.mood, order: q.layer * 10 + 7 });

@@ -83,7 +83,12 @@ def main():
                        'water': bool(idx[eid].get('water')), 'area': float(own.mean())})
     cv2.imwrite(os.path.join(out, 'depth_full.png'), enc16(d, (W // 2, H // 2)))
     hz = float(np.median([idx[e]['horizon'] for _, e in els if idx[e].get('horizon')] or [0.5]))
-    seat_layer = next((i for i in range(len(els) - 1, -1, -1) if idx[els[i][1]].get('seat')), len(els) - 1)
+    # Hex sits only on a layer painted to be sat on (a near frame marked seat:true, or failing that a near
+    # frame). Without one there is no seat and the renderer stands him on the ground: taking the ground's top
+    # edge as a seat put him on the horizon, a giant head over the mountains (QA C10, eps 006, 009).
+    seat_layer = next((i for i in range(len(els) - 1, -1, -1) if idx[els[i][1]].get('seat')), None)
+    if seat_layer is None:
+        seat_layer = next((i for i in range(len(els) - 1, -1, -1) if els[i][0] == 'near'), 0)
     meta = {'w': W, 'h': H, 'stack': True, 'layers': layers, 'horizon': int(hz * H), 'sky_d': 0.0,
             'water': any(l['water'] for l in layers),
             'seat': seat(alphas[seat_layer], H, W) if seat_layer > 0 else None}

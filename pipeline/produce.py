@@ -60,6 +60,24 @@ def data_uri(path, max_side=768):
     return 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()
 
 
+SOLID = ('wall', 'log', 'ledge', 'desk', 'counter', 'rock', 'table', 'bench', 'crate', 'sill', 'bar', 'step', 'stone', 'bed', 'shelf', 'cliff')
+SEE_THROUGH = ('fence', 'rail', 'railing', 'window', 'door', 'branch', 'foliage', 'leaves', 'curtain', 'arch')
+
+
+def is_solid_near(a):
+    """A near frame of something solid Hex or the eye rests on (a wall, a log, a desk), as opposed to a
+    see-through frame (a fence, a railing, a window), which may rightly stop short of the bottom."""
+    words = (a['id'] + ' ' + ' '.join(a.get('tags', []))).lower().replace('_', ' ').split()
+    return any(w.startswith(x) for w in words for x in SOLID) and not any(w.startswith(x) for w in words for x in SEE_THROUGH)
+
+
+def reaches_bottom(im):
+    """QA C9: the bottom 5% of a solid near frame must be mostly painted, or it hovers over the ground (ep 005 wall)."""
+    import numpy as np
+    a = np.asarray(im.getchannel('A'))
+    return float((a[int(a.shape[0] * 0.95):] > 128).mean()) >= 0.6
+
+
 def is_cutout_edges(im):
     import numpy as np
     a = np.asarray(im.getchannel('A'), dtype=np.float32)
@@ -131,6 +149,16 @@ def paint_missing(E):
                         # don't stop production on a possible false alarm: flag it for the visual review
                         CUTOUT_WARNINGS.append(a['id'])
                         log(f'{a["id"]}: still looks like it has scenery after a repaint; flagged for the QA reviewer (C5)')
+                if kind == 'near' and is_solid_near(a) and not reaches_bottom(im):
+                    # QA C9: a wall or log painted as a band floats over the ground. Repaint once, running off the bottom.
+                    log(f'{a["id"]}: stops short of the bottom edge, repainting so it runs off the frame')
+                    strict = prompt + ' The object fills the bottom of the picture and runs off the bottom edge, cut by the frame: no ground, gap or shadow below it.'
+                    apis.seedream(strict, path, size=SIZE[kind], transparent=True,
+                                  reference_url=data_uri(os.path.join(BANK, ref['file'])) if ref else None)
+                    im = ensure_alpha(path)
+                    if not reaches_bottom(im):
+                        CUTOUT_WARNINGS.append(a['id'])
+                        log(f'{a["id"]}: still floats after a repaint; flagged for the QA reviewer (C9)')
                 if kind in ('cast', 'prop'): im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 24 else 0).getbbox())
                 im.save(path)
             entry = {k: a[k] for k in ('tags', 'time', 'light', 'horizon', 'camera', 'water', 'seat') if k in a}

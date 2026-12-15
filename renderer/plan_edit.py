@@ -77,7 +77,9 @@ def main():
         if s.get('hex'):
             h = s['hex']; out['hex'] = {'size': h.get('size', 0.27), 'mood': h.get('mood', 'smug')}
             if h.get('seat'): out['hex']['seat'] = [h['seat'][0] * W, h['seat'][1] * H]
-            sy = h['seat'][1] if h.get('seat') else (meta['seat']['y'] / H if meta.get('seat') else None)
+            # no seat anywhere: the renderer stands him on the ground at 80% height (QA C7), so lift the captions
+            # above him there too, or they land on his face (QA T2, eps 007, 008)
+            sy = h['seat'][1] if h.get('seat') else (meta['seat']['y'] / H if meta.get('seat') else 0.8)
             out['_hex_top'] = None if sy is None else sy - out['hex']['size'] * 1.05
         if s.get('cast'):
             out['cast'] = [{'id': c['id'], 'x': c['x'] * W, 'y': c['y'] * H, 'h': c.get('h', 0.4), 'anim': c.get('anim', 'idle'),

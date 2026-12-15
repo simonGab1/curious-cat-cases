@@ -24,9 +24,15 @@ def _remote_json(path):
     return json.loads(r.stdout) if r.returncode == 0 else None
 
 
+BASE_INDEX = None     # the bank index as this job found it: what it adds on top is the art it painted
+
+
 def commit(ep, msg):
-    """Commit this episode's results and the art it added to the bank, on top of whatever other jobs pushed."""
+    """Commit this episode's results and the art it painted, on top of whatever other jobs pushed. Only art this
+    job painted is added: an entry the job merely inherited, and that someone removed meanwhile (the QA reviewer
+    removing a bad cutout so it is repainted), stays removed (ep 005 wall came back this way, 2026-12-15)."""
     ours = json.load(open(os.path.join(ROOT, 'bank', 'index.json')))
+    base = BASE_INDEX or {}
     files = [os.path.join(ep, f) for f in ('status.json', 'edit.json', 'captions.json') if os.path.exists(os.path.join(ROOT, ep, f))]
     if os.path.isdir(os.path.join(ROOT, ep, 'voice_cache')):
         files.append(os.path.join(ep, 'voice_cache'))      # the recording, reused by re-renders (git add also records removals)
@@ -37,7 +43,7 @@ def commit(ep, msg):
         merged, added = json.loads(json.dumps(theirs)), []
         for sec, items in ours.items():
             for k, v in items.items():
-                if k not in merged.setdefault(sec, {}):
+                if k not in merged.setdefault(sec, {}) and k not in base.get(sec, {}):
                     merged[sec][k] = v; added.append(os.path.join('bank', v['file']))
         json.dump(merged, open(os.path.join(ROOT, 'bank', 'index.json'), 'w'), indent=1)
         git('add', 'bank/index.json', *[f for f in added if os.path.exists(os.path.join(ROOT, f))], *files)
@@ -83,7 +89,9 @@ def produce_one(ep):
     st = latest_state(ep)
     if st.get('state') in DONE: print(f'{ep}: already {st["state"]}'); return True
     if live_elsewhere(os.path.basename(ep)): print(f'{ep}: another job is making it'); return True
-    git('checkout', '-q', 'origin/main', '--', ep, check=False)     # start from the latest episode files
+    git('checkout', '-q', 'origin/main', '--', ep, 'bank/index.json', check=False)   # start from the latest episode and bank
+    global BASE_INDEX
+    BASE_INDEX = json.load(open(os.path.join(ROOT, 'bank', 'index.json')))
     print(f'=== {ep} (attempt {st.get("attempts", 0) + 1})', flush=True)
     try:
         produce.produce(os.path.join(ROOT, ep))

@@ -38,3 +38,11 @@
 
 ### Needs the owner
 - **Length overruns keep slipping past the word count (S3)**: F2 has now failed on 005 (82.4 s), 008 (82.2 s) and 006 twice (83.1 s, 82.6 s). 006 is only 166 words but runs 82.6 s because of its many one- and two-word sentences ("A flash. A blast. No crater."), each followed by a pause. The 150-185 word range doesn't predict length. Machine check wanted in `check_episode.py`: estimate duration as words / 2.6 + about 0.35 s per sentence break (fits 005: 173 words → ~78 s; 006: 166 words, ~40 sentences → ~78 + pauses) and refuse estimates over 78 s, so there's margin before the 82 s limit.
+
+## 2026-12-15 20:45 UTC (Claude, code fixes asked for under "Needs the owner")
+- **C10** fixed in `compose_scene.py`: a scene takes its seat only from a near frame; before, a scene with no near frame used the ground's top edge, the horizon, which put Hex there as a giant head over the mountains (eps 006, 009). In `episode.js` a standing Hex takes the depth and layer of the ground below him. Checked by rendering the 009 playa scene: Hex stands whole on the playa.
+- **T2** fixed in `plan_edit.py`: captions lift above a standing Hex (no seat) as well; checked, they sit above his hat.
+- **C9** now checked at painting (`produce.is_solid_near`, `reaches_bottom`): a solid near frame must cover the bottom 5% of its picture, or it is repainted once and then flagged.
+- **Bank merge bug** fixed in `run_pending.commit`: a job used to put back bank entries it had only inherited, so a cutout the reviewer removed for repainting could come back (the ep 005 wall entry was restored by an ep 008 job). Jobs now add only the art they painted.
+- The voice is now kept with each episode and reused while the script is unchanged; a voice over 80 s stops before rendering (S4).
+- No longer needed by hand: `hex.seat` [0.45, 0.8] for seatless scenes (still allowed).
