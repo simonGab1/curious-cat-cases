@@ -30,7 +30,7 @@
   "unsolved",
   "Athens"
  ],
- "script": "In 1901, divers pulled a corroded lump about the size of a shoebox out of the sea. It turned out to be a computer, built more than two thousand years ago. In 1900, sponge divers sheltering from a storm off the Greek island of Antikythera found a shipwreck. It had gone down around sixty B.C., loaded with bronze and marble statues. The lump sat almost ignored. Then, in 1902, someone noticed gearwheels inside it. Gears, from the ancient world. Over the next century, the guesses piled up. A navigation instrument? A much later clock? Wait. X-rays and computer scans found dozens of tiny bronze gears, with teeth about a millimeter long, and hidden engraved instructions. It showed the sun, the moon and the five known planets, predicted eclipses, and kept count of the Olympic Games. Who built it is still unsolved. The best guess is a single high-end Greek workshop, around a hundred B.C. Today its eighty-two fragments rest in the National Archaeological Museum in Athens. Ancient Greece built a pocket universe. Then it sank. Case closed. Hex out.",
+ "script": "In 1901, divers pulled a corroded lump about the size of a shoebox out of the sea. It turned out to be a computer, built more than two thousand years ago. In 1900, sponge divers sheltering from a storm off the Greek island of Antikythera found a shipwreck. It had gone down around sixty B.C., loaded with bronze and marble statues. The lump sat almost ignored. Then, in 1902, someone noticed gearwheels inside it. Over the next century, the guesses piled up. A navigation instrument? A much later clock? Wait. X-rays and computer scans found dozens of tiny bronze gears, with teeth about a millimeter long, and hidden engraved instructions. It showed the sun, the moon and the five known planets, predicted eclipses, and kept count of the Olympic Games. Who built it is still unsolved. The best guess is a single high-end Greek workshop, around a hundred B.C. Today its eighty-two fragments rest in the National Archaeological Museum in Athens. Ancient Greece built a pocket universe. Then it sank. Case closed. Hex out.",
  "sources": [
   {
    "title": "Science Museum blog: Ancient Greek computing",
@@ -521,26 +521,15 @@
    }
   },
   {
-   "cue": "Gears, from the ancient",
-   "scene": "insert:museum",
-   "move": "hold",
-   "zoom": 1.3,
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "prop": {
-    "id": "gear_closeup",
-    "anim": "float",
-    "size": 0.5
-   }
-  },
-  {
    "cue": "Over the next century",
    "scene": "museum",
    "move": "push",
    "hex": {
-    "mood": "smug"
+    "mood": "smug",
+    "seat": [
+     0.45,
+     0.8
+    ]
    }
   },
   {
@@ -568,7 +557,11 @@
    "scene": "museum",
    "move": "pushFast",
    "hex": {
-    "mood": "wide"
+    "mood": "wide",
+    "seat": [
+     0.45,
+     0.8
+    ]
    }
   },
   {
@@ -698,10 +691,14 @@
    "scene": "museum",
    "move": "hold",
    "hex": {
-    "mood": "smug"
+    "mood": "smug",
+    "seat": [
+     0.45,
+     0.8
+    ]
    }
   }
  ],
  "applied_insights": [],
- "qa_fixes": 1
+ "qa_fixes": 2
 }

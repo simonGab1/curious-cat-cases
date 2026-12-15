@@ -108,6 +108,25 @@
    "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows",
    "horizon": 0.5,
    "camera": "eye level"
+  },
+  {
+   "id": "near_playa_rock_ledge",
+   "kind": "near",
+   "ref": "sky_desert_winter_day",
+   "seat": true,
+   "prompt": "a broad flat-topped ledge of dark grey dolomite rock seen close up in the foreground, its flat sunlit top just below the middle of the frame, its solid rock face running all the way down to the very bottom edge of the frame and from the left edge to the right edge, no gap and no ground visible beneath it, a few cracks and pale desert dust on top",
+   "tags": [
+    "rock",
+    "ledge",
+    "desert",
+    "death valley",
+    "seat",
+    "day"
+   ],
+   "time": "day",
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
   }
  ],
  "new_cast": [
@@ -268,12 +287,19 @@
    "sky": "sky_desert_winter_day",
    "far": "far_desert_mountains",
    "ground": "ground_playa_shallow_pond"
+  },
+  "ledge": {
+   "sky": "sky_desert_winter_day",
+   "far": "far_desert_mountains",
+   "ground": "ground_dry_playa",
+   "near": "near_playa_rock_ledge"
   }
  },
  "scenes_light": {
   "playa": "day",
   "pond": "day",
-  "pier": "night"
+  "pier": "night",
+  "ledge": "day"
  },
  "shots": [
   {
@@ -368,7 +394,7 @@
   },
   {
    "cue": "So people guessed",
-   "scene": "playa",
+   "scene": "ledge",
    "move": "push",
    "hex": {
     "mood": "smug"
@@ -422,7 +448,7 @@
   },
   {
    "cue": "Wait.",
-   "scene": "playa",
+   "scene": "ledge",
    "move": "pushFast",
    "hex": {
     "mood": "wide"
@@ -582,7 +608,7 @@
   },
   {
    "cue": "Case closed",
-   "scene": "playa",
+   "scene": "ledge",
    "move": "hold",
    "hex": {
     "mood": "smug"
@@ -590,5 +616,5 @@
   }
  ],
  "applied_insights": [],
- "qa_fixes": 1
+ "qa_fixes": 2
 }
