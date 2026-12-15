@@ -2139,6 +2139,25 @@
    "horizon": 0.5,
    "camera": "eye level",
    "seat": true
+  },
+  "near_playa_rock_ledge": {
+   "file": "elements/near_playa_rock_ledge.png",
+   "kind": "near",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "rock",
+    "ledge",
+    "desert",
+    "death valley",
+    "seat",
+    "day"
+   ],
+   "time": "day",
+   "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows",
+   "horizon": 0.5,
+   "camera": "eye level",
+   "seat": true
   }
  }
 }
