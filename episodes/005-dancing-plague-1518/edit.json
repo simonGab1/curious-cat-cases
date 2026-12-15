@@ -1,0 +1,529 @@
+{
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.6960000000000002,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/city",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "In July 1518"
+  },
+  {
+   "start": 1.696,
+   "end": 4.54,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "a woman in Strasbourg",
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.44,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 4.54,
+   "end": 6.015,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "And she could not",
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.44,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 6.015,
+   "end": 8.267,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "Her name was Frau",
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.4,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 8.267,
+   "end": 11.889999999999999,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "pull",
+   "grade": 15921128,
+   "cue": "She stepped into the",
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 518.4,
+     "y": 1720.32,
+     "h": 0.36,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 11.89,
+   "end": 14.061,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "Her husband begged her",
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 403.2,
+     "y": 1761.28,
+     "h": 0.4,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    },
+    {
+     "id": "husband_pleading_1518",
+     "x": 806.4,
+     "y": 1802.24,
+     "h": 0.42,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 14.061,
+   "end": 16.290000000000003,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "Her feet swelled",
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.4,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 16.29,
+   "end": 19.668000000000003,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "pull",
+   "grade": 15921128,
+   "cue": "She danced on, alone",
+   "cast": [
+    {
+     "id": "woman_dancing_1518",
+     "x": 576.0,
+     "y": 1638.4,
+     "h": 0.22,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 19.668,
+   "end": 23.755000000000003,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "Then others joined",
+   "cast": [
+    {
+     "id": "dancers_crowd_1518",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.38,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 23.755,
+   "end": 26.611,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "rise",
+   "grade": 15921128,
+   "cue": "Within a month",
+   "cast": [
+    {
+     "id": "dancers_crowd_1518",
+     "x": 576.0,
+     "y": 1802.24,
+     "h": 0.46,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 26.611,
+   "end": 28.561,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "Doctors blamed hot blood",
+   "cast": [
+    {
+     "id": "doctors_robed_1518",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.44,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 28.561,
+   "end": 30.558,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "Their cure",
+   "cast": [
+    {
+     "id": "doctors_robed_1518",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.44,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 30.558,
+   "end": 33.159,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "The town built a",
+   "cast": [
+    {
+     "id": "band_stage_1518",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.4,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 33.159,
+   "end": 36.851,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "pull",
+   "grade": 15921128,
+   "cue": "Some dancers collapsed",
+   "cast": [
+    {
+     "id": "dancers_crowd_1518",
+     "x": 576.0,
+     "y": 1720.32,
+     "h": 0.34,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 36.851,
+   "end": 40.531,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "Locals feared Saint",
+   "insert": true,
+   "prop": {
+    "id": "saint_vitus_statue",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 40.531,
+   "end": 47.161,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "Later scholars pointed at",
+   "insert": true,
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "rye_ergot",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 47.161,
+   "end": 47.764,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/wall",
+   "move": "pushFast",
+   "grade": 15921128,
+   "cue": "Wait.",
+   "hex": {
+    "size": 0.27,
+    "mood": "wide"
+   }
+  },
+  {
+   "start": 47.764,
+   "end": 50.980000000000004,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "pull",
+   "grade": 15921128,
+   "cue": "Ergot poisoning usually brings",
+   "insert": true,
+   "prop": {
+    "id": "rye_ergot",
+    "anim": "float",
+    "size": 0.45,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 50.98,
+   "end": 52.478,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "Nobody reported any"
+  },
+  {
+   "start": 52.478,
+   "end": 53.836,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/wall",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "The best guess",
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  },
+  {
+   "start": 53.836,
+   "end": 57.343,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "Strasbourg had suffered years",
+   "insert": true,
+   "prop": {
+    "id": "empty_bread_basket",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 57.343,
+   "end": 63.566,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "Frightened people who believed",
+   "cast": [
+    {
+     "id": "dancers_crowd_1518",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.4,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 63.566,
+   "end": 65.92299999999999,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/city",
+   "move": "pull",
+   "grade": 15921128,
+   "cue": "Historians still debate it"
+  },
+  {
+   "start": 65.923,
+   "end": 70.55499999999999,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/shrine",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "In September, the dancers",
+   "cast": [
+    {
+     "id": "dancers_crowd_1518",
+     "x": 576.0,
+     "y": 1720.32,
+     "h": 0.2,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 70.555,
+   "end": 72.157,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/shrine",
+   "move": "pull",
+   "grade": 15921128,
+   "cue": "And it faded"
+  },
+  {
+   "start": 72.157,
+   "end": 76.90599999999999,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/street",
+   "move": "hold",
+   "grade": 15921128,
+   "cue": "A city hired a",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "cast": [
+    {
+     "id": "band_stage_1518",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.4,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 76.906,
+   "end": 80.303,
+   "loc": "../episodes/005-dancing-plague-1518/scenes/pier",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "Case closed",
+   "fog": 0.4,
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  }
+ ]
+}

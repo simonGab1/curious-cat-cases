@@ -196,6 +196,71 @@
     "ocean"
    ],
    "light": "cool blue glow of computer screens, warm desk lamp from the right, indigo shadows"
+  },
+  "woman_dancing_1518": {
+   "file": "cast/woman_dancing_1518.png",
+   "kind": "cast",
+   "w": 929,
+   "h": 1472,
+   "tags": [
+    "woman",
+    "1518",
+    "dancing",
+    "peasant"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  "husband_pleading_1518": {
+   "file": "cast/husband_pleading_1518.png",
+   "kind": "cast",
+   "w": 531,
+   "h": 1273,
+   "tags": [
+    "man",
+    "1518",
+    "husband",
+    "pleading"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  "dancers_crowd_1518": {
+   "file": "cast/dancers_crowd_1518.png",
+   "kind": "cast",
+   "w": 1036,
+   "h": 1284,
+   "tags": [
+    "crowd",
+    "dancers",
+    "1518",
+    "townspeople"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  "doctors_robed_1518": {
+   "file": "cast/doctors_robed_1518.png",
+   "kind": "cast",
+   "w": 949,
+   "h": 1390,
+   "tags": [
+    "doctors",
+    "physicians",
+    "1518",
+    "robes"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  "band_stage_1518": {
+   "file": "cast/band_stage_1518.png",
+   "kind": "cast",
+   "w": 1026,
+   "h": 1308,
+   "tags": [
+    "band",
+    "musicians",
+    "stage",
+    "1518"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
   }
  },
  "props": {
@@ -505,6 +570,45 @@
     "cracking"
    ],
    "light": "low cold polar sun from the left with a pale gold rim, deep blue-teal shadows on the ice"
+  },
+  "saint_vitus_statue": {
+   "file": "props/saint_vitus_statue.png",
+   "kind": "prop",
+   "w": 765,
+   "h": 1049,
+   "tags": [
+    "statue",
+    "saint",
+    "shrine",
+    "candles"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  "rye_ergot": {
+   "file": "props/rye_ergot.png",
+   "kind": "prop",
+   "w": 1143,
+   "h": 1142,
+   "tags": [
+    "rye",
+    "ergot",
+    "fungus",
+    "grain"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  "empty_bread_basket": {
+   "file": "props/empty_bread_basket.png",
+   "kind": "prop",
+   "w": 1136,
+   "h": 1100,
+   "tags": [
+    "basket",
+    "empty",
+    "famine",
+    "bread"
+   ],
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
   }
  },
  "elements": {
@@ -854,6 +958,107 @@
    "horizon": 0.5,
    "camera": "eye level",
    "water": true
+  },
+  "sky_hot_summer_day": {
+   "file": "elements/sky_hot_summer_day.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "day",
+    "summer",
+    "hazy",
+    "hot"
+   ],
+   "time": "day",
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "far_strasbourg_rooftops": {
+   "file": "elements/far_strasbourg_rooftops.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "city",
+    "rooftops",
+    "cathedral",
+    "spire",
+    "medieval",
+    "strasbourg"
+   ],
+   "time": "day",
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_cobbled_street_1518": {
+   "file": "elements/ground_cobbled_street_1518.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "street",
+    "cobbles",
+    "half-timbered",
+    "medieval",
+    "town"
+   ],
+   "time": "day",
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "near_old_stone_wall": {
+   "file": "elements/near_old_stone_wall.png",
+   "kind": "near",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "wall",
+    "stone",
+    "ledge",
+    "day"
+   ],
+   "time": "day",
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level",
+   "seat": true
+  },
+  "far_hillside_chapel": {
+   "file": "elements/far_hillside_chapel.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "chapel",
+    "shrine",
+    "hills",
+    "pilgrimage",
+    "forest"
+   ],
+   "time": "day",
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_meadow_path": {
+   "file": "elements/ground_meadow_path.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "meadow",
+    "path",
+    "grass",
+    "summer"
+   ],
+   "time": "day",
+   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
   }
  }
 }

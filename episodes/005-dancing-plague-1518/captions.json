@@ -1,0 +1,940 @@
+[
+ {
+  "start": 0.035,
+  "end": 0.65,
+  "text": "In July",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 0.65,
+  "end": 1.846,
+  "text": "1518",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 1.846,
+  "end": 2.299,
+  "text": "a woman",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 2.299,
+  "end": 3.274,
+  "text": "in Strasbourg",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 3.274,
+  "end": 3.75,
+  "text": "started",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.75,
+  "end": 4.69,
+  "text": "dancing",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 4.69,
+  "end": 5.074,
+  "text": "And she",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 5.074,
+  "end": 5.294,
+  "text": "could",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 5.294,
+  "end": 6.165,
+  "text": "not stop",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.165,
+  "end": 6.699,
+  "text": "Her name",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.699,
+  "end": 7.419,
+  "text": "was Frau",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 7.419,
+  "end": 8.417,
+  "text": "Troffea",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 8.417,
+  "end": 9.125,
+  "text": "She stepped",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.125,
+  "end": 9.369,
+  "text": "into",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.369,
+  "end": 9.996,
+  "text": "the street",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.996,
+  "end": 10.832,
+  "text": "and danced",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.832,
+  "end": 12.04,
+  "text": "in silence",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.04,
+  "end": 12.759,
+  "text": "Her husband",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.759,
+  "end": 13.154,
+  "text": "begged",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 13.154,
+  "end": 13.444,
+  "text": "her to",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 13.444,
+  "end": 14.211,
+  "text": "quit",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.211,
+  "end": 14.977,
+  "text": "Her feet",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.977,
+  "end": 15.569,
+  "text": "swelled",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 15.569,
+  "end": 16.44,
+  "text": "and bled",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 16.44,
+  "end": 17.218,
+  "text": "She danced",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.218,
+  "end": 17.612,
+  "text": "on",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.612,
+  "end": 18.39,
+  "text": "alone",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.39,
+  "end": 18.959,
+  "text": "for nearly",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.959,
+  "end": 19.818,
+  "text": "a week",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 19.818,
+  "end": 20.352,
+  "text": "Then",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 20.352,
+  "end": 20.77,
+  "text": "others",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 20.77,
+  "end": 21.513,
+  "text": "joined",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.513,
+  "end": 21.78,
+  "text": "More",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.78,
+  "end": 22.059,
+  "text": "than",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 22.059,
+  "end": 22.593,
+  "text": "thirty",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 22.593,
+  "end": 22.918,
+  "text": "by the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 22.918,
+  "end": 23.254,
+  "text": "end of",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 23.254,
+  "end": 23.475,
+  "text": "that",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 23.475,
+  "end": 23.905,
+  "text": "week",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 23.905,
+  "end": 24.218,
+  "text": "Within",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.218,
+  "end": 24.671,
+  "text": "a month",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.671,
+  "end": 25.031,
+  "text": "by some",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 25.031,
+  "end": 25.507,
+  "text": "accounts",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 25.507,
+  "end": 25.844,
+  "text": "around",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 25.844,
+  "end": 26.099,
+  "text": "four",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 26.099,
+  "end": 26.761,
+  "text": "hundred",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 26.761,
+  "end": 27.272,
+  "text": "Doctors",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 27.272,
+  "end": 27.782,
+  "text": "blamed",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 27.782,
+  "end": 28.711,
+  "text": "hot blood",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.711,
+  "end": 28.967,
+  "text": "Their",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.967,
+  "end": 29.686,
+  "text": "cure?",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 29.686,
+  "end": 29.919,
+  "text": "More",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 29.919,
+  "end": 30.708,
+  "text": "dancing",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 30.708,
+  "end": 31.242,
+  "text": "The town",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 31.242,
+  "end": 31.486,
+  "text": "built",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 31.486,
+  "end": 32.055,
+  "text": "a stage",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.055,
+  "end": 32.543,
+  "text": "and hired",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.543,
+  "end": 33.309,
+  "text": "a band",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 33.309,
+  "end": 33.576,
+  "text": "Some",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 33.576,
+  "end": 34.041,
+  "text": "dancers",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 34.041,
+  "end": 34.934,
+  "text": "collapsed",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 34.934,
+  "end": 35.364,
+  "text": "By some",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 35.364,
+  "end": 35.956,
+  "text": "accounts",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 35.956,
+  "end": 36.293,
+  "text": "some",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 36.293,
+  "end": 37.001,
+  "text": "died",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 37.001,
+  "end": 37.524,
+  "text": "Locals",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 37.524,
+  "end": 37.918,
+  "text": "feared",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 37.918,
+  "end": 38.22,
+  "text": "Saint",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.22,
+  "end": 38.824,
+  "text": "Vitus's",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.824,
+  "end": 39.497,
+  "text": "curse",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 39.497,
+  "end": 40.681,
+  "text": "or possession",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 40.681,
+  "end": 41.041,
+  "text": "Later",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 41.041,
+  "end": 41.471,
+  "text": "scholars",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 41.471,
+  "end": 41.854,
+  "text": "pointed",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 41.854,
+  "end": 42.818,
+  "text": "at ergot",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 42.818,
+  "end": 43.572,
+  "text": "a fungus",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 43.572,
+  "end": 44.141,
+  "text": "on damp",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 44.141,
+  "end": 44.64,
+  "text": "rye that",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 44.64,
+  "end": 45.082,
+  "text": "causes",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 45.082,
+  "end": 45.767,
+  "text": "spasms",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 45.767,
+  "end": 47.311,
+  "text": "and hallucinations",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.311,
+  "end": 47.914,
+  "text": "Wait",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 47.914,
+  "end": 48.483,
+  "text": "Ergot",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 48.483,
+  "end": 49.214,
+  "text": "poisoning",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 49.214,
+  "end": 49.748,
+  "text": "usually",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 49.748,
+  "end": 50.143,
+  "text": "brings",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 50.143,
+  "end": 51.13,
+  "text": "gangrene",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 51.13,
+  "end": 51.583,
+  "text": "Nobody",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 51.583,
+  "end": 52.152,
+  "text": "reported",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 52.152,
+  "end": 52.628,
+  "text": "any",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 52.628,
+  "end": 53.046,
+  "text": "The best",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 53.046,
+  "end": 53.986,
+  "text": "guess?",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 53.986,
+  "end": 54.683,
+  "text": "Strasbourg",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 54.683,
+  "end": 55.275,
+  "text": "had suffered",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 55.275,
+  "end": 55.832,
+  "text": "years",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 55.832,
+  "end": 56.459,
+  "text": "of famine",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 56.459,
+  "end": 57.493,
+  "text": "and disease",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 57.493,
+  "end": 58.05,
+  "text": "Frightened",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 58.05,
+  "end": 58.375,
+  "text": "people",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 58.375,
+  "end": 58.944,
+  "text": "who believed",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 58.944,
+  "end": 59.257,
+  "text": "in that",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 59.257,
+  "end": 59.803,
+  "text": "dancing",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 59.803,
+  "end": 60.198,
+  "text": "curse",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 60.198,
+  "end": 60.581,
+  "text": "may have",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 60.581,
+  "end": 60.999,
+  "text": "slipped",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 60.999,
+  "end": 61.312,
+  "text": "into",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 61.312,
+  "end": 62.264,
+  "text": "stress-induced",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 62.264,
+  "end": 62.589,
+  "text": "mass",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 62.589,
+  "end": 63.716,
+  "text": "hysteria",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 63.716,
+  "end": 64.738,
+  "text": "Historians",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 64.738,
+  "end": 65.132,
+  "text": "still",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 65.132,
+  "end": 65.608,
+  "text": "debate",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 65.608,
+  "end": 66.073,
+  "text": "it",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 66.073,
+  "end": 67.083,
+  "text": "In September",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 67.083,
+  "end": 67.791,
+  "text": "the dancers",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 67.791,
+  "end": 67.954,
+  "text": "were",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 67.954,
+  "end": 68.267,
+  "text": "taken",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 68.267,
+  "end": 68.499,
+  "text": "to a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 68.499,
+  "end": 68.964,
+  "text": "shrine",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 68.964,
+  "end": 69.37,
+  "text": "of Saint",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 69.37,
+  "end": 69.846,
+  "text": "Vitus",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 69.846,
+  "end": 70.705,
+  "text": "to pray",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 70.705,
+  "end": 71.495,
+  "text": "And it",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 71.495,
+  "end": 72.307,
+  "text": "faded",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 72.307,
+  "end": 73.004,
+  "text": "A city",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 73.004,
+  "end": 73.445,
+  "text": "hired",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 73.445,
+  "end": 74.084,
+  "text": "a band",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 74.084,
+  "end": 74.769,
+  "text": "to cure",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 74.769,
+  "end": 75.697,
+  "text": "dancing",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 75.697,
+  "end": 76.266,
+  "text": "Bold",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 76.266,
+  "end": 77.056,
+  "text": "choice",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 77.056,
+  "end": 77.636,
+  "text": "Case",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 77.636,
+  "end": 78.449,
+  "text": "closed",
+  "y": 0.366,
+  "gold": false
+ },
+ {
+  "start": 78.449,
+  "end": 80.103,
+  "text": "Hex out",
+  "y": 0.366,
+  "gold": false
+ }
+]
