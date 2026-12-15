@@ -2,23 +2,23 @@
  "shots": [
   {
    "start": 0.0,
-   "end": 2.474,
+   "end": 2.567,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/farm",
    "move": "push",
    "grade": 15921128,
    "cue": "March 3rd, 1876"
   },
   {
-   "start": 2.474,
-   "end": 5.446,
+   "start": 2.567,
+   "end": 4.97,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/sky",
    "move": "rise",
    "grade": 15921128,
    "cue": "Not a cloud over"
   },
   {
-   "start": 5.446,
-   "end": 7.4079999999999995,
+   "start": 4.97,
+   "end": 6.861999999999999,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
    "move": "hold",
    "grade": 15921128,
@@ -32,8 +32,8 @@
    }
   },
   {
-   "start": 7.408,
-   "end": 10.078,
+   "start": 6.862,
+   "end": 9.266,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
    "move": "push",
    "grade": 15921128,
@@ -55,8 +55,8 @@
    ]
   },
   {
-   "start": 10.078,
-   "end": 11.971,
+   "start": 9.266,
+   "end": 11.228,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
    "move": "hold",
    "grade": 15921128,
@@ -70,8 +70,8 @@
    }
   },
   {
-   "start": 11.971,
-   "end": 13.631,
+   "start": 11.228,
+   "end": 13.225,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
    "move": "push",
    "grade": 15921128,
@@ -90,8 +90,8 @@
    }
   },
   {
-   "start": 13.631,
-   "end": 16.139000000000003,
+   "start": 13.225,
+   "end": 15.698,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
    "move": "pull",
    "grade": 15921128,
@@ -104,8 +104,8 @@
    }
   },
   {
-   "start": 16.139,
-   "end": 19.215,
+   "start": 15.698,
+   "end": 18.856,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
    "move": "push",
    "grade": 15921128,
@@ -127,8 +127,8 @@
    ]
   },
   {
-   "start": 19.215,
-   "end": 20.493000000000002,
+   "start": 18.856,
+   "end": 19.854000000000003,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
    "move": "hold",
    "grade": 15921128,
@@ -155,8 +155,8 @@
    ]
   },
   {
-   "start": 20.493,
-   "end": 22.048000000000002,
+   "start": 19.854,
+   "end": 20.887,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
    "move": "hold",
    "grade": 15921128,
@@ -170,8 +170,8 @@
    }
   },
   {
-   "start": 22.048,
-   "end": 23.523,
+   "start": 20.887,
+   "end": 22.060000000000002,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
    "move": "hold",
    "grade": 15921128,
@@ -185,8 +185,8 @@
    }
   },
   {
-   "start": 23.523,
-   "end": 26.077,
+   "start": 22.06,
+   "end": 24.475,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
    "move": "push",
    "grade": 15921128,
@@ -208,8 +208,8 @@
    ]
   },
   {
-   "start": 26.077,
-   "end": 29.990000000000002,
+   "start": 24.475,
+   "end": 28.654,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/lab",
    "move": "push",
    "grade": 15129805,
@@ -231,8 +231,8 @@
    ]
   },
   {
-   "start": 29.99,
-   "end": 34.483000000000004,
+   "start": 28.654,
+   "end": 33.402,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/lab",
    "move": "push",
    "grade": 15129805,
@@ -246,16 +246,16 @@
    }
   },
   {
-   "start": 34.483,
-   "end": 37.258,
+   "start": 33.402,
+   "end": 35.747,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/sky",
    "move": "hold",
    "grade": 15921128,
    "cue": "One problem"
   },
   {
-   "start": 37.258,
-   "end": 38.141,
+   "start": 35.747,
+   "end": 36.293,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/farm",
    "move": "pushFast",
    "grade": 15921128,
@@ -266,16 +266,16 @@
    }
   },
   {
-   "start": 38.141,
-   "end": 40.51,
+   "start": 36.293,
+   "end": 38.626000000000005,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
    "move": "pull",
    "grade": 15921128,
    "cue": "The locals had"
   },
   {
-   "start": 40.51,
-   "end": 41.741,
+   "start": 38.626,
+   "end": 39.764,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/sky",
    "move": "hold",
    "grade": 15921128,
@@ -293,8 +293,8 @@
    }
   },
   {
-   "start": 41.741,
-   "end": 45.352000000000004,
+   "start": 39.764,
+   "end": 43.654,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/sky",
    "move": "push",
    "grade": 15921128,
@@ -308,8 +308,8 @@
    }
   },
   {
-   "start": 45.352,
-   "end": 49.821,
+   "start": 43.654,
+   "end": 47.984,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/field",
    "move": "pull",
    "grade": 15921128,
@@ -327,8 +327,8 @@
    }
   },
   {
-   "start": 49.821,
-   "end": 56.961,
+   "start": 47.984,
+   "end": 55.206,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/farm",
    "move": "push",
    "grade": 15921128,
@@ -339,16 +339,16 @@
    }
   },
   {
-   "start": 56.961,
-   "end": 59.086,
+   "start": 55.206,
+   "end": 57.168,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/lab",
    "move": "hold",
    "grade": 15129805,
    "cue": "Proof? Not quite"
   },
   {
-   "start": 59.086,
-   "end": 64.10199999999999,
+   "start": 57.168,
+   "end": 61.51,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/lab",
    "move": "push",
    "grade": 15129805,
@@ -362,8 +362,8 @@
    }
   },
   {
-   "start": 64.102,
-   "end": 68.41,
+   "start": 61.51,
+   "end": 65.73599999999999,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/lab",
    "move": "push",
    "grade": 15129805,
@@ -382,16 +382,16 @@
    }
   },
   {
-   "start": 68.41,
-   "end": 73.41399999999999,
+   "start": 65.736,
+   "end": 70.241,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/sky",
    "move": "pull",
    "grade": 15921128,
    "cue": "Forecast for Bath County"
   },
   {
-   "start": 73.414,
-   "end": 76.649,
+   "start": 70.241,
+   "end": 73.302,
    "loc": "../episodes/003-kentucky-meat-shower/scenes/farm",
    "move": "hold",
    "grade": 15921128,
