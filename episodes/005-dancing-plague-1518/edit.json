@@ -2,15 +2,15 @@
  "shots": [
   {
    "start": 0.0,
-   "end": 1.6960000000000002,
+   "end": 1.417,
    "loc": "../episodes/005-dancing-plague-1518/scenes/city",
    "move": "push",
    "grade": 15921128,
    "cue": "In July 1518"
   },
   {
-   "start": 1.696,
-   "end": 4.54,
+   "start": 1.417,
+   "end": 3.913,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "push",
    "grade": 15921128,
@@ -32,8 +32,8 @@
    ]
   },
   {
-   "start": 4.54,
-   "end": 6.015,
+   "start": 3.913,
+   "end": 5.713,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "hold",
    "grade": 15921128,
@@ -60,8 +60,8 @@
    ]
   },
   {
-   "start": 6.015,
-   "end": 8.267,
+   "start": 5.713,
+   "end": 7.930999999999999,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "push",
    "grade": 15921128,
@@ -83,8 +83,8 @@
    ]
   },
   {
-   "start": 8.267,
-   "end": 11.889999999999999,
+   "start": 7.931,
+   "end": 10.996,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "pull",
    "grade": 15921128,
@@ -106,8 +106,8 @@
    ]
   },
   {
-   "start": 11.89,
-   "end": 14.061,
+   "start": 10.996,
+   "end": 13.272,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "push",
    "grade": 15921128,
@@ -142,8 +142,8 @@
    ]
   },
   {
-   "start": 14.061,
-   "end": 16.290000000000003,
+   "start": 13.272,
+   "end": 15.536,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "hold",
    "grade": 15921128,
@@ -165,8 +165,8 @@
    ]
   },
   {
-   "start": 16.29,
-   "end": 19.668000000000003,
+   "start": 15.536,
+   "end": 18.786,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "pull",
    "grade": 15921128,
@@ -188,8 +188,8 @@
    ]
   },
   {
-   "start": 19.668,
-   "end": 23.755000000000003,
+   "start": 18.786,
+   "end": 22.734,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "push",
    "grade": 15921128,
@@ -211,8 +211,8 @@
    ]
   },
   {
-   "start": 23.755,
-   "end": 26.611,
+   "start": 22.734,
+   "end": 26.147000000000002,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "rise",
    "grade": 15921128,
@@ -234,8 +234,8 @@
    ]
   },
   {
-   "start": 26.611,
-   "end": 28.561,
+   "start": 26.147,
+   "end": 28.423000000000002,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "push",
    "grade": 15921128,
@@ -257,8 +257,8 @@
    ]
   },
   {
-   "start": 28.561,
-   "end": 30.558,
+   "start": 28.423,
+   "end": 30.78,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "hold",
    "grade": 15921128,
@@ -280,8 +280,8 @@
    ]
   },
   {
-   "start": 30.558,
-   "end": 33.159,
+   "start": 30.78,
+   "end": 33.856,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "push",
    "grade": 15921128,
@@ -303,8 +303,8 @@
    ]
   },
   {
-   "start": 33.159,
-   "end": 36.851,
+   "start": 33.856,
+   "end": 38.024,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "pull",
    "grade": 15921128,
@@ -326,8 +326,8 @@
    ]
   },
   {
-   "start": 36.851,
-   "end": 40.531,
+   "start": 38.024,
+   "end": 41.484,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "push",
    "grade": 15921128,
@@ -341,8 +341,8 @@
    }
   },
   {
-   "start": 40.531,
-   "end": 47.161,
+   "start": 41.484,
+   "end": 48.496,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "push",
    "grade": 15921128,
@@ -361,8 +361,8 @@
    }
   },
   {
-   "start": 47.161,
-   "end": 47.764,
+   "start": 48.496,
+   "end": 49.263,
    "loc": "../episodes/005-dancing-plague-1518/scenes/wall",
    "move": "pushFast",
    "grade": 15921128,
@@ -373,8 +373,8 @@
    }
   },
   {
-   "start": 47.764,
-   "end": 50.980000000000004,
+   "start": 49.263,
+   "end": 52.165,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "pull",
    "grade": 15921128,
@@ -388,16 +388,16 @@
    }
   },
   {
-   "start": 50.98,
-   "end": 52.478,
+   "start": 52.165,
+   "end": 54.104,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "hold",
    "grade": 15921128,
    "cue": "Nobody reported any"
   },
   {
-   "start": 52.478,
-   "end": 53.836,
+   "start": 54.104,
+   "end": 55.207,
    "loc": "../episodes/005-dancing-plague-1518/scenes/wall",
    "move": "push",
    "grade": 15921128,
@@ -408,8 +408,8 @@
    }
   },
   {
-   "start": 53.836,
-   "end": 57.343,
+   "start": 55.207,
+   "end": 58.992000000000004,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "push",
    "grade": 15921128,
@@ -423,8 +423,8 @@
    }
   },
   {
-   "start": 57.343,
-   "end": 63.566,
+   "start": 58.992,
+   "end": 65.65599999999999,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "push",
    "grade": 15921128,
@@ -446,16 +446,16 @@
    ]
   },
   {
-   "start": 63.566,
-   "end": 65.92299999999999,
+   "start": 65.656,
+   "end": 67.966,
    "loc": "../episodes/005-dancing-plague-1518/scenes/city",
    "move": "pull",
    "grade": 15921128,
    "cue": "Historians still debate it"
   },
   {
-   "start": 65.923,
-   "end": 70.55499999999999,
+   "start": 67.966,
+   "end": 72.645,
    "loc": "../episodes/005-dancing-plague-1518/scenes/shrine",
    "move": "push",
    "grade": 15921128,
@@ -477,16 +477,16 @@
    ]
   },
   {
-   "start": 70.555,
-   "end": 72.157,
+   "start": 72.645,
+   "end": 73.79499999999999,
    "loc": "../episodes/005-dancing-plague-1518/scenes/shrine",
    "move": "pull",
    "grade": 15921128,
    "cue": "And it faded"
   },
   {
-   "start": 72.157,
-   "end": 76.90599999999999,
+   "start": 73.795,
+   "end": 78.265,
    "loc": "../episodes/005-dancing-plague-1518/scenes/street",
    "move": "hold",
    "grade": 15921128,
@@ -513,8 +513,8 @@
    ]
   },
   {
-   "start": 76.906,
-   "end": 80.303,
+   "start": 78.265,
+   "end": 81.255,
    "loc": "../episodes/005-dancing-plague-1518/scenes/pier",
    "move": "hold",
    "grade": 12371164,
