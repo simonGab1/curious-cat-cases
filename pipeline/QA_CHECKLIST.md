@@ -13,7 +13,7 @@ A video goes to "Waiting for your review" only when every item passes.
 |---|---|---|---|
 | S1 | The script ends with "Case closed. Hex out." and the last shot shows Hex, smug | pre + auto | Ep 002: the sign-off was missing |
 | S2 | Real story: at least two reliable sources, every fact traceable to them, description has a "Sources:" line | pre + visual (spot-check one fact) | Owner, 2026-12-13: real stories only |
-| S3 | Script 150-185 words; video 50-82 s (aim 60-70) | pre + auto | Scripts 003/004 ran long |
+| S3 | Script 150-185 words; video 50-82 s (aim 60-70). Count the pauses too: many one- or two-word sentences add seconds the word count misses | pre + auto (machine check wanted: duration estimate with sentence pauses, see qa_history "Needs the owner") | Scripts 003/004 ran long; ep 006: 166 words but 82.6 s |
 | P1 | Picture follows the words: each shot shows what its line says (the clock reads the time said, the person named is on screen) | pre (cues) + visual | Ep 001 felt out of sync |
 | P2 | Cuts land slightly before the word, never late; captions match the voice | auto (plan_edit lead) + visual | Ep 001 felt out of sync |
 | P3 | Everything that moves is a cutout that moves; nothing frozen in a background that should move | visual | Ep 001 test: freighter painted into the sea |

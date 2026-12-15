@@ -31,3 +31,10 @@
 
 ### Needs the owner
 - **Writer keeps repeating known faults**: C10 (009) and T2 (008) reached QA again a day after they were logged. Both have the code fixes already asked for above (renderer: draw Hex in front of the layer he stands on; plan_edit: use the fallback seat for the caption lift). Cheapest guard meanwhile: `check_episode.py` refuses a Hex shot whose scene has no near seat and no `hex.seat` (outdoor layered scenes) and warns for seatless rooms.
+
+## 2026-12-15 16:00 UTC (QA reviewer, scheduled)
+- 005-dancing-plague-1518: **passed** (after fix 2). Auto all pass (78.6 s, 66.1 MB, -16.3 dB, V2 and C5 clean). The C9 fixes hold: the wall under Hex runs to the bottom edge (17, 20, 27), the bread basket has no floating board (21), the band's stage runs off the frame (13, 26). Hex whole, in Strasbourg, captions above him. P1 checked cue by cue. S2 spot-check: physicians blamed "hot blood", the town built a stage and hired a band, dancers taken to a shrine in September: matches History.com. Minor note: shot 14 "Some dancers collapsed" shows the crowd far off, nobody visibly collapsing. Review copy added to the control room.
+- 006-tunguska-event: **qa_failed**. **F2** failed automatically: 82.6 s (limit 82), and it has used its 2 fixes. Every visual item passes: Hex whole in the cabin with captions above him (18, 22, 29), farmer cutout clean (7-9), shot 11 now a night sky. Only the length is wrong: cutting "Convenient." or "Asteroid or comet? Scientists still argue." and re-rendering should do it.
+
+### Needs the owner
+- **Length overruns keep slipping past the word count (S3)**: F2 has now failed on 005 (82.4 s), 008 (82.2 s) and 006 twice (83.1 s, 82.6 s). 006 is only 166 words but runs 82.6 s because of its many one- and two-word sentences ("A flash. A blast. No crater."), each followed by a pause. The 150-185 word range doesn't predict length. Machine check wanted in `check_episode.py`: estimate duration as words / 2.6 + about 0.35 s per sentence break (fits 005: 173 words → ~78 s; 006: 166 words, ~40 sentences → ~78 + pauses) and refuse estimates over 78 s, so there's margin before the 82 s limit.

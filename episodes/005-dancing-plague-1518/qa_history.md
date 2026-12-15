@@ -6,3 +6,6 @@
 - C9: the bread basket (shot 21) came with its own wooden board, which floats. Removed `empty_bread_basket` from the bank; prompt now asks for the basket alone.
 - C9: the band's stage (shots 13, 26) hovers above the cobbles. Placed it lower and larger (y 0.99, h 0.6) so the platform runs off the bottom and sides of the frame.
 - Last allowed fix: if it fails again it goes to qa_failed.
+
+## QA 2026-12-15 16:00 UTC: passed
+- All checklist items pass after fix 2 (78.6 s). Wall, basket and stage no longer float. Review copy in the control room.

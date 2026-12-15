@@ -1,6 +1,6 @@
 {
  "attempts": 1,
- "state": "qa",
+ "state": "ready",
  "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/005-dancing-plague-1518.mp4",
  "title": "The Town That Couldn't Stop Dancing #shorts",
  "description": "In 1518 a woman in Strasbourg began dancing in the street, and within weeks hundreds had joined her. Hex looks at why.\n\nSources:\nWhat Was the Dancing Plague of 1518? (History.com) https://www.history.com/articles/what-was-the-dancing-plague-of-1518\nThe dancing plague of 1518 and choreomania (National Geographic) https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania\n\n#mystery #shorts",
@@ -61,6 +61,18 @@
     "detail": "new cutouts are clean"
    }
   ],
-  "auto_at": "2026-12-15T14:55:54Z"
+  "auto_at": "2026-12-15T14:55:54Z",
+  "visual": [
+   "S2 pass: doctors blamed hot blood, town built a stage and hired a band, dancers taken to a shrine in September (History.com)",
+   "P1 pass: every shot matches its cue (Troffea dancing, husband begging, crowd, doctors, stage and band, St Vitus, ergot rye, empty basket for famine, shrine)",
+   "P3 pass: dancers, crowd and band are cutouts",
+   "C2/C3 pass: no visible edges or fringes",
+   "C7/C8/C10 pass: Hex whole on the Strasbourg wall in 17, 20, 27",
+   "C9 pass: wall runs to the bottom edge, basket has no board, stage runs off the frame",
+   "T1/T2 pass: captions above Hex in all Hex shots",
+   "Minor note: shot 14 \"Some dancers collapsed\" shows the crowd far off, nobody visibly collapsing"
+  ],
+  "passed_at": "2026-12-15T15:53:45Z",
+  "by": "qa reviewer"
  }
 }
