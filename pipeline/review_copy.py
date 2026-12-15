@@ -20,7 +20,7 @@ def git(*a, inp=None):
     return r.stdout.decode().strip()
 
 
-def make(ep_id, src):
+def make(ep_id, src, sheet=None):
     tmp = tempfile.mkdtemp()
     if src.startswith('https://'):
         local = os.path.join(tmp, 'src.mp4')
@@ -41,9 +41,13 @@ def make(ep_id, src):
         git('read-tree', '--empty')
     blob = git('hash-object', '-w', out)
     git('update-index', '--add', '--cacheinfo', f'100644,{blob},videos/{ep_id}.mp4')
-    files = sorted(l.split('\t')[1] for l in git('ls-files', '-s').splitlines() if '\t' in l)
-    for f in files[:max(0, len(files) - KEEP)]:      # episode ids start with their number: lowest = oldest
-        git('update-index', '--force-remove', f)
+    if sheet:                              # the QA contact sheet (one labelled frame per shot)
+        git('update-index', '--add', '--cacheinfo', f"100644,{git('hash-object', '-w', sheet)},qa/{ep_id}.jpg")
+    files = [l.split('\t')[1] for l in git('ls-files', '-s').splitlines() if '\t' in l]
+    for folder in ('videos/', 'qa/'):                # episode ids start with their number: lowest = oldest
+        mine = sorted(f for f in files if f.startswith(folder))
+        for f in mine[:max(0, len(mine) - KEEP)]:
+            git('update-index', '--force-remove', f)
     tree = git('write-tree')
     commit = git('commit-tree', tree, '-m', f'Review copy of {ep_id}')
     git('push', '-q', '-f', 'origin', f'{commit}:refs/heads/{BRANCH}')
@@ -51,4 +55,4 @@ def make(ep_id, src):
 
 
 if __name__ == '__main__':
-    make(sys.argv[1], sys.argv[2])
+    make(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)

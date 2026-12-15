@@ -44,7 +44,7 @@ for d in api('contents/episodes') or []:
     L = live.get(eid, {})
     if not S and L.get('stage') in ('ready', 'posted', 'skipped', 'failed'):
         L = {}       # the episode was reset for a re-render: its old live record no longer applies
-    final = S.get('state') in ('ready', 'posted', 'skipped')
+    final = S.get('state') in ('qa', 'qa_failed', 'ready', 'posted', 'skipped')
     stage = S['state'] if final else (L.get('stage') or ('failed' if S.get('state') == 'failed' else 'working' if active else 'queued'))
     eps.append({'id': eid, 'title': E.get('title', eid).replace(' #shorts', ''), 'test': bool(E.get('test')),
                 'stage': stage, 'progress': L.get('progress', 1.0 if final else 0.0),
@@ -56,7 +56,7 @@ for d in api('contents/episodes') or []:
                 'frames_done': L.get('frames_done'), 'frames_total': L.get('frames_total'), 'eta_s': L.get('eta_s'),
                 'gh_step': gh_step if active and not final else None, 'finished': S.get('finished'),
                 'publish_at': S.get('publish_at') or E.get('publish_at'), 'youtube_id': S.get('youtube_id'),
-                'posted_at': S.get('posted_at'), 'description': E.get('description', ''), 'tags': E.get('tags', [])})
+                'posted_at': S.get('posted_at'), 'description': E.get('description', ''), 'tags': E.get('tags', []), 'qa': S.get('qa')})
 order = {'working': 0, 'rendering': 0, 'finishing': 0, 'uploading': 0, 'planning': 1, 'voice': 1, 'composing': 1, 'painting': 1,
          'queued': 2, 'failed': 3, 'ready': 4, 'skipped': 5, 'posted': 6}
 eps.sort(key=lambda e: (order.get(e['stage'], 9), e['id']))

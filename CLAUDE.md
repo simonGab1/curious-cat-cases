@@ -73,6 +73,13 @@ Rules that follow from it:
   - Description: one-line summary, then "Sources:" with the sources, then the hashtags.
   - Episodes 001 and 002 were written as fiction before this rule; the owner chose to post them as they are, without a fiction label.
 
+## Quality gate
+- **Nothing reaches the owner's review without passing `pipeline/QA_CHECKLIST.md`.** Production runs the
+  automatic checks (`pipeline/qa_video.py`) and leaves the episode at `state: "qa"`; the QA reviewer
+  (`pipeline/QA_REVIEWER.md`) looks at the per-shot contact sheet and passes it (`ready`) or sends it back.
+- **Every mistake that needs a fix becomes a checklist item** the day it's found (owner's rule,
+  2026-12-14), with a machine check wherever one can be written and tested.
+
 ## Learning from the numbers
 - A daily analyst (`pipeline/ANALYST.md`) reads YouTube performance and writes `insights/latest.json`:
   recommendations for the script writer (`writer`), for the shot planner / video editor (`editor`), and

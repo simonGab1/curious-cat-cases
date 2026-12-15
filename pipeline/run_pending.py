@@ -32,13 +32,13 @@ for ej in sorted(glob.glob(os.path.join(ROOT, 'episodes', '*', 'episode.json')))
     if os.path.basename(ep).startswith('_'): continue
     sp = os.path.join(ROOT, ep, 'status.json')
     st = json.load(open(sp)) if os.path.exists(sp) else {}
-    if st.get('state') in ('ready', 'posted', 'skipped'): continue
+    if st.get('state') in ('qa', 'qa_failed', 'ready', 'posted', 'skipped'): continue
     st = latest_state(ep)
-    if st.get('state') in ('ready', 'posted', 'skipped'): continue
+    if st.get('state') in ('qa', 'qa_failed', 'ready', 'posted', 'skipped'): continue
     print(f'=== {ep} (attempt {st.get("attempts", 0) + 1})', flush=True)
     try:
         produce.produce(os.path.join(ROOT, ep))
-        commit(ep, f'Produce {os.path.basename(ep)}: ready')
+        commit(ep, f'Produce {os.path.basename(ep)}: made, waiting for QA')
     except Exception:
         traceback.print_exc(); failed.append(ep)
         commit(ep, f'Produce {os.path.basename(ep)}: failed attempt')

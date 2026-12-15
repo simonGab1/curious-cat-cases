@@ -197,7 +197,7 @@ def produce(ep):
     E = json.load(open(os.path.join(ep, 'episode.json')))
     sp = os.path.join(ep, 'status.json')
     st = json.load(open(sp)) if os.path.exists(sp) else {}
-    if st.get('state') in ('ready', 'posted', 'skipped'): log('nothing to do:', st['state']); return
+    if st.get('state') in ('qa', 'qa_failed', 'ready', 'posted', 'skipped'): log('nothing to do:', st['state']); return
     st['attempts'] = st.get('attempts', 0) + 1; st['state'] = 'producing'
     json.dump(st, open(sp, 'w'), indent=1)
     eid = os.path.basename(os.path.normpath(ep))
@@ -230,14 +230,26 @@ def produce(ep):
         report(eid, stage='uploading', progress=0.0, **base)
         os.environ.update(R2_ACCOUNT_ID=CFG['r2_account_id'], R2_BUCKET=CFG['r2_bucket'], R2_PUBLIC_BASE=CFG['r2_public_base'])
         url = apis.r2_upload(os.path.join(ep, 'final.mp4'), f"episodes/{os.path.basename(os.path.normpath(ep))}.mp4")
-        st.update(state='ready', video_url=url, title=E['title'], description=E.get('description', ''), tags=E.get('tags', []),
+        st.update(state='qa', video_url=url, title=E['title'], description=E.get('description', ''), tags=E.get('tags', []),
                   publish_at=E.get('publish_at'), finished=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()))
-        log('ready:', url)
-        try:                               # light copy for the control room's player (best effort)
-            import review_copy; review_copy.make(eid, os.path.join(ep, 'final.mp4'))
+        log('made:', url)
+        # quality gate (pipeline/QA_CHECKLIST.md): automatic checks + a per-shot contact sheet for the QA reviewer
+        report(eid, stage='qa', progress=1.0, **{**base, 'state': 'qa'}, video_url=url, detail='automatic checks')
+        sheet = os.path.join(ep, 'qa_sheet.jpg')
+        try:
+            import qa_video
+            auto = qa_video.check(ep, os.path.join(ep, 'final.mp4'), sheet)
+        except Exception as e:
+            auto = [{'id': 'QA', 'ok': False, 'detail': f'automatic checks crashed: {e}'[:300]}]
+        st['qa'] = {'auto': auto, 'auto_at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}
+        bad = [a for a in auto if not a['ok']]
+        log('automatic QA:', 'all passed' if not bad else '; '.join(f"{a['id']} {a['detail']}" for a in bad))
+        try:                               # light copy for the control room's player + the contact sheet (best effort)
+            import review_copy; review_copy.make(eid, os.path.join(ep, 'final.mp4'), sheet if os.path.exists(sheet) else None)
         except Exception as e:
             log('review copy skipped:', e)
-        report(eid, stage='ready', progress=1.0, **{**base, 'state': 'ready'}, video_url=url)
+        report(eid, stage='qa', progress=1.0, **{**base, 'state': 'qa'}, video_url=url,
+               detail='waiting for the visual check' if not bad else f'{len(bad)} automatic check(s) failed: the reviewer decides')
     except Exception as e:
         st['state'] = 'skipped' if st['attempts'] >= 2 else 'failed'; st['error'] = str(e)[:500]
         report(eid, stage=st['state'], progress=0.0, **{**base, 'state': st['state']}, error=st['error'])

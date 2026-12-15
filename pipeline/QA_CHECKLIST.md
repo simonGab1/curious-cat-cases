@@ -1,0 +1,35 @@
+# QA checklist: every episode passes this before the owner sees it
+
+Every mistake that needed a fix becomes an item here, the day it's found, so it never reaches the owner
+twice. Each item says where it's caught:
+
+- **pre**: `pipeline/check_episode.py`, before production (the writer runs it; production would refuse).
+- **auto**: `pipeline/qa_video.py`, on the finished video, in production.
+- **visual**: the QA reviewer (`pipeline/QA_REVIEWER.md`) looks at the per-shot contact sheet.
+
+A video goes to "Waiting for your review" only when every item passes.
+
+| ID | Check | Where | Came from |
+|---|---|---|---|
+| S1 | The script ends with "Case closed. Hex out." and the last shot shows Hex, smug | pre + auto | Ep 002: the sign-off was missing |
+| S2 | Real story: at least two reliable sources, every fact traceable to them, description has a "Sources:" line | pre + visual (spot-check one fact) | Owner, 2026-12-13: real stories only |
+| S3 | Script 150-185 words; video 50-82 s (aim 60-70) | pre + auto | Scripts 003/004 ran long |
+| P1 | Picture follows the words: each shot shows what its line says (the clock reads the time said, the person named is on screen) | pre (cues) + visual | Ep 001 felt out of sync |
+| P2 | Cuts land slightly before the word, never late; captions match the voice | auto (plan_edit lead) + visual | Ep 001 felt out of sync |
+| P3 | Everything that moves is a cutout that moves; nothing frozen in a background that should move | visual | Ep 001 test: freighter painted into the sea |
+| C1 | Calm camera: at most 3 close-ups, each on a named person or prop, at most 1.35x | pre | Ep 002: too many zooms on nothing |
+| C2 | No visible layer edges: no railing, wall or ground that stops short of the frame edge | visual | Ep 002: the pier was cut off |
+| C3 | No stretched or jagged outlines around cutouts and layers | visual | Ep 002 test: golden fringe on the railing |
+| C4 | No empty frame areas: every shot with distant scenery has ground under it | pre + auto (V2) + visual | Ep 005, 003, 006: empty cream lower half |
+| T1 | Captions readable, never over Hex's face, keywords in gold | visual | Format rule |
+| A1 | Sound present at a normal level, Hex's voice clear | auto | Format rule |
+| V1 | No black flashes or blank frames | auto | Safety net |
+| F1 | 1080x1920, under 95 MB | auto | Upload limits |
+
+## Adding an item
+
+When the owner sends a video back, or the QA reviewer finds something new:
+1. Add a row: a new ID, what to check in one line, where it's caught, and which episode it came from.
+2. If a machine can catch it, add the check to `check_episode.py` (before production) or `qa_video.py`
+   (on the video), and test it on the episode that had the problem and on one that didn't.
+3. Fix the episode that had it.
