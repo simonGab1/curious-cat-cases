@@ -341,6 +341,20 @@
     "1518"
    ],
    "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  "farmer_thrown_1908": {
+   "file": "cast/farmer_thrown_1908.png",
+   "kind": "cast",
+   "w": 1083,
+   "h": 1448,
+   "tags": [
+    "farmer",
+    "1908",
+    "siberia",
+    "thrown",
+    "surprised"
+   ],
+   "light": "warm morning light through a small window on the left, cool teal shadows inside the log room"
   }
  },
  "props": {
@@ -1229,6 +1243,19 @@
     "brass"
    ],
    "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows"
+  },
+  "fireball_streak": {
+   "file": "props/fireball_streak.png",
+   "kind": "prop",
+   "w": 962,
+   "h": 972,
+   "tags": [
+    "fireball",
+    "meteor",
+    "streak",
+    "sky"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
   }
  },
  "elements": {
