@@ -1,6 +1,6 @@
 {
  "attempts": 1,
- "state": "qa",
+ "state": "ready",
  "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/003-kentucky-meat-shower.mp4",
  "title": "The Day It Rained Meat #shorts",
  "description": "On a cloudless day in 1876, chunks of meat fell on a farm in Bath County, Kentucky. Hex has a theory, and it's gross.\n\nSources:\nMental Floss: the Kentucky meat shower of 1876 https://www.mentalfloss.com/history/kentucky-meat-shower-1876-history\nBBC Science Focus: why Kentucky was showered in meat https://www.sciencefocus.com/nature/kentucky-meat-shower\nCourier Journal (via AOL): meat fell from the sky https://www.aol.com/news/kentucky-meat-shower-yes-meat-132408123.html\n\n#mystery #shorts",
@@ -55,6 +55,9 @@
     "detail": "no flat empty areas in the lower frame"
    }
   ],
-  "auto_at": "2026-12-15T06:26:48Z"
+  "auto_at": "2026-12-15T06:26:48Z",
+  "visual": "all items pass: vultures fly as birds, Hex on the farm fence, 79.0 s",
+  "passed_at": "2026-12-15T10:41:31Z",
+  "by": "Claude (manual QA)"
  }
 }

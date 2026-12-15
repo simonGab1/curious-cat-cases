@@ -330,12 +330,6 @@
    "sky": "sky_italian_dusk",
    "far": "far_italian_villa_hills",
    "ground": "ground_cypress_garden"
-  },
-  "pier": {
-   "sky": "sky_night_storm_clouds",
-   "far": "far_lighthouse_island",
-   "ground": "ground_night_sea",
-   "near": "near_wooden_pier_railing"
   }
  },
  "scenes_light": {
@@ -507,13 +501,10 @@
   },
   {
    "cue": "Theories",
-   "scene": "pier",
+   "scene": "study",
    "move": "push",
    "hex": {
     "mood": "smug"
-   },
-   "fx": {
-    "fog": 0.4
    }
   },
   {
@@ -558,13 +549,10 @@
   },
   {
    "cue": "Wait.",
-   "scene": "pier",
+   "scene": "study",
    "move": "pushFast",
    "hex": {
     "mood": "wide"
-   },
-   "fx": {
-    "fog": 0.4
    }
   },
   {
@@ -638,15 +626,13 @@
   },
   {
    "cue": "Case closed",
-   "scene": "pier",
+   "scene": "study",
    "move": "hold",
    "hex": {
     "mood": "smug"
-   },
-   "fx": {
-    "fog": 0.4
    }
   }
  ],
- "applied_insights": []
+ "applied_insights": [],
+ "qa_fixes": 1
 }

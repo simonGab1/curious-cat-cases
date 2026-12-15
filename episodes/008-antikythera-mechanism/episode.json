@@ -383,12 +383,6 @@
   },
   "lab": {
    "ground": "room_dating_lab_modern"
-  },
-  "pier": {
-   "sky": "sky_night_storm_clouds",
-   "far": "far_lighthouse_island",
-   "ground": "ground_night_sea",
-   "near": "near_wooden_pier_railing"
   }
  },
  "scenes_light": {
@@ -543,13 +537,10 @@
   },
   {
    "cue": "Over the next century",
-   "scene": "pier",
+   "scene": "museum",
    "move": "push",
    "hex": {
     "mood": "smug"
-   },
-   "fx": {
-    "fog": 0.4
    }
   },
   {
@@ -574,13 +565,10 @@
   },
   {
    "cue": "Wait.",
-   "scene": "pier",
+   "scene": "museum",
    "move": "pushFast",
    "hex": {
     "mood": "wide"
-   },
-   "fx": {
-    "fog": 0.4
    }
   },
   {
@@ -707,15 +695,13 @@
   },
   {
    "cue": "Case closed",
-   "scene": "pier",
+   "scene": "museum",
    "move": "hold",
    "hex": {
     "mood": "smug"
-   },
-   "fx": {
-    "fog": 0.4
    }
   }
  ],
- "applied_insights": []
+ "applied_insights": [],
+ "qa_fixes": 1
 }

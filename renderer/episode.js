@@ -284,7 +284,10 @@ async function buildShot(s) {
   // Hex
   if (s.hex) {
     await loadHex();
-    const seat = s.hex.seat || (loc.meta.seat && [loc.meta.seat.x, loc.meta.seat.y]);
+    // no flat edge to sit on (e.g. a rough log): stand him on the ground, low and a little left of centre,
+    // rather than leaving him out (QA C7, ep 006)
+    const seat = s.hex.seat || (loc.meta.seat && [loc.meta.seat.x, loc.meta.seat.y]) || [loc.meta.w * 0.45, loc.meta.h * 0.8];
+    if (!loc.meta.seat && !s.hex.seat) console.warn(`shot ${s.cue}: scene has no seat for Hex, standing him on the ground`);
     if (seat) {
       const q = placeAt(loc, seat[0], seat[1] + loc.meta.h * 0.012);
       const z = q.z - 0.05, h = (s.hex.size || 0.27) * 2 * T0 * z, pad = 24 / 1216;

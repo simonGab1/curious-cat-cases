@@ -121,7 +121,12 @@ def lights(img):
 
 
 def seat(alpha_near, H, W, frac_w=0.34):
-    """Where Hex can sit: a flat top edge of the nearest layer, as central as possible."""
+    """Where Hex can sit: a flat top edge of the nearest layer, as central as possible. A tall near layer
+    (a city wall) has its top higher up: look there only if nothing fits lower (QA C7, ep 005)."""
+    return _seat(alpha_near, H, W, frac_w, 0.52, 0.88) or _seat(alpha_near, H, W, frac_w, 0.30, 0.52)
+
+
+def _seat(alpha_near, H, W, frac_w, lo, hi):
     op = alpha_near > 0.5
     top = np.where(op.any(0), op.argmax(0), H)
     hw = int(W * frac_w / 2)
@@ -129,7 +134,7 @@ def seat(alpha_near, H, W, frac_w=0.34):
     for c in range(hw, W - hw, 4):
         seg = top[c - hw // 2:c + hw // 2].astype(np.float32)
         r = np.median(seg)
-        if not (0.52 * H < r < 0.88 * H): continue
+        if not (lo * H < r < hi * H): continue
         xs = np.arange(len(seg)); k, b0 = np.polyfit(xs, seg, 1)
         if abs(k) > 0.22: continue
         r = k * (len(seg) / 2) + b0

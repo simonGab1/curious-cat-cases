@@ -60,13 +60,43 @@ def data_uri(path, max_side=768):
     return 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()
 
 
+def is_cutout_edges(im):
+    import numpy as np
+    a = np.asarray(im.getchannel('A'), dtype=np.float32)
+    border = np.concatenate([a[:4].ravel(), a[-4:].ravel(), a[:, :4].ravel(), a[:, -4:].ravel()])
+    return border.mean() < 40 and (a < 10).mean() > 0.25
+
+
 def is_cutout(im):
     """A clean cutout is the object alone: its outer border is (nearly) all transparent.
     The fireball in episode 006 came back as a whole landscape with holes: border alpha averaged 233."""
     import numpy as np
     a = np.asarray(im.getchannel('A'), dtype=np.float32)
     border = np.concatenate([a[:4].ravel(), a[-4:].ravel(), a[:, :4].ravel(), a[:, -4:].ravel()])
-    return border.mean() < 40 and (a < 10).mean() > 0.25
+    if not (border.mean() < 40 and (a < 10).mean() > 0.25): return False
+    return subject_share(im) >= 0.22      # thin objects (a rye stalk) score ~0.26; stickers of whole scenes 0.10-0.18
+
+
+def subject_share(im):
+    """Share of the painted area that a subject finder sees as the subject. A 'sticker' of a whole scene
+    (ep 006 fireball: a boy watching a comet; ep 008 curator: a whole museum room) has a clear transparent
+    border but scores 0.10-0.18; clean objects score 0.85-0.99. Flat pages and documents are exempt (they
+    are rectangles of paper, which the subject finder doesn't see as one object)."""
+    from PIL import Image
+    from rembg import remove, new_session
+    global _SESSION
+    try: _SESSION
+    except NameError: _SESSION = new_session('u2net')
+    box = im.getchannel('A').point(lambda v: 255 if v > 24 else 0).getbbox()
+    sm = (im.crop(box) if box else im.copy()); sm.thumbnail((512, 512))   # tight: around empty space it sees the whole sticker as one object
+    a = np.asarray(sm)[..., 3] > 24
+    if not a.any(): return 0.0
+    bg = Image.new('RGBA', sm.size, (255, 255, 255, 255)); bg.alpha_composite(sm)
+    m = np.asarray(remove(bg.convert('RGB'), session=_SESSION, only_mask=True)) > 128
+    return float((m & a).sum() / a.sum())
+
+
+CUTOUT_WARNINGS = []   # cutouts that may still carry scenery: listed in the QA results for the reviewer
 
 
 def paint_missing(E):
@@ -89,15 +119,18 @@ def paint_missing(E):
                           reference_url=data_uri(os.path.join(BANK, ref['file'])) if ref else None)
             if not opaque:
                 im = ensure_alpha(path)
-                if kind in ('cast', 'prop') and not is_cutout(im):
+                flat = bool(a.get('flat')) or any(t in ('page', 'document', 'paper', 'calendar', 'map', 'screen') for t in a.get('tags', []))
+                if kind in ('cast', 'prop') and not (is_cutout(im) if not flat else is_cutout_edges(im)):
                     # QA C5: the painter sometimes paints a whole scene around the object. Repaint once, stricter.
                     log(f'{a["id"]}: came back with scenery around it, repainting as an isolated object')
                     strict = prompt + ' ONLY the object itself, alone in the middle of an empty plain background: no sky, no clouds, no land, no buildings, no scenery, no frame.'
                     apis.seedream(strict, path, size=SIZE[kind], transparent=True,
                                   reference_url=data_uri(os.path.join(BANK, ref['file'])) if ref else None)
                     im = ensure_alpha(path)
-                    if not is_cutout(im):
-                        raise RuntimeError(f'{a["id"]}: still not a clean cutout after a repaint (QA C5); needs a better prompt')
+                    if not (is_cutout(im) if not flat else is_cutout_edges(im)):
+                        # don't stop production on a possible false alarm: flag it for the visual review
+                        CUTOUT_WARNINGS.append(a['id'])
+                        log(f'{a["id"]}: still looks like it has scenery after a repaint; flagged for the QA reviewer (C5)')
                 if kind in ('cast', 'prop'): im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 24 else 0).getbbox())
                 im.save(path)
             entry = {k: a[k] for k in ('tags', 'time', 'light', 'horizon', 'camera', 'water', 'seat') if k in a}
@@ -259,6 +292,8 @@ def produce(ep):
             auto = qa_video.check(ep, os.path.join(ep, 'final.mp4'), sheet)
         except Exception as e:
             auto = [{'id': 'QA', 'ok': False, 'detail': f'automatic checks crashed: {e}'[:300]}]
+        auto.append({'id': 'C5', 'ok': not CUTOUT_WARNINGS,
+                     'detail': ('may still have scenery around them, look closely: ' + ', '.join(CUTOUT_WARNINGS)) if CUTOUT_WARNINGS else 'new cutouts are clean'})
         st['qa'] = {'auto': auto, 'auto_at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}
         bad = [a for a in auto if not a['ok']]
         log('automatic QA:', 'all passed' if not bad else '; '.join(f"{a['id']} {a['detail']}" for a in bad))

@@ -51,6 +51,7 @@ jobs:
             ~/.cache/pip
             ~/.cache/ms-playwright
             ~/.u2net
+            ~/.rembg
           key: tools-${{ hashFiles('.github/workflows/produce.yml') }}
       - name: System tools
         run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg

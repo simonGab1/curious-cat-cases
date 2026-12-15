@@ -268,12 +268,6 @@
    "sky": "sky_desert_winter_day",
    "far": "far_desert_mountains",
    "ground": "ground_playa_shallow_pond"
-  },
-  "pier": {
-   "sky": "sky_night_storm_clouds",
-   "far": "far_lighthouse_island",
-   "ground": "ground_night_sea",
-   "near": "near_wooden_pier_railing"
   }
  },
  "scenes_light": {
@@ -374,13 +368,10 @@
   },
   {
    "cue": "So people guessed",
-   "scene": "pier",
+   "scene": "playa",
    "move": "push",
    "hex": {
     "mood": "smug"
-   },
-   "fx": {
-    "fog": 0.4
    }
   },
   {
@@ -431,13 +422,10 @@
   },
   {
    "cue": "Wait.",
-   "scene": "pier",
+   "scene": "playa",
    "move": "pushFast",
    "hex": {
     "mood": "wide"
-   },
-   "fx": {
-    "fog": 0.4
    }
   },
   {
@@ -594,15 +582,13 @@
   },
   {
    "cue": "Case closed",
-   "scene": "pier",
+   "scene": "playa",
    "move": "hold",
    "hex": {
     "mood": "smug"
-   },
-   "fx": {
-    "fog": 0.4
    }
   }
  ],
- "applied_insights": []
+ "applied_insights": [],
+ "qa_fixes": 1
 }

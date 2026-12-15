@@ -289,20 +289,6 @@
    ],
    "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
   },
-  "farmer_thrown_1908": {
-   "file": "cast/farmer_thrown_1908.png",
-   "kind": "cast",
-   "w": 1046,
-   "h": 1205,
-   "tags": [
-    "farmer",
-    "1908",
-    "siberia",
-    "thrown",
-    "surprised"
-   ],
-   "light": "warm morning light through a small window on the left, cool teal shadows inside the log room"
-  },
   "scientist_victorian": {
    "file": "cast/scientist_victorian.png",
    "kind": "cast",
@@ -328,20 +314,6 @@
     "sponge diver"
    ],
    "light": "faint blue light filtering from far above, deep indigo shadows, small warm gold glints"
-  },
-  "museum_curator_1902": {
-   "file": "cast/museum_curator_1902.png",
-   "kind": "cast",
-   "w": 980,
-   "h": 1389,
-   "tags": [
-    "man",
-    "1902",
-    "archaeologist",
-    "museum",
-    "magnifying glass"
-   ],
-   "light": "soft daylight from tall windows on the left, warm gold accents on brass and stone, cool teal shadows"
   },
   "field_scientists_pair": {
    "file": "cast/field_scientists_pair.png",
@@ -898,19 +870,6 @@
     "dish"
    ],
    "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
-  },
-  "fireball_streak": {
-   "file": "props/fireball_streak.png",
-   "kind": "prop",
-   "w": 1022,
-   "h": 1020,
-   "tags": [
-    "fireball",
-    "meteor",
-    "streak",
-    "sky"
-   ],
-   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
   },
   "vulture_flock": {
    "file": "props/vulture_flock.png",

@@ -51,8 +51,10 @@ For each, oldest first:
    - Shots: one every 2-4 seconds of narration (about 18-28), each with a `cue` (the first words of its
      phrase, exactly as in the script, in order) and a scene that shows what those words say. Inserts
      (`"insert:<scene>"`) show one prop up close. Moves calm by default; at most 3 `zoom`s, only on a
-     shot with a cast member or prop. The last shot is the sign-off: cue `"Case closed"`, Hex on the
-     pier or another night scene, `"hex": {"mood": "smug"}`.
+     shot with a cast member or prop. The last shot is the sign-off: cue `"Case closed"`, Hex in one of
+     this story's own settings (the farm, the museum, the desert), `"hex": {"mood": "smug"}`. Hex never
+     appears in a scene the story itself doesn't use (no stock lighthouse pier), and every Hex scene needs
+     a near layer with a flat top for him to sit on (`"seat": true` in the bank), or he stands on the ground.
 3. Run `python3 pipeline/check_episode.py episodes/<id>/episode.json` and fix everything it reports.
 4. Commit only that folder and push to `main` (pull with rebase first). The push starts production.
 5. Update the script's document: `status: "in_production"`, `episode_id: "<id>"`.

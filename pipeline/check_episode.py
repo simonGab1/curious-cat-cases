@@ -74,6 +74,16 @@ def check(path):
     if zooms > 3: bad.append(f'{zooms} close-ups (at most 3)')
     if E.get('shots') and not norm(E['shots'][-1].get('cue', '')) == norm('Case closed'):
         bad.append('last shot must be the sign-off, cue "Case closed", with Hex on screen')
+    # QA C8 (eps 005, 006, 008, 009): Hex appears in the story's own settings, not a stock scene from another
+    # episode. A Hex scene is fine if its distant land (or, without one, its ground) is used by a story shot.
+    shots, scenes = E.get('shots', []), E.get('scenes', {})
+    place = lambda name: (lambda sc: (sc.get('far') or sc.get('ground') or sc.get('sky')) if isinstance(sc, dict) else sc)(scenes.get(name, {}))
+    story = {s.get('scene', '').replace('insert:', '') for s in shots if not s.get('hex')}
+    places = {place(n) for n in story}
+    for i, s in enumerate(shots):
+        if s.get('hex') and place(s.get('scene')) not in places:
+            bad.append(f'shot {i + 1} ("{s.get("cue")}"): Hex is in scene "{s.get("scene")}", a place no story shot shows; '
+                       f'put him in one of the episode\'s own settings ({", ".join(sorted(story)) or "none"})')
     n = len(E.get('shots', []))
     if n and not 14 <= n <= 32: bad.append(f'{n} shots (aim for one every 2-4 s: about 18-28)')
     return bad
