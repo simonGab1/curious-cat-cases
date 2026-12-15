@@ -47,6 +47,9 @@ def check(path):
         if isinstance(sc, str):
             if sc not in idx.get('locations', {}): bad.append(f'scene {name}: unknown bank location {sc}')
             continue
+        backdrop = any(a.get('template') == 'backdrop' for k, el in sc.items() for a in [new['new_elements'].get(el) or idx.get('elements', {}).get(el, {})])
+        if 'far' in sc and 'ground' not in sc and not backdrop:
+            bad.append(f'scene {name}: distant scenery with no ground layer under it leaves the bottom of the frame empty (add a ground)')
         for kind, el in sc.items():
             if kind not in KINDS: bad.append(f'scene {name}: layer {kind} is not one of {KINDS}')
             if el not in have_el: bad.append(f'scene {name}: element {el} is neither in the bank nor in new_elements')

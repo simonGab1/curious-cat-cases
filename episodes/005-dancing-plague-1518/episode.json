@@ -238,7 +238,8 @@
  "scenes": {
   "city": {
    "sky": "sky_hot_summer_day",
-   "far": "far_strasbourg_rooftops"
+   "far": "far_strasbourg_rooftops",
+   "ground": "ground_cobbled_street_1518"
   },
   "street": {
    "sky": "sky_hot_summer_day",

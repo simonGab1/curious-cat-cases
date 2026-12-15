@@ -43,7 +43,9 @@ For each, oldest first:
    tags, keywords (8-12 caption words to highlight in gold), script (exactly as approved), sources,
    test: false, publish_at: null, scenes, scenes_light, shots`, plus `new_elements` / `new_cast` / `new_props`
    only for art the bank (`bank/index.json`) doesn't already have, and `applied_insights`.
-   - Scenes are stacks of bank elements by layer (`sky`, `far`, `ground`, `near`); a room is a
+   - Scenes are stacks of bank elements by layer (`sky`, `far`, `ground`, `near`). A scene with a `far`
+     layer always needs a `ground` under it, or the bottom of the frame is empty; a sky-only scene is fine
+     for looking up. A room is a
      `ground` element with `"template": "backdrop"`. Reuse first. Anything that moves is a prop or cast
      cutout, never painted into a background (CLAUDE.md).
    - Shots: one every 2-4 seconds of narration (about 18-28), each with a `cue` (the first words of its

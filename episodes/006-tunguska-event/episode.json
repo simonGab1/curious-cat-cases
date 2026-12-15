@@ -284,7 +284,8 @@
   },
   "wide": {
    "sky": "sky_siberia_morning",
-   "far": "far_taiga_river"
+   "far": "far_taiga_river",
+   "ground": "ground_taiga_floor"
   },
   "flat": {
    "sky": "sky_siberia_morning",

@@ -283,7 +283,8 @@
   },
   "sky": {
    "sky": "sky_clear_spring_day",
-   "far": "far_kentucky_hills"
+   "far": "far_kentucky_hills",
+   "ground": "ground_farmyard_day"
   },
   "lab": {
    "ground": "room_victorian_lab_day"
