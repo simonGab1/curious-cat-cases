@@ -1,0 +1,451 @@
+{
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 2.218,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "This book is about",
+   "prop": {
+    "id": "strange_book_open",
+    "x": 576.0,
+    "y": 1269.76,
+    "h": 0.14
+   }
+  },
+  {
+   "start": 2.218,
+   "end": 5.667,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "and nobody alive can",
+   "insert": true,
+   "prop": {
+    "id": "strange_book_open",
+    "anim": "float",
+    "size": 0.6,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 5.667,
+   "end": 8.86,
+   "loc": "../episodes/007-voynich-manuscript/scenes/study",
+   "move": "push",
+   "grade": 15129805,
+   "cue": "In 1912, book dealer",
+   "cast": [
+    {
+     "id": "book_dealer_1912",
+     "x": 576.0,
+     "y": 1802.24,
+     "h": 0.46,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15129805
+    }
+   ]
+  },
+  {
+   "start": 8.86,
+   "end": 11.229,
+   "loc": "../episodes/007-voynich-manuscript/scenes/italy",
+   "move": "pull",
+   "grade": 14272964,
+   "cue": "bought it from Jesuits"
+  },
+  {
+   "start": 11.229,
+   "end": 14.84,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "It sleeps in a"
+  },
+  {
+   "start": 14.84,
+   "end": 17.081000000000003,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "pull",
+   "grade": 12371164,
+   "cue": "Two hundred thirty-four pages",
+   "insert": true,
+   "prop": {
+    "id": "strange_book_open",
+    "anim": "float",
+    "size": 0.55,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 17.081,
+   "end": 20.588,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "Plants that look almost",
+   "insert": true,
+   "prop": {
+    "id": "plant_page",
+    "anim": "float",
+    "size": 0.55,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 20.588,
+   "end": 21.958000000000002,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "Star charts",
+   "insert": true,
+   "prop": {
+    "id": "star_chart_page",
+    "anim": "float",
+    "size": 0.55,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 21.958,
+   "end": 23.92,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "Women in strange baths",
+   "insert": true,
+   "prop": {
+    "id": "baths_page",
+    "anim": "float",
+    "size": 0.55,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 23.92,
+   "end": 27.740000000000002,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "And every line is",
+   "insert": true,
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "strange_book_open",
+    "anim": "float",
+    "size": 0.6,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 27.74,
+   "end": 33.382,
+   "loc": "../episodes/007-voynich-manuscript/scenes/study",
+   "move": "push",
+   "grade": 15129805,
+   "cue": "Voynich spent the rest",
+   "cast": [
+    {
+     "id": "book_dealer_1912",
+     "x": 576.0,
+     "y": 1802.24,
+     "h": 0.46,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15129805
+    }
+   ]
+  },
+  {
+   "start": 33.382,
+   "end": 35.785000000000004,
+   "loc": "../episodes/007-voynich-manuscript/scenes/office",
+   "move": "push",
+   "grade": 15129805,
+   "cue": "Then came William and",
+   "cast": [
+    {
+     "id": "codebreaker_couple_1940s",
+     "x": 576.0,
+     "y": 1802.24,
+     "h": 0.46,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15129805
+    }
+   ]
+  },
+  {
+   "start": 35.785,
+   "end": 38.955,
+   "loc": "../episodes/007-voynich-manuscript/scenes/office",
+   "move": "push",
+   "grade": 15129805,
+   "cue": "who cracked",
+   "insert": true,
+   "prop": {
+    "id": "cipher_wheel",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15129805
+   }
+  },
+  {
+   "start": 38.955,
+   "end": 40.383,
+   "loc": "../episodes/007-voynich-manuscript/scenes/office",
+   "move": "hold",
+   "grade": 15129805,
+   "cue": "Decades of work",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "cast": [
+    {
+     "id": "codebreaker_couple_1940s",
+     "x": 576.0,
+     "y": 1802.24,
+     "h": 0.46,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15129805
+    }
+   ]
+  },
+  {
+   "start": 40.383,
+   "end": 41.126000000000005,
+   "loc": "../episodes/007-voynich-manuscript/scenes/office",
+   "move": "pull",
+   "grade": 15129805,
+   "cue": "Nothing"
+  },
+  {
+   "start": 41.126,
+   "end": 42.183,
+   "loc": "../episodes/007-voynich-manuscript/scenes/pier",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "Theories",
+   "fog": 0.4,
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  },
+  {
+   "start": 42.183,
+   "end": 44.133,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "A clever medieval hoax",
+   "insert": true,
+   "prop": {
+    "id": "hoax_mask",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 44.133,
+   "end": 45.073,
+   "loc": "../episodes/007-voynich-manuscript/scenes/office",
+   "move": "push",
+   "grade": 15129805,
+   "cue": "A cipher",
+   "insert": true,
+   "prop": {
+    "id": "cipher_wheel",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15129805
+   }
+  },
+  {
+   "start": 45.073,
+   "end": 46.583,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "An invented language",
+   "insert": true,
+   "prop": {
+    "id": "quill_inkpot",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 46.583,
+   "end": 48.951,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "An alien's",
+   "insert": true,
+   "prop": {
+    "id": "tiny_alien_saucer",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 48.951,
+   "end": 49.822,
+   "loc": "../episodes/007-voynich-manuscript/scenes/pier",
+   "move": "pushFast",
+   "grade": 12371164,
+   "cue": "Wait.",
+   "fog": 0.4,
+   "hex": {
+    "size": 0.27,
+    "mood": "wide"
+   }
+  },
+  {
+   "start": 49.822,
+   "end": 52.249,
+   "loc": "../episodes/007-voynich-manuscript/scenes/lab",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "In 2011, the University",
+   "cast": [
+    {
+     "id": "lab_scientist_modern",
+     "x": 576.0,
+     "y": 1802.24,
+     "h": 0.46,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 52.249,
+   "end": 55.952,
+   "loc": "../episodes/007-voynich-manuscript/scenes/lab",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "carbon dated the parchment",
+   "insert": true,
+   "prop": {
+    "id": "parchment_sample",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 15921128
+   }
+  },
+  {
+   "start": 55.952,
+   "end": 57.647,
+   "loc": "../episodes/007-voynich-manuscript/scenes/lab",
+   "move": "pull",
+   "grade": 15921128,
+   "cue": "No modern forger"
+  },
+  {
+   "start": 57.647,
+   "end": 60.736000000000004,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "And the handwriting shows",
+   "insert": true,
+   "prop": {
+    "id": "five_quills",
+    "anim": "float",
+    "size": 0.55,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 60.736,
+   "end": 69.41999999999999,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "Best guess, only a",
+   "prop": {
+    "id": "strange_book_open",
+    "x": 576.0,
+    "y": 1269.76,
+    "h": 0.14
+   }
+  },
+  {
+   "start": 69.42,
+   "end": 70.81299999999999,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "pull",
+   "grade": 12371164,
+   "cue": "Still unsolved"
+  },
+  {
+   "start": 70.813,
+   "end": 77.651,
+   "loc": "../episodes/007-voynich-manuscript/scenes/vault",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "Five people",
+   "insert": true,
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "prop": {
+    "id": "five_quills",
+    "anim": "float",
+    "size": 0.55,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 77.651,
+   "end": 80.631,
+   "loc": "../episodes/007-voynich-manuscript/scenes/pier",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "Case closed",
+   "fog": 0.4,
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  }
+ ]
+}

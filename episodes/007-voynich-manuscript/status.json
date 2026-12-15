@@ -1,5 +1,22 @@
 {
- "attempts": 1,
- "state": "failed",
- "error": "image budget reached (40); refusing to generate more this run"
+ "attempts": 2,
+ "state": "ready",
+ "error": "image budget reached (40); refusing to generate more this run",
+ "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/007-voynich-manuscript.mp4",
+ "title": "The Book Nobody Can Read #shorts",
+ "description": "A 600-year-old book in a script nobody can read: the Voynich manuscript has beaten every codebreaker since 1912, and it's still unsolved.\n\nSources:\nVoynich Manuscript (Beinecke Rare Book & Manuscript Library, Yale) https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript\nMysterious Voynich manuscript reborn in facsimile edition (Yale News, 2016) https://news.yale.edu/2016/10/31/mysterious-voynich-manuscript-reborn-facsimile-edition\nDeciphering a mysterious manuscript (Yale News, 2025) https://news.yale.edu/2025/02/21/deciphering-mysterious-manuscript\nExperts determine age of book 'nobody can read' (ScienceDaily / University of Arizona, 2011) https://www.sciencedaily.com/releases/2011/02/110210153016.htm\nThe Voynich Manuscript mystery (History.com) https://www.history.com/articles/voynich-manuscript-mystery\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "unsolved",
+  "true story",
+  "history",
+  "shorts",
+  "curious cat cases",
+  "voynich manuscript",
+  "codebreaking",
+  "medieval",
+  "yale"
+ ],
+ "publish_at": null,
+ "finished": "2026-12-15T03:06:33Z"
 }

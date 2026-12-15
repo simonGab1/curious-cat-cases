@@ -288,6 +288,45 @@
     "explorers"
    ],
    "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
+  },
+  "book_dealer_1912": {
+   "file": "cast/book_dealer_1912.png",
+   "kind": "cast",
+   "w": 1138,
+   "h": 1536,
+   "tags": [
+    "man",
+    "1912",
+    "book dealer",
+    "manuscript"
+   ],
+   "light": "warm green-shaded desk lamp light from the right, cool teal shadows, gold accents"
+  },
+  "codebreaker_couple_1940s": {
+   "file": "cast/codebreaker_couple_1940s.png",
+   "kind": "cast",
+   "w": 1125,
+   "h": 1492,
+   "tags": [
+    "codebreakers",
+    "1940s",
+    "couple",
+    "papers"
+   ],
+   "light": "warm green-shaded desk lamp light from the right, cool teal shadows, gold accents"
+  },
+  "lab_scientist_modern": {
+   "file": "cast/lab_scientist_modern.png",
+   "kind": "cast",
+   "w": 603,
+   "h": 1416,
+   "tags": [
+    "scientist",
+    "modern",
+    "lab",
+    "vial"
+   ],
+   "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
   }
  },
  "props": {
@@ -740,6 +779,135 @@
     "meteor"
    ],
    "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
+  },
+  "strange_book_open": {
+   "file": "props/strange_book_open.png",
+   "kind": "prop",
+   "w": 1128,
+   "h": 916,
+   "tags": [
+    "book",
+    "manuscript",
+    "parchment",
+    "open",
+    "unknown script"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  "plant_page": {
+   "file": "props/plant_page.png",
+   "kind": "prop",
+   "w": 1026,
+   "h": 1116,
+   "tags": [
+    "page",
+    "plant",
+    "drawing",
+    "manuscript"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  "star_chart_page": {
+   "file": "props/star_chart_page.png",
+   "kind": "prop",
+   "w": 1054,
+   "h": 1045,
+   "tags": [
+    "page",
+    "star chart",
+    "astronomy",
+    "manuscript"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  "baths_page": {
+   "file": "props/baths_page.png",
+   "kind": "prop",
+   "w": 950,
+   "h": 964,
+   "tags": [
+    "page",
+    "baths",
+    "pools",
+    "manuscript"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  "cipher_wheel": {
+   "file": "props/cipher_wheel.png",
+   "kind": "prop",
+   "w": 849,
+   "h": 893,
+   "tags": [
+    "cipher",
+    "code",
+    "brass",
+    "wheel"
+   ],
+   "light": "warm green-shaded desk lamp light from the right, cool teal shadows, gold accents"
+  },
+  "hoax_mask": {
+   "file": "props/hoax_mask.png",
+   "kind": "prop",
+   "w": 1058,
+   "h": 1152,
+   "tags": [
+    "mask",
+    "hoax",
+    "trick"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  "quill_inkpot": {
+   "file": "props/quill_inkpot.png",
+   "kind": "prop",
+   "w": 563,
+   "h": 1049,
+   "tags": [
+    "quill",
+    "ink",
+    "writing"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  "tiny_alien_saucer": {
+   "file": "props/tiny_alien_saucer.png",
+   "kind": "prop",
+   "w": 933,
+   "h": 630,
+   "tags": [
+    "alien",
+    "ufo",
+    "saucer",
+    "theory"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  "five_quills": {
+   "file": "props/five_quills.png",
+   "kind": "prop",
+   "w": 967,
+   "h": 844,
+   "tags": [
+    "quills",
+    "five",
+    "scribes",
+    "writing"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  "parchment_sample": {
+   "file": "props/parchment_sample.png",
+   "kind": "prop",
+   "w": 956,
+   "h": 660,
+   "tags": [
+    "parchment",
+    "sample",
+    "lab",
+    "dish"
+   ],
+   "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents"
   }
  },
  "elements": {
@@ -1305,6 +1473,119 @@
    ],
    "time": "dawn",
    "light": "warm morning light through a small window on the left, cool teal shadows inside the log room",
+   "camera": "eye level"
+  },
+  "room_rare_book_vault": {
+   "file": "elements/room_rare_book_vault.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "interior",
+    "library",
+    "vault",
+    "rare books",
+    "night"
+   ],
+   "time": "night",
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents",
+   "camera": "eye level"
+  },
+  "room_dealer_study_1912": {
+   "file": "elements/room_dealer_study_1912.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "interior",
+    "study",
+    "1912",
+    "books",
+    "desk"
+   ],
+   "time": "dusk",
+   "light": "warm green-shaded desk lamp light from the right, cool teal shadows, gold accents",
+   "camera": "eye level"
+  },
+  "room_codebreakers_office_1940s": {
+   "file": "elements/room_codebreakers_office_1940s.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "interior",
+    "office",
+    "1940s",
+    "codebreaking",
+    "desk"
+   ],
+   "time": "night",
+   "light": "warm green-shaded desk lamp light from the right, cool teal shadows, gold accents",
+   "camera": "eye level"
+  },
+  "room_dating_lab_modern": {
+   "file": "elements/room_dating_lab_modern.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "interior",
+    "lab",
+    "modern",
+    "science",
+    "carbon dating"
+   ],
+   "time": "day",
+   "light": "clean cool daylight from the left, soft teal shadows, small warm gold accents",
+   "camera": "eye level"
+  },
+  "sky_italian_dusk": {
+   "file": "elements/sky_italian_dusk.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "dusk",
+    "italy",
+    "warm",
+    "clouds"
+   ],
+   "time": "dusk",
+   "light": "warm low dusk sun from the right, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "far_italian_villa_hills": {
+   "file": "elements/far_italian_villa_hills.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "italy",
+    "villa",
+    "hills",
+    "cypress",
+    "rome"
+   ],
+   "time": "dusk",
+   "light": "warm low dusk sun from the right, gold rim light, cool teal shadows",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_cypress_garden": {
+   "file": "elements/ground_cypress_garden.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "garden",
+    "path",
+    "italy",
+    "gravel"
+   ],
+   "time": "dusk",
+   "light": "warm low dusk sun from the right, gold rim light, cool teal shadows",
+   "horizon": 0.5,
    "camera": "eye level"
   }
  }
