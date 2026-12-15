@@ -1,0 +1,5 @@
+{
+ "attempts": 1,
+ "state": "failed",
+ "error": "https://api.elevenlabs.io/v1/text-to-speech/IXDpvmfGjv1vjh8ReJKf/with-timestamps -> HTTP 401: b'{\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your API key (hex) quota of 9000. You have 352 credits remaining, while 408 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"3298d69c6e2dbd4217dcf56a761826e1\"}}'"
+}
