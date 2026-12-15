@@ -1,0 +1,423 @@
+{
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 5.76,
+   "loc": "../episodes/006-tunguska-event/scenes/flat",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "In 1908, something flattened"
+  },
+  {
+   "start": 5.76,
+   "end": 8.883,
+   "loc": "../episodes/006-tunguska-event/scenes/wide",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "June 30th"
+  },
+  {
+   "start": 8.883,
+   "end": 13.504,
+   "loc": "../episodes/006-tunguska-event/scenes/taiga",
+   "move": "pull",
+   "grade": 16777215,
+   "cue": "Remote taiga near the"
+  },
+  {
+   "start": 13.504,
+   "end": 16.012,
+   "loc": "../episodes/006-tunguska-event/scenes/wide",
+   "move": "hold",
+   "grade": 16777215,
+   "cue": "A light streaks across",
+   "prop": {
+    "id": "fireball_streak",
+    "x": 288.0,
+    "y": 409.6,
+    "h": 0.14,
+    "anim": "drift",
+    "move": [
+     345.59999999999997,
+     245.76
+    ]
+   }
+  },
+  {
+   "start": 16.012,
+   "end": 17.01,
+   "loc": "../episodes/006-tunguska-event/scenes/taiga",
+   "move": "hold",
+   "grade": 16777215,
+   "cue": "A flash",
+   "insert": true,
+   "shake": 0.4,
+   "shakeRamp": false,
+   "prop": {
+    "id": "blast_flash",
+    "anim": "jitter",
+    "size": 0.65,
+    "grade": 16777215
+   }
+  },
+  {
+   "start": 17.01,
+   "end": 18.195,
+   "loc": "../episodes/006-tunguska-event/scenes/taiga",
+   "move": "pushFast",
+   "grade": 16777215,
+   "cue": "A blast",
+   "shake": 0.6,
+   "shakeRamp": true
+  },
+  {
+   "start": 18.195,
+   "end": 21.689,
+   "loc": "../episodes/006-tunguska-event/scenes/cabin",
+   "move": "push",
+   "grade": 15129805,
+   "cue": "A farmer about forty",
+   "cast": [
+    {
+     "id": "farmer_thrown_1908",
+     "x": 576.0,
+     "y": 1802.24,
+     "h": 0.46,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15129805
+    }
+   ]
+  },
+  {
+   "start": 21.689,
+   "end": 23.477,
+   "loc": "../episodes/006-tunguska-event/scenes/cabin",
+   "move": "hold",
+   "grade": 15129805,
+   "cue": "He reported a wave",
+   "shake": 0.35,
+   "shakeRamp": false,
+   "cast": [
+    {
+     "id": "farmer_thrown_1908",
+     "x": 576.0,
+     "y": 1802.24,
+     "h": 0.46,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15129805
+    }
+   ]
+  },
+  {
+   "start": 23.477,
+   "end": 25.648,
+   "loc": "../episodes/006-tunguska-event/scenes/cabin",
+   "move": "hold",
+   "grade": 15129805,
+   "cue": "and being thrown from",
+   "zoom": 1.3,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "shake": 0.3,
+   "shakeRamp": false,
+   "cast": [
+    {
+     "id": "farmer_thrown_1908",
+     "x": 576.0,
+     "y": 1802.24,
+     "h": 0.46,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15129805
+    }
+   ]
+  },
+  {
+   "start": 25.648,
+   "end": 28.377000000000002,
+   "loc": "../episodes/006-tunguska-event/scenes/cabin",
+   "move": "push",
+   "grade": 15129805,
+   "cue": "Windows broke hundreds",
+   "insert": true,
+   "prop": {
+    "id": "window_cracking",
+    "anim": "jitter",
+    "size": 0.55,
+    "grade": 15129805
+   }
+  },
+  {
+   "start": 28.377,
+   "end": 32.533,
+   "loc": "../episodes/006-tunguska-event/scenes/glow",
+   "move": "rise",
+   "grade": 12371164,
+   "cue": "For days, night skies"
+  },
+  {
+   "start": 32.533,
+   "end": 35.68,
+   "loc": "../episodes/006-tunguska-event/scenes/taiga",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "Nobody reached the site",
+   "cast": [
+    {
+     "id": "expedition_1927",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.4,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 16777215
+    }
+   ]
+  },
+  {
+   "start": 35.68,
+   "end": 38.443000000000005,
+   "loc": "../episodes/006-tunguska-event/scenes/taiga",
+   "move": "hold",
+   "grade": 16777215,
+   "cue": "when Leonid",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "cast": [
+    {
+     "id": "expedition_1927",
+     "x": 576.0,
+     "y": 1761.28,
+     "h": 0.4,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 16777215
+    }
+   ]
+  },
+  {
+   "start": 38.443,
+   "end": 41.984,
+   "loc": "../episodes/006-tunguska-event/scenes/flat",
+   "move": "pull",
+   "grade": 16777215,
+   "cue": "Trees lay flat across"
+  },
+  {
+   "start": 41.984,
+   "end": 44.329,
+   "loc": "../episodes/006-tunguska-event/scenes/flat",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "all pointing away from"
+  },
+  {
+   "start": 44.329,
+   "end": 48.323,
+   "loc": "../episodes/006-tunguska-event/scenes/flat",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "At the centre, trunks",
+   "prop": {
+    "id": "bare_trunks_standing",
+    "x": 576.0,
+    "y": 1269.76,
+    "h": 0.22
+   }
+  },
+  {
+   "start": 48.323,
+   "end": 51.318000000000005,
+   "loc": "../episodes/006-tunguska-event/scenes/flat",
+   "move": "hold",
+   "grade": 16777215,
+   "cue": "No crater"
+  },
+  {
+   "start": 51.318,
+   "end": 53.501000000000005,
+   "loc": "../episodes/006-tunguska-event/scenes/log",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "So people proposed theories",
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  },
+  {
+   "start": 53.501,
+   "end": 54.581,
+   "loc": "../episodes/006-tunguska-event/scenes/glow",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "Antimatter",
+   "insert": true,
+   "prop": {
+    "id": "antimatter_swirl",
+    "anim": "jitter",
+    "size": 0.5,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 54.581,
+   "end": 55.719,
+   "loc": "../episodes/006-tunguska-event/scenes/glow",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "A black hole",
+   "insert": true,
+   "prop": {
+    "id": "tiny_black_hole",
+    "anim": "float",
+    "size": 0.5,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 55.719,
+   "end": 58.412,
+   "loc": "../episodes/006-tunguska-event/scenes/flat",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "A crashed alien spacecraft",
+   "insert": true,
+   "prop": {
+    "id": "crashed_saucer",
+    "anim": "float",
+    "size": 0.55,
+    "grade": 16777215
+   }
+  },
+  {
+   "start": 58.412,
+   "end": 59.283,
+   "loc": "../episodes/006-tunguska-event/scenes/log",
+   "move": "pushFast",
+   "grade": 16777215,
+   "cue": "Wait.",
+   "hex": {
+    "size": 0.27,
+    "mood": "wide"
+   }
+  },
+  {
+   "start": 59.283,
+   "end": 61.896,
+   "loc": "../episodes/006-tunguska-event/scenes/wide",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "The leading explanation is"
+  },
+  {
+   "start": 61.896,
+   "end": 65.49499999999999,
+   "loc": "../episodes/006-tunguska-event/scenes/wide",
+   "move": "hold",
+   "grade": 16777215,
+   "cue": "A space rock, maybe",
+   "prop": {
+    "id": "space_rock_burning",
+    "x": 345.59999999999997,
+    "y": 368.64,
+    "h": 0.12,
+    "anim": "drift",
+    "move": [
+     230.4,
+     307.2
+    ]
+   }
+  },
+  {
+   "start": 65.495,
+   "end": 70.023,
+   "loc": "../episodes/006-tunguska-event/scenes/taiga",
+   "move": "hold",
+   "grade": 16777215,
+   "cue": "exploded several miles up",
+   "insert": true,
+   "shake": 0.5,
+   "shakeRamp": false,
+   "prop": {
+    "id": "blast_flash",
+    "anim": "jitter",
+    "size": 0.7,
+    "grade": 16777215
+   }
+  },
+  {
+   "start": 70.023,
+   "end": 71.8,
+   "loc": "../episodes/006-tunguska-event/scenes/flat",
+   "move": "pull",
+   "grade": 16777215,
+   "cue": "The shock wave did",
+   "shake": 0.3,
+   "shakeRamp": true
+  },
+  {
+   "start": 71.8,
+   "end": 75.701,
+   "loc": "../episodes/006-tunguska-event/scenes/glow",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "Asteroid or comet",
+   "prop": {
+    "id": "space_rock_burning",
+    "x": 576.0,
+    "y": 716.8,
+    "h": 0.14,
+    "anim": "float"
+   }
+  },
+  {
+   "start": 75.701,
+   "end": 80.797,
+   "loc": "../episodes/006-tunguska-event/scenes/flat",
+   "move": "pull",
+   "grade": 16777215,
+   "cue": "A forest-sized crime"
+  },
+  {
+   "start": 80.797,
+   "end": 83.254,
+   "loc": "../episodes/006-tunguska-event/scenes/pier",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "Case closed",
+   "fog": 0.4,
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  }
+ ]
+}

@@ -675,6 +675,71 @@
     "shattering"
    ],
    "light": "warm morning light through a small window on the left, cool teal shadows inside the log room"
+  },
+  "bare_trunks_standing": {
+   "file": "props/bare_trunks_standing.png",
+   "kind": "prop",
+   "w": 837,
+   "h": 1040,
+   "tags": [
+    "trunks",
+    "dead trees",
+    "stripped",
+    "standing"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
+  },
+  "antimatter_swirl": {
+   "file": "props/antimatter_swirl.png",
+   "kind": "prop",
+   "w": 939,
+   "h": 886,
+   "tags": [
+    "antimatter",
+    "energy",
+    "orb",
+    "theory"
+   ],
+   "light": "soft silvery glow across the whole night sky, cool indigo shadows, faint gold highlights"
+  },
+  "tiny_black_hole": {
+   "file": "props/tiny_black_hole.png",
+   "kind": "prop",
+   "w": 1056,
+   "h": 770,
+   "tags": [
+    "black hole",
+    "space",
+    "theory"
+   ],
+   "light": "soft silvery glow across the whole night sky, cool indigo shadows, faint gold highlights"
+  },
+  "crashed_saucer": {
+   "file": "props/crashed_saucer.png",
+   "kind": "prop",
+   "w": 1129,
+   "h": 824,
+   "tags": [
+    "ufo",
+    "flying saucer",
+    "crashed",
+    "alien",
+    "theory"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
+  },
+  "space_rock_burning": {
+   "file": "props/space_rock_burning.png",
+   "kind": "prop",
+   "w": 1036,
+   "h": 988,
+   "tags": [
+    "asteroid",
+    "comet",
+    "space rock",
+    "meteor"
+   ],
+   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
   }
  },
  "elements": {
