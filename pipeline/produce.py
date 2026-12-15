@@ -60,6 +60,15 @@ def data_uri(path, max_side=768):
     return 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()
 
 
+def is_cutout(im):
+    """A clean cutout is the object alone: its outer border is (nearly) all transparent.
+    The fireball in episode 006 came back as a whole landscape with holes: border alpha averaged 233."""
+    import numpy as np
+    a = np.asarray(im.getchannel('A'), dtype=np.float32)
+    border = np.concatenate([a[:4].ravel(), a[-4:].ravel(), a[:, :4].ravel(), a[:, -4:].ravel()])
+    return border.mean() < 40 and (a < 10).mean() > 0.25
+
+
 def paint_missing(E):
     idx = json.load(open(os.path.join(BANK, 'index.json')))
     idx.setdefault('elements', {})
@@ -80,6 +89,15 @@ def paint_missing(E):
                           reference_url=data_uri(os.path.join(BANK, ref['file'])) if ref else None)
             if not opaque:
                 im = ensure_alpha(path)
+                if kind in ('cast', 'prop') and not is_cutout(im):
+                    # QA C5: the painter sometimes paints a whole scene around the object. Repaint once, stricter.
+                    log(f'{a["id"]}: came back with scenery around it, repainting as an isolated object')
+                    strict = prompt + ' ONLY the object itself, alone in the middle of an empty plain background: no sky, no clouds, no land, no buildings, no scenery, no frame.'
+                    apis.seedream(strict, path, size=SIZE[kind], transparent=True,
+                                  reference_url=data_uri(os.path.join(BANK, ref['file'])) if ref else None)
+                    im = ensure_alpha(path)
+                    if not is_cutout(im):
+                        raise RuntimeError(f'{a["id"]}: still not a clean cutout after a repaint (QA C5); needs a better prompt')
                 if kind in ('cast', 'prop'): im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 24 else 0).getbbox())
                 im.save(path)
             entry = {k: a[k] for k in ('tags', 'time', 'light', 'horizon', 'camera', 'water', 'seat') if k in a}

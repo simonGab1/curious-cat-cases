@@ -172,18 +172,6 @@
    ],
    "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
   },
-  "scientist_victorian": {
-   "file": "cast/scientist_victorian.png",
-   "kind": "cast",
-   "w": 1132,
-   "h": 1491,
-   "tags": [
-    "scientist",
-    "victorian",
-    "microscope"
-   ],
-   "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
-  },
   "scientist_headphones": {
    "file": "cast/scientist_headphones.png",
    "kind": "cast",
@@ -248,33 +236,6 @@
     "robes"
    ],
    "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
-  },
-  "band_stage_1518": {
-   "file": "cast/band_stage_1518.png",
-   "kind": "cast",
-   "w": 1026,
-   "h": 1308,
-   "tags": [
-    "band",
-    "musicians",
-    "stage",
-    "1518"
-   ],
-   "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
-  },
-  "farmer_thrown_1908": {
-   "file": "cast/farmer_thrown_1908.png",
-   "kind": "cast",
-   "w": 1123,
-   "h": 1485,
-   "tags": [
-    "farmer",
-    "1908",
-    "siberia",
-    "thrown",
-    "surprised"
-   ],
-   "light": "warm morning light through a small window on the left, cool teal shadows inside the log room"
   },
   "expedition_1927": {
    "file": "cast/expedition_1927.png",
@@ -485,19 +446,6 @@
    ],
    "light": "soft daylight from a tall window on the left, warm brass and lamp accents, cool teal shadows"
   },
-  "vulture_flock": {
-   "file": "props/vulture_flock.png",
-   "kind": "prop",
-   "w": 1120,
-   "h": 1106,
-   "tags": [
-    "vultures",
-    "flock",
-    "birds",
-    "sky"
-   ],
-   "light": "bright clear spring midday sun from the upper left, soft cool blue-teal shadows, warm gold highlights"
-  },
   "vulture_single": {
    "file": "props/vulture_single.png",
    "kind": "prop",
@@ -545,19 +493,6 @@
     "microphone",
     "underwater",
     "cable"
-   ],
-   "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles"
-  },
-  "sound_wave_glow": {
-   "file": "props/sound_wave_glow.png",
-   "kind": "prop",
-   "w": 1009,
-   "h": 997,
-   "tags": [
-    "sound",
-    "wave",
-    "glow",
-    "pulse"
    ],
    "light": "faint blue light filtering from far above, deep indigo and teal darkness, soft glowing particles"
   },
@@ -675,19 +610,6 @@
     "bread"
    ],
    "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
-  },
-  "fireball_streak": {
-   "file": "props/fireball_streak.png",
-   "kind": "prop",
-   "w": 1152,
-   "h": 1152,
-   "tags": [
-    "fireball",
-    "meteor",
-    "streak",
-    "sky"
-   ],
-   "light": "low warm morning sun from the left, gold rim light, cool teal shadows"
   },
   "blast_flash": {
    "file": "props/blast_flash.png",

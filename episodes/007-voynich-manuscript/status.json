@@ -18,5 +18,11 @@
   "yale"
  ],
  "publish_at": null,
- "finished": "2026-12-15T03:06:33Z"
+ "finished": "2026-12-15T03:06:33Z",
+ "qa": {
+  "auto": "passed (checked on the review copy, 2026-12-15)",
+  "visual": "all items pass; 80.6 s, long but within limits",
+  "passed_at": "2026-12-15T05:00:00Z",
+  "by": "Claude (manual QA)"
+ }
 }

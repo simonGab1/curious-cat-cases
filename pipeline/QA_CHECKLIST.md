@@ -21,6 +21,8 @@ A video goes to "Waiting for your review" only when every item passes.
 | C2 | No visible layer edges: no railing, wall or ground that stops short of the frame edge | visual | Ep 002: the pier was cut off |
 | C3 | No stretched or jagged outlines around cutouts and layers | visual | Ep 002 test: golden fringe on the railing |
 | C4 | No empty frame areas: every shot with distant scenery has ground under it | pre + auto (V2) + visual | Ep 005, 003, 006: empty cream lower half |
+| C5 | Cutouts are the object alone: no painted sky, room or landscape around a prop or character | auto (at painting: `is_cutout`, one strict repaint, then stop) + visual | Ep 003/006: vultures and fireball came with scenery baked in |
+| C6 | Sky-only shots: the sky painting doesn't fade into an empty band at the bottom | auto (V2) + visual | Ep 006: "night skies glowed" |
 | T1 | Captions readable, never over Hex's face, keywords in gold | visual | Format rule |
 | A1 | Sound present at a normal level, Hex's voice clear | auto | Format rule |
 | V1 | No black flashes or blank frames | auto | Safety net |

@@ -299,7 +299,9 @@
    "near": "near_fallen_log"
   },
   "glow": {
-   "sky": "sky_glowing_night"
+   "sky": "sky_glowing_night",
+   "far": "far_taiga_river",
+   "ground": "ground_taiga_floor"
   },
   "cabin": {
    "ground": "room_log_trading_post"
