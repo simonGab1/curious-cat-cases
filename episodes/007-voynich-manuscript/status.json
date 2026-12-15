@@ -1,0 +1,5 @@
+{
+ "attempts": 1,
+ "state": "failed",
+ "error": "image budget reached (40); refusing to generate more this run"
+}
