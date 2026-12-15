@@ -30,7 +30,7 @@
   "five",
   "unsolved"
  ],
- "script": "This book is about six hundred years old, and nobody alive can read a single word of it. In 1912, book dealer Wilfrid Voynich bought it from Jesuits near Rome. It sleeps in a vault at Yale's Beinecke Library. Two hundred thirty-four pages. Plants that look almost familiar. Almost. Star charts. Women in strange baths. And every line is written in a script found nowhere else. Voynich spent the rest of his life on it. He died without reading a word. Then came William and Elizebeth Friedman, who cracked Japan's Purple code in World War Two. Decades of work. Nothing. Theories? A clever medieval hoax. A cipher. An invented language. An alien's field notebook. Wait. In 2011, the University of Arizona carbon dated the parchment to the early 1400s. No modern forger. And the handwriting shows five different scribes. Best guess, only a guess: real writing with real word patterns, made by a team, in a language or code nobody has cracked. Still unsolved. Five people. One secret. Six centuries. Most humans can't keep one through brunch. Case closed. Hex out.",
+ "script": "This book is about six hundred years old, and nobody alive can read a single word of it. In 1912, book dealer Wilfrid Voynich bought it from Jesuits near Rome. It sleeps in a vault at Yale's Beinecke Library. Two hundred thirty-four pages. Plants that look almost familiar. Almost. Star charts. Women in strange baths. And every line is written in a script found nowhere else. Voynich spent the rest of his life on it. He died without reading a word. Then came William and Elizebeth Friedman. His team cracked Japan's Purple code in World War Two. Decades of work. Nothing. Theories? A clever medieval hoax. A cipher. An invented language. An alien's field notebook. Wait. In 2011, the University of Arizona carbon dated the parchment to the early 1400s. No modern forger. And the handwriting shows five different scribes. Best guess, only a guess: real writing with real word patterns, made by a team, in a language or code nobody has cracked. Still unsolved. Five people. One secret. Six centuries. Most humans can't keep one through brunch. Case closed. Hex out.",
  "sources": [
   {
    "title": "Voynich Manuscript (Beinecke Rare Book & Manuscript Library, Yale)",
@@ -467,7 +467,7 @@
    ]
   },
   {
-   "cue": "who cracked",
+   "cue": "cracked Japan's Purple",
    "scene": "insert:office",
    "move": "push",
    "prop": {
@@ -504,7 +504,11 @@
    "scene": "study",
    "move": "push",
    "hex": {
-    "mood": "smug"
+    "mood": "smug",
+    "seat": [
+     0.45,
+     0.8
+    ]
    }
   },
   {
@@ -552,7 +556,11 @@
    "scene": "study",
    "move": "pushFast",
    "hex": {
-    "mood": "wide"
+    "mood": "wide",
+    "seat": [
+     0.45,
+     0.8
+    ]
    }
   },
   {
@@ -629,10 +637,14 @@
    "scene": "study",
    "move": "hold",
    "hex": {
-    "mood": "smug"
+    "mood": "smug",
+    "seat": [
+     0.45,
+     0.8
+    ]
    }
   }
  ],
  "applied_insights": [],
- "qa_fixes": 1
+ "qa_fixes": 2
 }
