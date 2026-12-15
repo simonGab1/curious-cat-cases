@@ -80,6 +80,12 @@ Rules that follow from it:
 - **Every mistake that needs a fix becomes a checklist item** the day it's found (owner's rule,
   2026-12-14), with a machine check wherever one can be written and tested.
 
+## Ideas for later (not approved, owner 2026-12-15)
+- **Shorts only for now.** The owner wants to see how the daily Short performs first.
+- Later, if the numbers support it: one ~10-minute long-form video a week (a deep-dive on one case, or a themed
+  set), plus "best of" compilations of past Shorts. Needs a public repo or split renders, a long-form script
+  format and probably ElevenLabs Creator. The analyst may recommend it as an `owner` item when the data backs it.
+
 ## Learning from the numbers
 - A daily analyst (`pipeline/ANALYST.md`) reads YouTube performance and writes `insights/latest.json`:
   recommendations for the script writer (`writer`), for the shot planner / video editor (`editor`), and
