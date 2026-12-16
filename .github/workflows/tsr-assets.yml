@@ -1,0 +1,26 @@
+name: tsr-assets
+# Ten Second Rescue: paint art (Seedream) and record lines (ElevenLabs) for one episode folder.
+on:
+  workflow_dispatch:
+    inputs:
+      dir: { description: 'Episode folder', default: 'channels/ten-second-rescue/test001' }
+  push:
+    branches: ['ten-second-rescue']
+    paths: ['channels/ten-second-rescue/**', '.github/workflows/tsr-assets.yml']
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install numpy pillow "rembg[cpu]"
+      - run: python channels/ten-second-rescue/make_assets.py "${{ inputs.dir || 'channels/ten-second-rescue/test001' }}"
+        env:
+          ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          MAX_IMAGES_PER_RUN: '9'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: tsr-assets, path: "${{ inputs.dir || 'channels/ten-second-rescue/test001' }}/out/" }
