@@ -46,3 +46,7 @@
 - **Bank merge bug** fixed in `run_pending.commit`: a job used to put back bank entries it had only inherited, so a cutout the reviewer removed for repainting could come back (the ep 005 wall entry was restored by an ep 008 job). Jobs now add only the art they painted.
 - The voice is now kept with each episode and reused while the script is unchanged; a voice over 80 s stops before rendering (S4).
 - No longer needed by hand: `hex.seat` [0.45, 0.8] for seatless scenes (still allowed).
+
+## 2026-12-16 00:30 UTC (Claude, owner fixed the ElevenLabs key limit)
+- 008-antikythera-mechanism, 009-racetrack-playa-sailing-stones: restarted after the ElevenLabs key ran out of credits (not a QA failure).
+- 006-tunguska-event: one extra fix approved by the owner after its two QA fixes: cut "Convenient." for length (F2 82.6 s). Restarted.
