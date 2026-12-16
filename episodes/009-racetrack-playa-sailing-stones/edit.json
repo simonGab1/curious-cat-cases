@@ -2,7 +2,7 @@
  "shots": [
   {
    "start": 0.0,
-   "end": 3.205,
+   "end": 3.565,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "push",
    "grade": 15921128,
@@ -15,8 +15,8 @@
    }
   },
   {
-   "start": 3.205,
-   "end": 5.353,
+   "start": 3.565,
+   "end": 5.388,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "hold",
    "grade": 15921128,
@@ -34,24 +34,24 @@
    }
   },
   {
-   "start": 5.353,
-   "end": 9.161,
+   "start": 5.388,
+   "end": 9.359,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "pull",
    "grade": 15921128,
    "cue": "For decades, nobody ever"
   },
   {
-   "start": 9.161,
-   "end": 15.036,
+   "start": 9.359,
+   "end": 14.119,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "push",
    "grade": 15921128,
    "cue": "The place is Racetrack"
   },
   {
-   "start": 15.036,
-   "end": 16.928,
+   "start": 14.119,
+   "end": 16.081000000000003,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "hold",
    "grade": 15921128,
@@ -64,8 +64,8 @@
    }
   },
   {
-   "start": 16.928,
-   "end": 20.69,
+   "start": 16.081,
+   "end": 20.005000000000003,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "push",
    "grade": 15921128,
@@ -78,16 +78,16 @@
    }
   },
   {
-   "start": 20.69,
-   "end": 23.569000000000003,
+   "start": 20.005,
+   "end": 23.081000000000003,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "rise",
    "grade": 15921128,
    "cue": "Some trails stretch for"
   },
   {
-   "start": 23.569,
-   "end": 25.868000000000002,
+   "start": 23.081,
+   "end": 25.183,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "push",
    "grade": 15921128,
@@ -101,8 +101,8 @@
    }
   },
   {
-   "start": 25.868,
-   "end": 31.325000000000003,
+   "start": 25.183,
+   "end": 30.14,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "hold",
    "grade": 15921128,
@@ -120,9 +120,9 @@
    }
   },
   {
-   "start": 31.325,
-   "end": 33.008,
-   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "start": 30.14,
+   "end": 31.847,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/ledge",
    "move": "push",
    "grade": 15921128,
    "cue": "So people guessed",
@@ -132,8 +132,8 @@
    }
   },
   {
-   "start": 33.008,
-   "end": 35.179,
+   "start": 31.847,
+   "end": 33.798,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "hold",
    "grade": 15921128,
@@ -147,8 +147,8 @@
    }
   },
   {
-   "start": 35.179,
-   "end": 36.538000000000004,
+   "start": 33.798,
+   "end": 34.947,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "hold",
    "grade": 15921128,
@@ -166,8 +166,8 @@
    }
   },
   {
-   "start": 36.538,
-   "end": 38.372,
+   "start": 34.947,
+   "end": 37.025,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
    "move": "push",
    "grade": 15921128,
@@ -181,8 +181,8 @@
    }
   },
   {
-   "start": 38.372,
-   "end": 40.230000000000004,
+   "start": 37.025,
+   "end": 38.767,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
    "move": "hold",
    "grade": 15921128,
@@ -196,9 +196,9 @@
    }
   },
   {
-   "start": 40.23,
-   "end": 41.193000000000005,
-   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "start": 38.767,
+   "end": 39.719,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/ledge",
    "move": "pushFast",
    "grade": 15921128,
    "cue": "Wait.",
@@ -208,8 +208,8 @@
    }
   },
   {
-   "start": 41.193,
-   "end": 45.431000000000004,
+   "start": 39.719,
+   "end": 43.329,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "push",
    "grade": 15921128,
@@ -231,8 +231,8 @@
    ]
   },
   {
-   "start": 45.431,
-   "end": 49.808,
+   "start": 43.329,
+   "end": 47.463,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "push",
    "grade": 15921128,
@@ -246,8 +246,8 @@
    }
   },
   {
-   "start": 49.808,
-   "end": 51.863,
+   "start": 47.463,
+   "end": 49.309000000000005,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "push",
    "grade": 15921128,
@@ -260,8 +260,8 @@
    }
   },
   {
-   "start": 51.863,
-   "end": 55.161,
+   "start": 49.309,
+   "end": 52.653,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "hold",
    "grade": 15921128,
@@ -288,8 +288,8 @@
    ]
   },
   {
-   "start": 55.161,
-   "end": 59.097,
+   "start": 52.653,
+   "end": 56.147,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
    "move": "hold",
    "grade": 15921128,
@@ -303,8 +303,8 @@
    }
   },
   {
-   "start": 59.097,
-   "end": 62.243,
+   "start": 56.147,
+   "end": 59.119,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
    "move": "push",
    "grade": 15921128,
@@ -318,8 +318,8 @@
    }
   },
   {
-   "start": 62.243,
-   "end": 63.81,
+   "start": 59.119,
+   "end": 60.397,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
    "move": "hold",
    "grade": 15921128,
@@ -333,8 +333,8 @@
    }
   },
   {
-   "start": 63.81,
-   "end": 66.782,
+   "start": 60.397,
+   "end": 63.38,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
    "move": "hold",
    "grade": 15921128,
@@ -353,8 +353,8 @@
    }
   },
   {
-   "start": 66.782,
-   "end": 68.5,
+   "start": 63.38,
+   "end": 65.122,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
    "move": "hold",
    "grade": 15921128,
@@ -372,8 +372,8 @@
    }
   },
   {
-   "start": 68.5,
-   "end": 71.972,
+   "start": 65.122,
+   "end": 68.14,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
    "move": "hold",
    "grade": 15921128,
@@ -391,8 +391,8 @@
    }
   },
   {
-   "start": 71.972,
-   "end": 74.317,
+   "start": 68.14,
+   "end": 70.10199999999999,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
    "move": "push",
    "grade": 15921128,
@@ -405,8 +405,8 @@
    }
   },
   {
-   "start": 74.317,
-   "end": 77.44,
+   "start": 70.102,
+   "end": 72.761,
    "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/pond",
    "move": "push",
    "grade": 15921128,
@@ -420,9 +420,9 @@
    }
   },
   {
-   "start": 77.44,
-   "end": 80.35,
-   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/playa",
+   "start": 72.761,
+   "end": 75.392,
+   "loc": "../episodes/009-racetrack-playa-sailing-stones/scenes/ledge",
    "move": "hold",
    "grade": 15921128,
    "cue": "Case closed",
