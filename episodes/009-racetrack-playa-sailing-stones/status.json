@@ -1,6 +1,6 @@
 {
  "attempts": 1,
- "state": "qa",
+ "state": "ready",
  "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/009-racetrack-playa-sailing-stones.mp4",
  "title": "The Rocks That Walk Across the Desert #shorts",
  "description": "Rocks of up to 700 pounds slide across Death Valley's Racetrack Playa, and for decades nobody saw how. Hex shows what finally caught them moving.\n\nSources:\nNational Park Service, Death Valley: Mystery solved, sailing stones seen in action for the first time https://www.nps.gov/deva/learn/news/racetrack.htm\nScripps Institution of Oceanography (UC San Diego): Mystery solved, sailing stones of Death Valley seen in action https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time\n\n#mystery #shorts",
@@ -61,6 +61,85 @@
     "detail": "new cutouts are clean"
    }
   ],
-  "auto_at": "2026-12-16T01:37:38Z"
+  "auto_at": "2026-12-16T01:37:38Z",
+  "visual": [
+   {
+    "id": "S2",
+    "ok": true,
+    "detail": "spot-check: ice 3-5 mm thick, synchronized trails hundreds of meters long, 'most boring experiment ever': matches Scripps"
+   },
+   {
+    "id": "P1",
+    "ok": true,
+    "detail": "28 shots cue by cue: rock slides, stones group, guesses (wind, dust devil, algae, ice), scientists, GPS rock, weather station, Dec 21 2013 calendar, clock just before noon, thin ice panels"
+   },
+   {
+    "id": "P2",
+    "ok": true,
+    "detail": "captions match the voice"
+   },
+   {
+    "id": "P3",
+    "ok": true,
+    "detail": "rocks, dust devil and ice panels drift as cutouts"
+   },
+   {
+    "id": "C2",
+    "ok": true,
+    "detail": "no layer edges"
+   },
+   {
+    "id": "C3",
+    "ok": true,
+    "detail": "no fringes"
+   },
+   {
+    "id": "C4",
+    "ok": true,
+    "detail": "playa under every landscape"
+   },
+   {
+    "id": "C5",
+    "ok": true,
+    "detail": "cutouts clean"
+   },
+   {
+    "id": "C6",
+    "ok": true,
+    "detail": "no sky-only shots"
+   },
+   {
+    "id": "C7",
+    "ok": true,
+    "detail": "Hex visible in 10, 15, 28"
+   },
+   {
+    "id": "C8",
+    "ok": true,
+    "detail": "Hex on a playa ledge"
+   },
+   {
+    "id": "C9",
+    "ok": true,
+    "detail": "the ledge runs to the bottom edge"
+   },
+   {
+    "id": "C10",
+    "ok": true,
+    "detail": "Hex whole, seated in front"
+   },
+   {
+    "id": "T1",
+    "ok": true,
+    "detail": "readable, gold keywords"
+   },
+   {
+    "id": "T2",
+    "ok": true,
+    "detail": "captions above Hex in 10, 15, 28"
+   }
+  ],
+  "passed_at": "2026-12-16T02:05:00Z",
+  "by": "qa reviewer"
  }
 }
