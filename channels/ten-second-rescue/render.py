@@ -207,7 +207,18 @@ def main(d, out_mp4):
     room = cv2.cvtColor(cv2.imread(os.path.join(o, 'room.png')), cv2.COLOR_BGR2RGB)
     s = max(W * 1.06 / room.shape[1], SEAM * 1.06 / room.shape[0])
     room = cv2.resize(room, (int(room.shape[1] * s), int(room.shape[0] * s)), interpolation=cv2.INTER_AREA).astype(np.float32)
+    hsv = cv2.cvtColor(np.clip(room, 0, 255).astype(np.uint8), cv2.COLOR_RGB2HSV)
+    fm = ((hsv[..., 0] <= 30) & (hsv[..., 1] > 130) & (hsv[..., 2] > 215)).astype(np.float32)
+    fm = cv2.GaussianBlur(cv2.dilate(fm, np.ones((9, 9), np.uint8)), (0, 0), 6)[..., None]
+    lum = room.mean(axis=2, keepdims=True)
+    out_room = room * (1 - fm) + (lum * 0.25 + np.array([38, 36, 40])) * fm       # charred, smoky where flames were
+    out_room = out_room * np.array([0.78, 0.84, 0.95])                               # cool, rainy light
     hero = fit(trim(load_rgba(os.path.join(o, 'puppy.png'))), 560, 560)
+    happy_p = os.path.join(o, 'puppy_happy.png')
+    happy = fit(trim(load_rgba(happy_p)), 560, 560) if os.path.exists(happy_p) else hero
+    steam = []
+    for i in range(26):
+        steam.append((rng.uniform(80, W - 80), rng.uniform(SEAM * 0.25, SEAM * 0.9), rng.uniform(40, 110), rng.uniform(0, 0.6)))
     items = [fit(trim(load_rgba(os.path.join(o, f'item{i}.png'))), 360, 330) for i in range(1, 5)]
     ring = fit(load_rgba(os.path.join(HERE, 'brand', 'ring.png')), 120, 120)
 
@@ -265,12 +276,21 @@ def main(d, out_mp4):
         # --- top scene ---
         zoom = 1 + 0.025 * smooth(t / END)
         sh = room.shape
-        rz = cv2.resize(room, None, fx=zoom, fy=zoom, interpolation=cv2.INTER_LINEAR) if zoom != 1 else room
+        src = room if rv_t <= 0 else (room * (1 - rv_t) + out_room * rv_t)
+        rz = cv2.resize(src, None, fx=zoom, fy=zoom, interpolation=cv2.INTER_LINEAR)
         ox = (rz.shape[1] - W) // 2; oy = (rz.shape[0] - SEAM) // 2
         top = rz[oy:oy + SEAM, ox:ox + W].copy()
         flick = 1 + (0.07 * math.sin(t * 13) + 0.05 * math.sin(t * 29 + 1) + 0.04 * math.sin(t * 7.3)) * (1 - rv_t)
         warm = np.array([1.0, 0.92, 0.85])
-        top = top * flick * (warm * (1 - rv_t) + np.array([0.82, 0.9, 1.05]) * rv_t)
+        top = top * flick * (warm * (1 - rv_t) + np.array([1.0, 1.0, 1.0]) * rv_t)
+        if rv_t > 0:                                           # steam puffs rising where the fire was
+            sl = np.zeros((SEAM, W), np.float32)
+            for (sx, sy, sr, sd) in steam:
+                a = t - REVEAL - sd
+                if a <= 0 or a > 2.6: continue
+                cv2.circle(sl, (int(sx), int(sy - 70 * a)), int(sr * (0.6 + 0.5 * a)), float(0.5 * math.sin(a / 2.6 * math.pi)), -1, cv2.LINE_AA)
+            sl = cv2.GaussianBlur(sl, (0, 0), 18)[..., None]
+            top = top * (1 - sl) + 235 * sl
         # urgency: red pulse in the last 3 seconds
         if C0 + 7 <= t < REVEAL:
             p = 0.5 + 0.5 * math.sin((t - C0 - 7) * 2 * math.pi * 2)
@@ -279,7 +299,7 @@ def main(d, out_mp4):
         trem = (1 - rv_t) * (1 + 1.5 * smooth((t - C0) / 10))
         ang = trem * 1.8 * math.sin(t * 38)
         sc = 1 + 0.015 * math.sin(t * 3.2) + 0.04 * rv_t * math.sin(min(max(t - REVEAL, 0), 0.6) / 0.6 * math.pi)
-        hp = transform(hero, sc, ang)
+        hp = transform(happy if t >= REVEAL + 0.25 else hero, sc, ang)
         hx = W // 2 - hp.shape[1] // 2 + int(trem * 3 * math.sin(t * 51))
         hy = SEAM - hp.shape[0] - 10 + int(-18 * rv_t * abs(math.sin(min(max(t - REVEAL - 0.6, 0), 1.2) * 2 * math.pi)))
         over(top, hp, hx, hy)

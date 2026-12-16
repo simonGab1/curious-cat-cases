@@ -6,26 +6,75 @@
   "answer": 2,
   "why": "A bucket is too small for a whole burning room; the storm cloud rains on every flame. The leaf blower fans the fire and the ice cream just melts.",
   "art": [
-    {"id": "room", "kind": "background", "size": "2048x1824",
-     "prompt": "Interior of a cosy wooden cabin living room on fire, seen at eye level: bright orange flames climbing the back wall, the curtains and a bookshelf, glowing embers in the air, warm smoky haze. A clear empty wooden floor in the lower middle of the picture where something will be placed later. No characters, no animals, no people, no text."},
-    {"id": "puppy", "kind": "cutout", "size": "1536x1536",
-     "prompt": "A small fluffy golden puppy with big shiny teary eyes sitting on top of a small wooden crate, scared and pleading, ears down, looking toward the viewer. Full body and the whole crate in view, centred."},
-    {"id": "item1", "kind": "cutout", "size": "1536x1536",
-     "prompt": "A small metal bucket filled to the brim with clear blue water, a little splash over the rim, three-quarter view, centred."},
-    {"id": "item2", "kind": "cutout", "size": "1536x1536",
-     "prompt": "A glass jar with a metal screw lid holding a tiny dark grey storm cloud inside, rain falling from the cloud and a small yellow lightning bolt, centred."},
-    {"id": "item3", "kind": "cutout", "size": "1536x1536",
-     "prompt": "A chunky red and silver leaf blower with a small jet engine strapped to it, three-quarter view, centred, no logos."},
-    {"id": "item4", "kind": "cutout", "size": "1536x1536",
-     "prompt": "A frozen ice cream cone with two scoops, pink and mint, covered in frost and small icicles, centred."}
+    {
+      "id": "room",
+      "kind": "background",
+      "size": "2048x1824",
+      "prompt": "Interior of a cosy wooden cabin living room on fire, seen at eye level: bright orange flames climbing the back wall, the curtains and a bookshelf, glowing embers in the air, warm smoky haze. A clear empty wooden floor in the lower middle of the picture where something will be placed later. No characters, no animals, no people, no text."
+    },
+    {
+      "id": "puppy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A small fluffy golden puppy with big shiny teary eyes sitting on top of a small wooden crate, scared and pleading, ears down, looking toward the viewer. Full body and the whole crate in view, centred."
+    },
+    {
+      "id": "puppy_happy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "reference": "puppy",
+      "prompt": "The same small fluffy golden puppy from the reference image, same face, fur, colours and wooden crate, now overjoyed: big open-mouth smile, tongue out, ears up, tail wagging, sitting on the same crate. Full body and the whole crate in view, centred."
+    },
+    {
+      "id": "item1",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A small metal bucket filled to the brim with clear blue water, a little splash over the rim, three-quarter view, centred."
+    },
+    {
+      "id": "item2",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A glass jar with a metal screw lid holding a tiny dark grey storm cloud inside, rain falling from the cloud and a small yellow lightning bolt, centred."
+    },
+    {
+      "id": "item3",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A chunky red and silver leaf blower with a small jet engine strapped to it, three-quarter view, centred, no logos."
+    },
+    {
+      "id": "item4",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A frozen ice cream cone with two scoops, pink and mint, covered in frost and small icicles, centred."
+    }
   ],
   "voice": "RVdyKCVrUbml5wWND689",
   "lines": [
-    {"id": "hook", "text": "Save the puppy! The whole room is on fire!"},
-    {"id": "items", "text": "You've got ten seconds. A bucket of water... a storm in a jar... a jet leaf blower... or a frozen ice cream?"},
-    {"id": "tease", "text": "Only one can put out the whole room."},
-    {"id": "count", "text": "Three... two... one!"},
-    {"id": "reveal", "text": "It's number two! A bucket is way too small, but the storm cloud rains on every single flame."},
-    {"id": "win", "text": "You saved him! Did you get it? Tell me your number in the comments!"}
+    {
+      "id": "hook",
+      "text": "Save the puppy! The whole room is on fire!"
+    },
+    {
+      "id": "items",
+      "text": "You've got ten seconds. A bucket of water... a storm in a jar... a jet leaf blower... or a frozen ice cream?"
+    },
+    {
+      "id": "tease",
+      "text": "Only one can put out the whole room."
+    },
+    {
+      "id": "count",
+      "text": "Three... two... one!"
+    },
+    {
+      "id": "reveal",
+      "text": "It's number two! A bucket is way too small, but the storm cloud rains on every single flame."
+    },
+    {
+      "id": "win",
+      "text": "You saved him! Did you get it? Tell me your number in the comments!"
+    }
   ]
 }

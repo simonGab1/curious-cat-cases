@@ -41,7 +41,14 @@ def main(d):
         cut = a['kind'] == 'cutout'
         prompt = plan['style'] + ' ' + a['prompt'] + (CUTOUT if cut else BACKGROUND)
         print('painting', a['id'])
-        apis.seedream(prompt, path, size=a['size'], transparent=cut)
+        ref = None
+        if a.get('reference'):
+            import base64, io
+            im = Image.open(os.path.join(out, a['reference'] + '.png')).convert('RGBA')
+            bg = Image.new('RGBA', im.size, (255, 255, 255, 255)); bg.alpha_composite(im)
+            bg = bg.convert('RGB'); bg.thumbnail((1024, 1024)); b = io.BytesIO(); bg.save(b, 'JPEG', quality=88)
+            ref = 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()
+        apis.seedream(prompt, path, size=a['size'], transparent=cut, reference_url=ref)
         if cut:
             im = ensure_alpha(path)
             if not border_clear(im):
