@@ -8,3 +8,6 @@
 
 ## QA 2026-12-15 16:00 UTC: qa_failed
 - F2: 82.6 s, over the 82 s limit, after both allowed fixes. All visual items pass (fix 2 worked: Hex in the cabin, clean farmer, night sky). Needs about 1-2 s cut from the script (e.g. "Convenient." or "Asteroid or comet? Scientists still argue.") and a re-render, in a working session.
+
+## QA 2026-12-16 01:50 UTC: passed
+- Auto all pass; every visual item passes. Review copy added to the control room.

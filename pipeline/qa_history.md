@@ -50,3 +50,8 @@
 ## 2026-12-16 00:30 UTC (Claude, owner fixed the ElevenLabs key limit)
 - 008-antikythera-mechanism, 009-racetrack-playa-sailing-stones: restarted after the ElevenLabs key ran out of credits (not a QA failure).
 - 006-tunguska-event: one extra fix approved by the owner after its two QA fixes: cut "Convenient." for length (F2 82.6 s). Restarted.
+
+## 2026-12-16 01:50 UTC (QA reviewer, scheduled)
+- 008-antikythera-mechanism: **passed** (after fix 2 and the voice restart). Auto all pass (78.0 s, 62.4 MB, -16.3 dB, V2 and C5 clean). Captions now above Hex in all three Hex shots (12, 15, 28), Hex whole in the Athens museum. P1 checked cue by cue. S2 spot-check: sponge divers sheltering from a storm in 1900, wreck around 60 B.C., eclipses and an Olympic dial: matches History.com. Minor note: in shot 25 the fragments case's red table has short legs that end above the floor; it reads as standing on the vitrine behind it, so not a C9 failure, but a stand reaching the floor would be cleaner.
+- 006-tunguska-event: **passed** (after the owner-approved extra cut of "Convenient."). Auto all pass (77.2 s, 80.7 MB, -16.2 dB). All visual items still pass: Hex whole in the cabin with captions above him (18, 22, 29), farmer clean, night sky on 11. S2 spot-check: airburst about five miles up, comet or asteroid still both considered: matches Scientific American.
+- Review copies of both added to the control room. No new kind of mistake found.

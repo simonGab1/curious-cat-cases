@@ -1,6 +1,6 @@
 {
  "attempts": 1,
- "state": "qa",
+ "state": "ready",
  "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/006-tunguska-event.mp4",
  "title": "The Explosion That Left No Crater #shorts",
  "description": "In 1908 something flattened a huge stretch of Siberian forest and left no crater. Here is what scientists think happened at Tunguska.\n\nSources:\nA Cosmic Explosion Over Siberia (NASA Earth Observatory) https://earthobservatory.nasa.gov/images/154488/a-cosmic-explosion-over-siberia\nJune 30, 1908: The Tunguska Event (APS News) https://aps.org/apsnews/2018/06/tunguska-event\nWhat Happened at Tunguska? (Scientific American) https://www.scientificamerican.com/article/what-happened-at-tunguska/\n\n#mystery #shorts",
@@ -61,6 +61,85 @@
     "detail": "new cutouts are clean"
    }
   ],
-  "auto_at": "2026-12-16T01:30:01Z"
+  "auto_at": "2026-12-16T01:30:01Z",
+  "visual": [
+   {
+    "id": "S2",
+    "ok": true,
+    "detail": "spot-check: airburst about five miles up, comet or asteroid both still considered: matches Scientific American"
+   },
+   {
+    "id": "P1",
+    "ok": true,
+    "detail": "29 shots checked cue by cue; night sky on 11; standing trunks on 16"
+   },
+   {
+    "id": "P2",
+    "ok": true,
+    "detail": "captions match the voice"
+   },
+   {
+    "id": "P3",
+    "ok": true,
+    "detail": "fireball, flash, window, expedition are cutouts"
+   },
+   {
+    "id": "C2",
+    "ok": true,
+    "detail": "no layer edges"
+   },
+   {
+    "id": "C3",
+    "ok": true,
+    "detail": "no fringes"
+   },
+   {
+    "id": "C4",
+    "ok": true,
+    "detail": "ground under every landscape"
+   },
+   {
+    "id": "C5",
+    "ok": true,
+    "detail": "farmer and props clean"
+   },
+   {
+    "id": "C6",
+    "ok": true,
+    "detail": "shot 11 has no empty band"
+   },
+   {
+    "id": "C7",
+    "ok": true,
+    "detail": "Hex visible in 18, 22, 29"
+   },
+   {
+    "id": "C8",
+    "ok": true,
+    "detail": "Hex in the Siberian cabin"
+   },
+   {
+    "id": "C9",
+    "ok": true,
+    "detail": "nothing floats"
+   },
+   {
+    "id": "C10",
+    "ok": true,
+    "detail": "Hex whole, in front"
+   },
+   {
+    "id": "T1",
+    "ok": true,
+    "detail": "readable, gold keywords"
+   },
+   {
+    "id": "T2",
+    "ok": true,
+    "detail": "captions above Hex in 18, 22, 29"
+   }
+  ],
+  "passed_at": "2026-12-16T01:50:00Z",
+  "by": "qa reviewer"
  }
 }

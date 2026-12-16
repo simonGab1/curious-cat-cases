@@ -1,6 +1,6 @@
 {
  "attempts": 1,
- "state": "qa",
+ "state": "ready",
  "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/008-antikythera-mechanism.mp4",
  "title": "The 2,000-Year-Old Computer From the Sea #shorts",
  "description": "In 1901 divers raised a shoebox-sized lump from a Greek shipwreck. Inside were gears that modelled the sky. Hex opens the oldest computer we know.\n\nSources:\nScience Museum blog: Ancient Greek computing https://blog.sciencemuseum.org.uk/ancient-greek-computing/\nComputer History Museum: A Classical Wonder, the Antikythera Mechanism https://www.computerhistory.org/revolution/calculators/1/42\nLinda Hall Library: Scientist of the Day, the Antikythera Mechanism https://www.lindahall.org/about/news/scientist-of-the-day/the-antikythera-mechanism/\nHistory.com: The Antikythera mechanism, an ancient computer https://history.com/news/antikythera-mechanism-ancient-computer-secrets\n\n#mystery #shorts",
@@ -61,6 +61,85 @@
     "detail": "new cutouts are clean"
    }
   ],
-  "auto_at": "2026-12-16T01:00:29Z"
+  "auto_at": "2026-12-16T01:00:29Z",
+  "visual": [
+   {
+    "id": "S2",
+    "ok": true,
+    "detail": "spot-check: sponge divers sheltering from a storm in 1900, wreck around 60 B.C., Olympic dial and eclipse prediction match History.com"
+   },
+   {
+    "id": "P1",
+    "ok": true,
+    "detail": "28 shots checked cue by cue (diver, lump, boat in storm, curator 1902, astrolabe/clock guesses, scans, dials, Athens case)"
+   },
+   {
+    "id": "P2",
+    "ok": true,
+    "detail": "captions match the voice"
+   },
+   {
+    "id": "P3",
+    "ok": true,
+    "detail": "boat drifts as a cutout"
+   },
+   {
+    "id": "C2",
+    "ok": true,
+    "detail": "no layer edges"
+   },
+   {
+    "id": "C3",
+    "ok": true,
+    "detail": "no fringes"
+   },
+   {
+    "id": "C4",
+    "ok": true,
+    "detail": "no empty areas"
+   },
+   {
+    "id": "C5",
+    "ok": true,
+    "detail": "cutouts clean"
+   },
+   {
+    "id": "C6",
+    "ok": true,
+    "detail": "no sky-only shots"
+   },
+   {
+    "id": "C7",
+    "ok": true,
+    "detail": "Hex visible in 12, 15, 28"
+   },
+   {
+    "id": "C8",
+    "ok": true,
+    "detail": "Hex in the Athens museum"
+   },
+   {
+    "id": "C9",
+    "ok": true,
+    "detail": "nothing floats (minor: the fragments case's table in 25 reads as standing on a vitrine behind it)"
+   },
+   {
+    "id": "C10",
+    "ok": true,
+    "detail": "Hex whole, in front"
+   },
+   {
+    "id": "T1",
+    "ok": true,
+    "detail": "readable, gold keywords"
+   },
+   {
+    "id": "T2",
+    "ok": true,
+    "detail": "captions above Hex in 12, 15, 28"
+   }
+  ],
+  "passed_at": "2026-12-16T01:50:00Z",
+  "by": "qa reviewer"
  }
 }
