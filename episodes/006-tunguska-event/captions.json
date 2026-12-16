@@ -1,868 +1,861 @@
 [
  {
   "start": 0.035,
-  "end": 1.416,
+  "end": 1.149,
   "text": "In 1908",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 1.416,
-  "end": 2.02,
+  "start": 1.149,
+  "end": 1.602,
   "text": "something",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 2.02,
-  "end": 2.74,
+  "start": 1.602,
+  "end": 2.055,
   "text": "flattened",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 2.74,
-  "end": 3.773,
+  "start": 2.055,
+  "end": 2.914,
   "text": "a Siberian",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 3.773,
-  "end": 4.725,
+  "start": 2.914,
+  "end": 3.785,
   "text": "forest",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 4.725,
-  "end": 5.526,
+  "start": 3.785,
+  "end": 4.377,
   "text": "and left",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 5.526,
-  "end": 6.954,
+  "start": 4.377,
+  "end": 5.643,
   "text": "no crater",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 6.954,
-  "end": 7.326,
+  "start": 5.643,
+  "end": 6.026,
   "text": "June",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 7.326,
-  "end": 8.255,
+  "start": 6.026,
+  "end": 6.931,
   "text": "30th",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 8.255,
-  "end": 9.811,
+  "start": 6.931,
+  "end": 8.36,
   "text": "1908",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 9.811,
-  "end": 10.252,
+  "start": 8.36,
+  "end": 8.848,
   "text": "Remote",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 10.252,
-  "end": 11.006,
+  "start": 8.848,
+  "end": 9.614,
   "text": "taiga",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 11.006,
-  "end": 11.285,
+  "start": 9.614,
+  "end": 9.846,
   "text": "near",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 11.285,
-  "end": 12.4,
+  "start": 9.846,
+  "end": 10.891,
   "text": "the Podkamennaya",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 12.4,
-  "end": 13.178,
+  "start": 10.891,
+  "end": 11.565,
   "text": "Tunguska",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 13.178,
-  "end": 14.048,
+  "start": 11.565,
+  "end": 12.215,
   "text": "River",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 14.048,
-  "end": 14.767,
+  "start": 12.215,
+  "end": 12.749,
   "text": "A light",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 14.767,
-  "end": 15.22,
+  "start": 12.749,
+  "end": 13.19,
   "text": "streaks",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 15.22,
-  "end": 15.603,
+  "start": 13.19,
+  "end": 13.527,
   "text": "across",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 15.603,
-  "end": 16.439,
+  "start": 13.527,
+  "end": 14.421,
   "text": "the sky",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 16.439,
-  "end": 17.368,
+  "start": 14.421,
+  "end": 15.373,
   "text": "A flash",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 17.368,
-  "end": 18.355,
+  "start": 15.373,
+  "end": 16.65,
   "text": "A blast",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 18.355,
-  "end": 19.156,
+  "start": 16.65,
+  "end": 17.207,
   "text": "A farmer",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 19.156,
-  "end": 19.55,
+  "start": 17.207,
+  "end": 17.486,
   "text": "about",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 19.55,
-  "end": 19.933,
+  "start": 17.486,
+  "end": 17.799,
   "text": "forty",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 19.933,
-  "end": 20.27,
+  "start": 17.799,
+  "end": 18.066,
   "text": "miles",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 20.27,
-  "end": 20.607,
+  "start": 18.066,
+  "end": 18.426,
   "text": "away",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 20.607,
-  "end": 21.094,
+  "start": 18.426,
+  "end": 18.903,
   "text": "was eating",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 21.094,
-  "end": 22.116,
+  "start": 18.903,
+  "end": 19.623,
   "text": "breakfast",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 22.116,
-  "end": 22.767,
+  "start": 19.623,
+  "end": 20.273,
   "text": "He reported",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 22.767,
-  "end": 23.254,
+  "start": 20.273,
+  "end": 20.714,
   "text": "a wave",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 23.254,
-  "end": 23.939,
+  "start": 20.714,
+  "end": 21.387,
   "text": "of heat",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 23.939,
-  "end": 24.485,
+  "start": 21.387,
+  "end": 21.84,
   "text": "and being",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 24.485,
-  "end": 25.042,
+  "start": 21.84,
+  "end": 22.281,
   "text": "thrown",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 25.042,
-  "end": 25.263,
+  "start": 22.281,
+  "end": 22.467,
   "text": "from",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 25.263,
-  "end": 26.377,
+  "start": 22.467,
+  "end": 23.5,
   "text": "his chair",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 26.377,
-  "end": 27.039,
+  "start": 23.5,
+  "end": 24.116,
   "text": "Windows",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 27.039,
-  "end": 27.41,
+  "start": 24.116,
+  "end": 24.441,
   "text": "broke",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 27.41,
-  "end": 27.921,
+  "start": 24.441,
+  "end": 24.882,
   "text": "hundreds",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 27.921,
-  "end": 28.432,
+  "start": 24.882,
+  "end": 25.346,
   "text": "of miles",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 28.432,
-  "end": 29.361,
+  "start": 25.346,
+  "end": 26.054,
   "text": "away",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 29.361,
-  "end": 30.406,
+  "start": 26.054,
+  "end": 27.041,
   "text": "For days",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 30.406,
-  "end": 30.696,
+  "start": 27.041,
+  "end": 27.332,
   "text": "night",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 30.696,
-  "end": 31.242,
+  "start": 27.332,
+  "end": 27.842,
   "text": "skies",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 31.242,
-  "end": 31.846,
+  "start": 27.842,
+  "end": 28.307,
   "text": "glowed",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 31.846,
-  "end": 32.124,
+  "start": 28.307,
+  "end": 28.551,
   "text": "over",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 32.124,
-  "end": 32.612,
+  "start": 28.551,
+  "end": 28.992,
   "text": "Asia",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 32.612,
-  "end": 33.785,
+  "start": 28.992,
+  "end": 30.06,
   "text": "and Europe",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 33.785,
-  "end": 34.272,
+  "start": 30.06,
+  "end": 30.513,
   "text": "Nobody",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 34.272,
-  "end": 34.632,
+  "start": 30.513,
+  "end": 30.884,
   "text": "reached",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 34.632,
-  "end": 35.108,
+  "start": 30.884,
+  "end": 31.627,
   "text": "the site",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 35.108,
-  "end": 35.422,
+  "start": 31.627,
+  "end": 31.964,
   "text": "until",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 35.422,
-  "end": 36.943,
+  "start": 31.964,
+  "end": 33.508,
   "text": "1927",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 36.943,
-  "end": 37.245,
+  "start": 33.508,
+  "end": 33.775,
   "text": "when",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 37.245,
-  "end": 37.755,
+  "start": 33.775,
+  "end": 34.228,
   "text": "Leonid",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 37.755,
-  "end": 38.289,
+  "start": 34.228,
+  "end": 34.738,
   "text": "Kulik's",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 38.289,
-  "end": 38.951,
+  "start": 34.738,
+  "end": 35.482,
   "text": "expedition",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 38.951,
-  "end": 39.334,
+  "start": 35.482,
+  "end": 35.841,
   "text": "pushed",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 39.334,
-  "end": 39.822,
+  "start": 35.841,
+  "end": 36.434,
   "text": "in",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 39.822,
-  "end": 40.414,
+  "start": 36.434,
+  "end": 37.107,
   "text": "Trees",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 40.414,
-  "end": 41.262,
+  "start": 37.107,
+  "end": 37.815,
   "text": "lay flat",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 41.262,
-  "end": 41.749,
+  "start": 37.815,
+  "end": 38.21,
   "text": "across",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 41.749,
-  "end": 42.365,
+  "start": 38.21,
+  "end": 38.779,
   "text": "hundreds",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 42.365,
-  "end": 42.922,
+  "start": 38.779,
+  "end": 39.266,
   "text": "of square",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 42.922,
-  "end": 43.7,
+  "start": 39.266,
+  "end": 40.033,
   "text": "kilometres",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 43.7,
-  "end": 44.687,
+  "start": 40.033,
+  "end": 40.88,
   "text": "all pointing",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 44.687,
-  "end": 45.046,
+  "start": 40.88,
+  "end": 41.333,
   "text": "away",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 45.046,
-  "end": 45.244,
+  "start": 41.333,
+  "end": 41.53,
   "text": "from",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 45.244,
-  "end": 46.335,
+  "start": 41.53,
+  "end": 42.61,
   "text": "the centre",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 46.335,
-  "end": 46.684,
+  "start": 42.61,
+  "end": 42.924,
   "text": "At the",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 46.684,
-  "end": 47.415,
+  "start": 42.924,
+  "end": 43.435,
   "text": "centre",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 47.415,
-  "end": 48.17,
+  "start": 43.435,
+  "end": 44.027,
   "text": "trunks",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 48.17,
-  "end": 48.541,
+  "start": 44.027,
+  "end": 44.41,
   "text": "still",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 48.541,
-  "end": 49.424,
+  "start": 44.41,
+  "end": 45.083,
   "text": "stood",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 49.424,
-  "end": 50.608,
+  "start": 45.083,
+  "end": 46.012,
   "text": "No crater",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 50.608,
-  "end": 51.212,
+  "start": 46.012,
+  "end": 46.546,
   "text": "No big",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 51.212,
-  "end": 51.583,
+  "start": 46.546,
+  "end": 46.906,
   "text": "chunk",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 51.583,
-  "end": 52.64,
+  "start": 46.906,
+  "end": 47.812,
   "text": "of rock",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 52.64,
-  "end": 53.313,
+  "start": 47.812,
+  "end": 48.508,
   "text": "So people",
   "y": 0.486,
   "gold": false
  },
  {
-  "start": 53.313,
-  "end": 53.998,
+  "start": 48.508,
+  "end": 49.065,
   "text": "proposed",
   "y": 0.486,
   "gold": false
  },
  {
-  "start": 53.998,
-  "end": 54.95,
+  "start": 49.065,
+  "end": 49.866,
   "text": "theories",
   "y": 0.486,
   "gold": false
  },
  {
-  "start": 54.95,
-  "end": 56.019,
+  "start": 49.866,
+  "end": 50.946,
   "text": "Antimatter",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 56.019,
-  "end": 56.471,
+  "start": 50.946,
+  "end": 51.492,
   "text": "A black",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 56.471,
-  "end": 57.238,
+  "start": 51.492,
+  "end": 52.084,
   "text": "hole",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 57.238,
-  "end": 57.946,
+  "start": 52.084,
+  "end": 52.862,
   "text": "A crashed",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 57.946,
-  "end": 58.503,
+  "start": 52.862,
+  "end": 53.361,
   "text": "alien",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 58.503,
-  "end": 59.583,
+  "start": 53.361,
+  "end": 54.661,
   "text": "spacecraft",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 59.583,
-  "end": 60.372,
+  "start": 54.661,
+  "end": 55.555,
   "text": "Wait",
   "y": 0.486,
   "gold": false
  },
  {
-  "start": 60.372,
-  "end": 60.988,
+  "start": 55.555,
+  "end": 56.136,
   "text": "The leading",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 60.988,
-  "end": 61.696,
+  "start": 56.136,
+  "end": 56.856,
   "text": "explanation",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 61.696,
-  "end": 62.636,
+  "start": 56.856,
+  "end": 57.634,
   "text": "is simpler",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 62.636,
-  "end": 63.391,
+  "start": 57.634,
+  "end": 58.214,
   "text": "A space",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 63.391,
-  "end": 64.006,
+  "start": 58.214,
+  "end": 58.737,
   "text": "rock",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 64.006,
-  "end": 64.355,
+  "start": 58.737,
+  "end": 59.038,
   "text": "maybe",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 64.355,
-  "end": 64.889,
+  "start": 59.038,
+  "end": 59.422,
   "text": "fifty",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 64.889,
-  "end": 65.179,
+  "start": 59.422,
+  "end": 59.654,
   "text": "to a",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 65.179,
-  "end": 65.539,
+  "start": 59.654,
+  "end": 59.932,
   "text": "hundred",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 65.539,
-  "end": 65.875,
+  "start": 59.932,
+  "end": 60.257,
   "text": "metres",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 65.875,
-  "end": 66.514,
+  "start": 60.257,
+  "end": 60.629,
   "text": "wide",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 66.514,
-  "end": 67.257,
+  "start": 60.629,
+  "end": 61.302,
   "text": "exploded",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 67.257,
-  "end": 67.675,
+  "start": 61.302,
+  "end": 61.72,
   "text": "several",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 67.675,
-  "end": 68.058,
+  "start": 61.72,
+  "end": 62.092,
   "text": "miles",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 68.058,
-  "end": 68.592,
+  "start": 62.092,
+  "end": 62.8,
   "text": "up",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 68.592,
-  "end": 69.138,
+  "start": 62.8,
+  "end": 63.381,
   "text": "It mostly",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 69.138,
-  "end": 70.392,
+  "start": 63.381,
+  "end": 64.6,
   "text": "vaporized",
   "y": 0.775,
   "gold": true
  },
  {
-  "start": 70.392,
-  "end": 70.844,
+  "start": 64.6,
+  "end": 65.076,
   "text": "The shock",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 70.844,
-  "end": 71.123,
+  "start": 65.076,
+  "end": 65.424,
   "text": "wave",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 71.123,
-  "end": 71.402,
+  "start": 65.424,
+  "end": 65.738,
   "text": "did the",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 71.402,
-  "end": 71.971,
+  "start": 65.738,
+  "end": 66.493,
   "text": "rest",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 71.971,
-  "end": 72.516,
+  "start": 66.493,
+  "end": 67.224,
   "text": "Asteroid",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 72.516,
-  "end": 73.364,
+  "start": 67.224,
+  "end": 68.35,
   "text": "or comet?",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 73.364,
-  "end": 74.107,
+  "start": 68.35,
+  "end": 69.384,
   "text": "Scientists",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 74.107,
-  "end": 74.49,
+  "start": 69.384,
+  "end": 69.778,
   "text": "still",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 74.49,
-  "end": 75.279,
+  "start": 69.778,
+  "end": 70.649,
   "text": "argue",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 75.279,
-  "end": 76.197,
+  "start": 70.649,
+  "end": 71.764,
   "text": "A forest-sized",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 76.197,
-  "end": 76.591,
+  "start": 71.764,
+  "end": 72.135,
   "text": "crime",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 76.591,
-  "end": 77.125,
+  "start": 72.135,
+  "end": 72.739,
   "text": "scene",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 77.125,
-  "end": 77.439,
+  "start": 72.739,
+  "end": 73.052,
   "text": "and the",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 77.439,
-  "end": 77.961,
+  "start": 73.052,
+  "end": 73.563,
   "text": "suspect",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 77.961,
-  "end": 78.925,
+  "start": 73.563,
+  "end": 74.747,
   "text": "evaporated",
   "y": 0.775,
   "gold": false
  },
  {
-  "start": 78.925,
-  "end": 79.807,
-  "text": "Convenient",
-  "y": 0.775,
-  "gold": false
- },
- {
-  "start": 79.807,
-  "end": 80.156,
+  "start": 74.747,
+  "end": 75.084,
   "text": "Case",
   "y": 0.486,
   "gold": false
  },
  {
-  "start": 80.156,
-  "end": 80.968,
+  "start": 75.084,
+  "end": 75.815,
   "text": "closed",
   "y": 0.486,
   "gold": false
  },
  {
-  "start": 80.968,
-  "end": 82.402,
+  "start": 75.815,
+  "end": 77.005,
   "text": "Hex out",
   "y": 0.486,
   "gold": false
