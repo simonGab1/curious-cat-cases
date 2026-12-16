@@ -1,26 +1,39 @@
 name: tsr-assets
-# Ten Second Rescue: paint art (Seedream) and record lines (ElevenLabs) for one episode folder.
+# Ten Second Rescue: paint art (Seedream), record lines (ElevenLabs), render the Short,
+# and commit everything back to the ten-second-rescue branch (art and audio are reused on re-runs).
 on:
   workflow_dispatch:
     inputs:
       dir: { description: 'Episode folder', default: 'channels/ten-second-rescue/test001' }
   push:
     branches: ['ten-second-rescue']
-    paths: ['channels/ten-second-rescue/**', '.github/workflows/tsr-assets.yml']
+    paths: ['channels/ten-second-rescue/**/plan.json', 'channels/ten-second-rescue/*.py', '.github/workflows/tsr-assets.yml']
+concurrency: { group: tsr-assets, cancel-in-progress: false }
+permissions: { contents: write }
 jobs:
   assets:
+    if: "!contains(github.event.head_commit.message, '[tsr-bot]')"
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
+    env:
+      DIR: ${{ inputs.dir || 'channels/ten-second-rescue/test001' }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: ten-second-rescue }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: pip install numpy pillow "rembg[cpu]"
-      - run: python channels/ten-second-rescue/make_assets.py "${{ inputs.dir || 'channels/ten-second-rescue/test001' }}"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 > /dev/null
+      - run: pip install numpy pillow opencv-python-headless cairocffi "rembg[cpu]"
+      - run: python channels/ten-second-rescue/make_assets.py "$DIR"
         env:
           ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           MAX_IMAGES_PER_RUN: '9'
-      - uses: actions/upload-artifact@v4
+      - run: python channels/ten-second-rescue/render.py "$DIR" "$DIR/video.mp4"
+      - name: Commit art, audio and video
         if: always()
-        with: { name: tsr-assets, path: "${{ inputs.dir || 'channels/ten-second-rescue/test001' }}/out/" }
+        run: |
+          git config user.name "tsr-bot"; git config user.email "tsr-bot@users.noreply.github.com"
+          git add "$DIR/out" "$DIR"/video.mp4* || true
+          git commit -m "[tsr-bot] assets and render for $DIR" || exit 0
+          git pull --rebase -q origin ten-second-rescue && git push origin HEAD:ten-second-rescue
