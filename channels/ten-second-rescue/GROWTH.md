@@ -66,6 +66,16 @@ Analytics lag 1-2 days; the cache refreshes about daily on the current plan. Say
    `00b0302a-4c8e-4368-8e91-1d81e22bbb25`, collection `ideas`, same fields as the existing cards, `status: "new"`,
    `source: "growth"`, next free `n`). Never change or delete existing cards or the owner's decisions.
 
+## Before any video is made (owner's rule, 2026-12-19)
+
+No episode goes to production without your review first. Before a batch is made, read each episode's
+`plan.json` (scenario, items, answer, hook and other lines, title, description, art style) and check it against
+`insights/latest.json`, the playbook above and `## What we have learned`. For each plan write a short review into
+`insights/reviews/<episode id>.md`: what follows the current recommendations, what doesn't, and the changes you want
+(hook wording, title, items, length, posting order). The person making the videos applies the changes or notes why
+not, records them in the plan's `applied_insights`, and only then queues the batch. A batch with no reviews is not
+ready.
+
 ## insights/latest.json
 
 ```json
