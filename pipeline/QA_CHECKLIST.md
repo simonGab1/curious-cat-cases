@@ -32,6 +32,7 @@ A video goes to "Waiting for your review" only when every item passes.
 | T2 | Captions lift above Hex in every Hex shot, including scenes with no seat where he stands on the ground | auto (`plan_edit` lifts captions over a standing Hex too) + visual | Ep 007: "Theories?", "Wait", "Hex out" over Hex's eyes in the seatless study; ep 008 again in the seatless museum |
 | T3 | Thumbnail: a 1080x1920 image whose title sits in the centre square (y 420-1500), which no platform crops; Hex and the subject inside the 3:4 profile-grid band (y 240-1680) | auto (`thumbnail.check`) + visual | Owner, 2026-12-19: one thumbnail for YouTube, TikTok and Instagram |
 | T4 | Thumbnail picture: the subject is clearly visible (not hidden behind Hex or the title), and the text teases without giving the answer | visual | Owner, 2026-12-19 |
+| U1 | The YouTube thumbnail is set after YouTube has processed the upload, not seconds after it (it is silently ignored then) | auto (control room waits 4 minutes, and catches up when the page next opens) | Ep 006, 2026-12-19: set twice right after upload, reported as done, not shown |
 | A1 | Sound present at a normal level, Hex's voice clear | auto | Format rule |
 | V1 | No black flashes or blank frames | auto | Safety net |
 | F1 | 1080x1920, under 95 MB | auto | Upload limits |
