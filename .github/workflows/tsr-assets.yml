@@ -29,7 +29,9 @@ jobs:
           ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           MAX_IMAGES_PER_RUN: '14'
-      - run: if [ -f "$DIR/out/room.png" ]; then python channels/ten-second-rescue/render.py "$DIR" "$DIR/video.mp4"; else echo "no scene: cast only"; fi
+      - name: Render (only for episodes with a scene)
+        run: |
+          if [ -f "$DIR/out/room.png" ]; then python channels/ten-second-rescue/render.py "$DIR" "$DIR/video.mp4"; else echo "No scene, cast only"; fi
       - name: Commit art, audio and video
         if: always()
         run: |
