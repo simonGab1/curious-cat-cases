@@ -1,26 +1,34 @@
 {
-  "generated_at": "2026-12-19T06:20:00Z",
+  "generated_at": "2026-12-19T10:35:00Z",
   "episodes_considered": 0,
-  "data_note": "Four public Shorts with 0, 1, 7 and 9 lifetime views (17 channel views, 0 subscribers); none has 100 views, YouTube returns no retention curves or comments, and the newest (003) has no per-video analytics rows yet.",
-  "summary": "Still not enough data for writer or editor advice: the best Short (004, The Bloop) has 9 views and 6 engaged views, so its 64% average view percentage is noise. The good news is that the Shorts feed has started serving the channel (8 of 10 attributed views), which it had not done by Dec 15.",
+  "data_note": "Five public Shorts with 1, 8, 9 and 11 lifetime views (plus 001 now private with 0); none is near 100 views, YouTube returns no retention curves or comments, and Windsor's per-video analytics are a cached copy about 4 hours old that does not yet include 003 or the new upload 007.",
+  "summary": "Still not enough data for writer or editor advice: no Short has more than 11 views, so watch-time percentages are noise. Since this morning three new episodes (005, 006, 007) were uploaded together at 06:20 UTC, 007 'The Book Nobody Can Read' went public straight away and already has 8 views, and 001 is now private.",
   "writer": [],
   "editor": [],
   "owner": [
     {
-      "rec": "Record the YouTube ids for the two newer public Shorts so later runs and the control room can match them: 003 'The Day It Rained Meat' is k9hju0ReQIk (public 2026-12-17 17:00 UTC) and 004 'The Sound From the Bottom of the World' is Qe19etY3Cec (now public, 2026-12-15 17:00 UTC). Both status.json files still say state 'ready' with no youtube_id. (Last run's worry about 004 being stuck private is resolved.)",
-      "evidence": "Windsor video list (last 30 days): k9hju0ReQIk public, 7 views, 80 s; Qe19etY3Cec public, 9 views, 64 s. Repo episodes/003-kentucky-meat-shower and 004-the-bloop status.json: state 'ready', youtube_id null.",
-      "confidence": "low"
+      "rec": "Check the publishing schedule: 005, 006 and 007 were all uploaded within one minute at 06:20 UTC today. 007 went public immediately (about 1:20 a.m. ET, not the 12:00 ET slot), while 005 and 006 are private. If 005 and 006 are meant to be scheduled for 12:00 ET on later days, that's fine; if they were meant to go out one per day from a queue, the uploader may have pushed the whole backlog at once.",
+      "evidence": "Windsor video list: S7rPO7Fci7U (007) public, published 2026-12-19 06:20:57 UTC, 8 views; hopV0QDaNb0 (005) private, 06:20:53 UTC; 5WJwNciMHgE (006) private, 06:20:06 UTC. CLAUDE.md: one episode a day at 12:00 ET.",
+      "confidence": "medium"
     },
     {
-      "rec": "Episode 001 'The Ship Nobody Could See' is the only Short without ' #shorts' in its title and the only one not posted at 12:00 ET, and it has 0 views after about 5 days, while the two Shorts posted at 12:00 ET with ' #shorts' got 7 and 9 views mostly from the Shorts feed. Two videos are far too few to call this a cause, but adding ' #shorts' to 001's title in YouTube Studio is cheap if you want to test it.",
-      "evidence": "Traffic sources (30 days): SHORTS 8, YT_CHANNEL 2, other 0. xq89iErt5Uk published 2026-12-14 00:00 UTC, 0 views; Qe19etY3Cec (004) 9 views, k9hju0ReQIk (003) 7 views, 8HUeigp27_k (002, has #shorts but posted 15:48 UTC before the 12:00 ET schedule) 1 view.",
+      "rec": "Record the YouTube ids in the repo: 003 k9hju0ReQIk, 004 Qe19etY3Cec, 005 hopV0QDaNb0, 006 5WJwNciMHgE, 007 S7rPO7Fci7U. All five status.json files still say state 'ready' with no youtube_id, so the pipeline may not know they are on YouTube.",
+      "evidence": "episodes/003..007 status.json: state 'ready', youtube_id null; Windsor video list matches by exact title.",
+      "confidence": "medium"
+    },
+    {
+      "rec": "001 'The Ship Nobody Could See' (xq89iErt5Uk) is now private on YouTube, though the repo still marks it 'posted'. If you made it private on purpose (it never got a view), nothing to do; otherwise check it. Its YouTube title also still lacks ' #shorts', unlike the repo's title.",
+      "evidence": "Windsor video list: xq89iErt5Uk privacy 'private', 0 views (was public in the 06:20 UTC run). Repo status.json: state 'posted', title 'The Ship Nobody Could See #shorts'.",
       "confidence": "low"
     }
   ],
   "per_episode": [
-    {"id": "004-the-bloop", "youtube_id": "Qe19etY3Cec", "views": 9, "engaged_views": 6, "avg_pct": 64, "drop_off": "no retention curve returned (too few views); average view 40 s of 64 s, 2 likes, published 2026-12-15 17:00 UTC"},
-    {"id": "003-kentucky-meat-shower", "youtube_id": "k9hju0ReQIk", "views": 7, "engaged_views": null, "avg_pct": null, "drop_off": "no analytics rows yet (published 2026-12-17 17:00 UTC, ~37 h ago, 80 s)"},
-    {"id": "002-the-bell-under-the-lake", "youtube_id": "8HUeigp27_k", "views": 1, "engaged_views": 1, "avg_pct": 8.06, "drop_off": "single view left within the first ~6 s; one view says nothing (published 2026-12-13 15:48 UTC, 74 s)"},
-    {"id": "001-ship-nobody-could-see", "youtube_id": "xq89iErt5Uk", "views": 0, "engaged_views": 0, "avg_pct": null, "drop_off": "no views (published 2026-12-14 00:00 UTC, 77 s)"}
+    {"id": "007-voynich-manuscript", "youtube_id": "S7rPO7Fci7U", "views": 8, "engaged_views": null, "avg_pct": null, "drop_off": "no analytics rows yet (public since 2026-12-19 06:20 UTC, ~4 h, 79 s); 8 views is the fastest start so far but means nothing yet"},
+    {"id": "003-kentucky-meat-shower", "youtube_id": "k9hju0ReQIk", "views": 11, "engaged_views": null, "avg_pct": null, "drop_off": "no analytics rows yet (published 2026-12-17 17:00 UTC, ~42 h, 80 s); views up from 7 this morning"},
+    {"id": "004-the-bloop", "youtube_id": "Qe19etY3Cec", "views": 9, "engaged_views": 6, "avg_pct": 64, "drop_off": "no retention curve (too few views); average view 40 s of 64 s, 2 likes, published 2026-12-15 17:00 UTC"},
+    {"id": "002-the-bell-under-the-lake", "youtube_id": "8HUeigp27_k", "views": 1, "engaged_views": 1, "avg_pct": 8.06, "drop_off": "single view left within ~6 s; says nothing (published 2026-12-13 15:48 UTC, 74 s)"},
+    {"id": "001-ship-nobody-could-see", "youtube_id": "xq89iErt5Uk", "views": 0, "engaged_views": 0, "avg_pct": null, "drop_off": "no views; now private on YouTube (published 2026-12-14 00:00 UTC, 77 s)"},
+    {"id": "005-dancing-plague-1518", "youtube_id": "hopV0QDaNb0", "views": 0, "engaged_views": null, "avg_pct": null, "drop_off": "private (uploaded 2026-12-19 06:20 UTC, 79 s)"},
+    {"id": "006-tunguska-event", "youtube_id": "5WJwNciMHgE", "views": 0, "engaged_views": null, "avg_pct": null, "drop_off": "private (uploaded 2026-12-19 06:20 UTC, 78 s)"}
   ]
 }

@@ -21,3 +21,9 @@ One short dated entry per daily run: what was recommended and why, and whether e
 - Episodes with enough data: 0 (none near 100 views). No writer or editor recommendations; no earlier advice to evaluate.
 - Owner (low): record youtube_ids for 003 (k9hju0ReQIk) and 004 (Qe19etY3Cec), both still 'ready' in repo; 004 private issue resolved (now public).
 - Owner (low): 001 lacks ' #shorts' and has 0 views after ~5 days vs 7-9 for the 12:00 ET #shorts posts; optional cheap test, not a pattern.
+
+## 2026-12-19 (second run, 10:35 UTC)
+- Data: 5 public Shorts: 003 Meat Shower 11 views (up from 7), 004 Bloop 9 / 6 engaged / 64%, 007 Voynich 8 (public since 06:20 UTC today), 002 1. 001 now private, 0 views. 005 and 006 uploaded 06:20 UTC, private. Channel 17 views (cached), 0 subs. Analytics cache ~4 h old; no retention curves, no comments.
+- Episodes with enough data: 0. No writer or editor recommendations; no earlier advice to evaluate.
+- Owner (medium): 005/006/007 uploaded together at 06:20 UTC and 007 went public off-slot (not 12:00 ET); check the schedule/queue.
+- Owner (medium): record youtube_ids for 003-007 (all still 'ready'). Owner (low): 001 turned private; confirm intended. Earlier '#shorts on 001' test is moot while it's private.
