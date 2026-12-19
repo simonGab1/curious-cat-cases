@@ -43,7 +43,7 @@
       "id": "item3",
       "kind": "cutout",
       "size": "1536x1536",
-      "prompt": "A tall glass of clear water. Single object, centred."
+      "prompt": "A tall plain clear drinking glass full of water. Just an ordinary object: no face, no eyes, no mouth, no cartoon features. Single object, centred."
     },
     {
       "id": "item4",
@@ -60,7 +60,7 @@
     },
     {
       "id": "items",
-      "text": "Ten seconds! Sticky tape... a sponge... a glass of water... or a towel?"
+      "text": "Sticky tape... a sponge... a glass of water... or a towel?"
     },
     {
       "id": "tease",
