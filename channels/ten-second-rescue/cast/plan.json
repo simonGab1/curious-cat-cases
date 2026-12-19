@@ -1,0 +1,71 @@
+{
+  "id": "cast-batch-1",
+  "style": "",
+  "art": [
+    {
+      "id": "astro-cat",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "style": "Low-poly 3D render: faceted geometric shapes, flat-shaded facets, bright saturated colours, soft studio light.",
+      "prompt": "A small orange tabby cat in a white astronaut spacesuit with a round glass helmet, floating, paws reaching out, scared wide eyes. Full body, centred."
+    },
+    {
+      "id": "snowman-coat",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "style": "Claymation style: handmade plasticine figure, soft matte clay texture with faint fingerprints, warm studio light.",
+      "prompt": "A cheerful snowman with a carrot nose, coal eyes and a red scarf, looking worried as drops of water drip from him. Full body, centred."
+    },
+    {
+      "id": "fox-desert",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "style": "Detailed pixel art sprite: crisp square pixels, bold limited palette, clean dark outline, no anti-aliasing blur.",
+      "prompt": "A small fennec fox with huge ears, sitting, tired and worried, tongue out from thirst. Full body, centred."
+    },
+    {
+      "id": "bunny-tornado",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "style": "Layered paper cutout craft style: cut coloured paper pieces with slightly rough edges and soft paper shadows between layers.",
+      "prompt": "A small grey bunny standing on its back legs, ears flattened, scared, looking up. Full body, centred."
+    },
+    {
+      "id": "goldfish-bowl",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "style": "Felt plush toy style: stitched felt fabric pieces, visible stitching, soft fuzzy texture, button-like eyes with highlights.",
+      "prompt": "A round orange goldfish with big fins, gasping with an open mouth and worried eyes. Full body, centred."
+    },
+    {
+      "id": "panda-quicksand",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "style": "Storybook watercolour illustration: soft transparent washes, delicate ink outlines, gentle paper texture.",
+      "prompt": "A small panda cub standing, arms up, worried face, looking toward the viewer for help. Full body, centred."
+    },
+    {
+      "id": "kitten-waterfall",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "style": "Built from glossy plastic toy building bricks with round studs, chunky blocky shapes, no brand logos.",
+      "prompt": "A small white kitten with grey patches, crouched, scared, claws gripping. Full body, centred."
+    },
+    {
+      "id": "dragon-cold",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "style": "Designer vinyl toy style: smooth matte plastic, chunky rounded proportions, big glossy eyes, soft studio light.",
+      "prompt": "A small chubby green baby dragon with tiny wings, shivering, hugging itself, a little frost on its snout. Full body, centred."
+    },
+    {
+      "id": "cat-tree",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "style": "Colourful chalk drawing style: bold chalky strokes and smudged pastel shading, hand-drawn look.",
+      "prompt": "A fluffy black cat with yellow eyes clinging on with its claws, scared, fur puffed up. Full body, centred."
+    }
+  ],
+  "voice": "RVdyKCVrUbml5wWND689",
+  "lines": []
+}

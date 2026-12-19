@@ -39,7 +39,7 @@ def main(d):
         path = os.path.join(out, a['id'] + '.png')
         if os.path.exists(path): continue
         cut = a['kind'] == 'cutout'
-        prompt = plan['style'] + ' ' + a['prompt'] + (CUTOUT if cut else BACKGROUND)
+        prompt = (a.get('style') or plan['style']) + ' ' + a['prompt'] + (CUTOUT if cut else BACKGROUND)
         print('painting', a['id'])
         ref = None
         if a.get('reference'):

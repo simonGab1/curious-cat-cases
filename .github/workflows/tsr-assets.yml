@@ -7,7 +7,7 @@ on:
       dir: { description: 'Episode folder', default: 'channels/ten-second-rescue/test001' }
   push:
     branches: ['ten-second-rescue']
-    paths: ['channels/ten-second-rescue/**/plan.json', 'channels/ten-second-rescue/*.py', '.github/workflows/tsr-assets.yml']
+    paths: ['.github/workflows/tsr-assets.yml']
 concurrency: { group: tsr-assets, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:
@@ -28,8 +28,8 @@ jobs:
         env:
           ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-          MAX_IMAGES_PER_RUN: '9'
-      - run: python channels/ten-second-rescue/render.py "$DIR" "$DIR/video.mp4"
+          MAX_IMAGES_PER_RUN: '14'
+      - run: if [ -f "$DIR/out/room.png" ]; then python channels/ten-second-rescue/render.py "$DIR" "$DIR/video.mp4"; else echo "no scene: cast only"; fi
       - name: Commit art, audio and video
         if: always()
         run: |
