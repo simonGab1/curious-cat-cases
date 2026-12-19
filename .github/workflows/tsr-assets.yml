@@ -7,7 +7,7 @@ on:
       dir: { description: 'Episode folder', default: 'channels/ten-second-rescue/test001' }
   push:
     branches: ['ten-second-rescue']
-    paths: ['.github/workflows/tsr-assets.yml']
+    paths: ['channels/ten-second-rescue/queue.txt']
 concurrency: { group: tsr-assets, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:
@@ -15,11 +15,11 @@ jobs:
     if: "!contains(github.event.head_commit.message, '[tsr-bot]')"
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    env:
-      DIR: ${{ inputs.dir || 'channels/ten-second-rescue/test001' }}
     steps:
       - uses: actions/checkout@v4
         with: { ref: ten-second-rescue }
+      - name: Pick the folder (dispatch input, else channels/ten-second-rescue/queue.txt)
+        run: echo "DIR=${{ inputs.dir }}" >> $GITHUB_ENV; [ -n "${{ inputs.dir }}" ] || echo "DIR=$(head -1 channels/ten-second-rescue/queue.txt)" >> $GITHUB_ENV
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 > /dev/null
