@@ -1,25 +1,26 @@
 {
-  "generated_at": "2026-12-15T10:30:00Z",
+  "generated_at": "2026-12-19T06:20:00Z",
   "episodes_considered": 0,
-  "data_note": "Two public Shorts (1 and 0 lifetime views) plus one private upload; YouTube Analytics returned no per-video rows, retention, traffic sources or comments for the last 30 days, so no episode has enough data.",
-  "summary": "Not enough data yet: the channel still shows 2 public videos, 1 total view and 0 subscribers, unchanged since yesterday, and analytics have no rows. No writer or editor recommendations until at least 5 episodes are 48+ hours old with 100+ views each.",
+  "data_note": "Four public Shorts with 0, 1, 7 and 9 lifetime views (17 channel views, 0 subscribers); none has 100 views, YouTube returns no retention curves or comments, and the newest (003) has no per-video analytics rows yet.",
+  "summary": "Still not enough data for writer or editor advice: the best Short (004, The Bloop) has 9 views and 6 engaged views, so its 64% average view percentage is noise. The good news is that the Shorts feed has started serving the channel (8 of 10 attributed views), which it had not done by Dec 15.",
   "writer": [],
   "editor": [],
   "owner": [
     {
-      "rec": "Check episode 004 'The Sound From the Bottom of the World': it is on YouTube as Qe19etY3Cec but private (shown as published 2026-12-14 23:59:59 UTC), while episodes/004-the-bloop/status.json says state 'ready' with no youtube_id. If it was meant to go public on Dec 14 or 15, the scheduled publish may not have happened; recording the id would also let later runs match it.",
-      "evidence": "Windsor video list (last 30 days): Qe19etY3Cec, privacy_status 'private', 0 views, 64 s. Repo status.json for 004: state 'ready', youtube_id null.",
+      "rec": "Record the YouTube ids for the two newer public Shorts so later runs and the control room can match them: 003 'The Day It Rained Meat' is k9hju0ReQIk (public 2026-12-17 17:00 UTC) and 004 'The Sound From the Bottom of the World' is Qe19etY3Cec (now public, 2026-12-15 17:00 UTC). Both status.json files still say state 'ready' with no youtube_id. (Last run's worry about 004 being stuck private is resolved.)",
+      "evidence": "Windsor video list (last 30 days): k9hju0ReQIk public, 7 views, 80 s; Qe19etY3Cec public, 9 views, 64 s. Repo episodes/003-kentucky-meat-shower and 004-the-bloop status.json: state 'ready', youtube_id null.",
       "confidence": "low"
     },
     {
-      "rec": "Views have not moved in 24 hours (channel total 1 view across 2 public Shorts). Worth checking in YouTube Studio that both Shorts are eligible for the Shorts feed (vertical, under 3 min, not age-restricted or limited) before reading anything into content.",
-      "evidence": "Channel stats: view_count 1, subscriber_count 0, video_count 2, same as the 2026-12-14 run; 002 published 2026-12-13 15:48 UTC (~43 h ago) has 1 view, 001 published 2026-12-14 00:00 UTC (~34 h ago) has 0. Traffic-source report is empty.",
+      "rec": "Episode 001 'The Ship Nobody Could See' is the only Short without ' #shorts' in its title and the only one not posted at 12:00 ET, and it has 0 views after about 5 days, while the two Shorts posted at 12:00 ET with ' #shorts' got 7 and 9 views mostly from the Shorts feed. Two videos are far too few to call this a cause, but adding ' #shorts' to 001's title in YouTube Studio is cheap if you want to test it.",
+      "evidence": "Traffic sources (30 days): SHORTS 8, YT_CHANNEL 2, other 0. xq89iErt5Uk published 2026-12-14 00:00 UTC, 0 views; Qe19etY3Cec (004) 9 views, k9hju0ReQIk (003) 7 views, 8HUeigp27_k (002, has #shorts but posted 15:48 UTC before the 12:00 ET schedule) 1 view.",
       "confidence": "low"
     }
   ],
   "per_episode": [
-    {"id": "002-the-bell-under-the-lake", "youtube_id": "8HUeigp27_k", "views": 1, "engaged_views": null, "avg_pct": null, "drop_off": "no retention data yet (published 2026-12-13 15:48 UTC, 74 s)"},
-    {"id": "001-ship-nobody-could-see", "youtube_id": "xq89iErt5Uk", "views": 0, "engaged_views": null, "avg_pct": null, "drop_off": "no retention data yet (published 2026-12-14 00:00 UTC, 77 s)"},
-    {"id": "004-the-bloop", "youtube_id": "Qe19etY3Cec", "views": 0, "engaged_views": null, "avg_pct": null, "drop_off": "private on YouTube, no data (64 s)"}
+    {"id": "004-the-bloop", "youtube_id": "Qe19etY3Cec", "views": 9, "engaged_views": 6, "avg_pct": 64, "drop_off": "no retention curve returned (too few views); average view 40 s of 64 s, 2 likes, published 2026-12-15 17:00 UTC"},
+    {"id": "003-kentucky-meat-shower", "youtube_id": "k9hju0ReQIk", "views": 7, "engaged_views": null, "avg_pct": null, "drop_off": "no analytics rows yet (published 2026-12-17 17:00 UTC, ~37 h ago, 80 s)"},
+    {"id": "002-the-bell-under-the-lake", "youtube_id": "8HUeigp27_k", "views": 1, "engaged_views": 1, "avg_pct": 8.06, "drop_off": "single view left within the first ~6 s; one view says nothing (published 2026-12-13 15:48 UTC, 74 s)"},
+    {"id": "001-ship-nobody-could-see", "youtube_id": "xq89iErt5Uk", "views": 0, "engaged_views": 0, "avg_pct": null, "drop_off": "no views (published 2026-12-14 00:00 UTC, 77 s)"}
   ]
 }

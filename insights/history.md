@@ -14,3 +14,10 @@ One short dated entry per daily run: what was recommended and why, and whether e
 - Episodes with enough data: 0. No writer or editor recommendations; no earlier advice to evaluate.
 - Owner (low): check 004's privacy/scheduled publish and record its id; check Shorts-feed eligibility since views are flat after ~40 h.
 - 001's youtube_id is now recorded (yesterday's owner item resolved).
+
+## 2026-12-19
+- Data: 4 public Shorts. 004 Bloop (pub Dec 15 17:00 UTC) 9 views / 6 engaged / 64% avg; 003 Meat Shower (pub Dec 17) 7 views, no analytics rows yet; 002 1 view; 001 0 views. Channel 17 views, 0 subs. No retention curves, no comments.
+- Traffic now mostly Shorts feed (8 of 10 views); on Dec 15 there was none. Last run's Shorts-eligibility worry eases.
+- Episodes with enough data: 0 (none near 100 views). No writer or editor recommendations; no earlier advice to evaluate.
+- Owner (low): record youtube_ids for 003 (k9hju0ReQIk) and 004 (Qe19etY3Cec), both still 'ready' in repo; 004 private issue resolved (now public).
+- Owner (low): 001 lacks ' #shorts' and has 0 views after ~5 days vs 7-9 for the 12:00 ET #shorts posts; optional cheap test, not a pattern.
