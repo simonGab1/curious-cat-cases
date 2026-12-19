@@ -35,6 +35,10 @@ def main(d):
     out = os.path.join(d, 'out'); os.makedirs(out, exist_ok=True)
     cfg = json.load(open('pipeline/config.json'))
     os.environ.setdefault('SEEDREAM_MODEL', cfg['seedream_model'])
+    if plan.get('hero'):   # an accepted idea keeps the character shown on its card (cast bank)
+        import shutil
+        dst = os.path.join(out, 'puppy.png')
+        if not os.path.exists(dst): shutil.copy(plan['hero'], dst)
     for a in plan['art']:
         path = os.path.join(out, a['id'] + '.png')
         if os.path.exists(path): continue
