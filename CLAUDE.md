@@ -56,6 +56,10 @@ Rules that follow from it:
   into view during its move (`safeCrop` in `renderer/episode.js`), and element depth is taken from well
   inside each element (`compose_scene.py`) so outlines don't stretch. Near frames (railings, desks) should
   still be painted edge to edge.
+- **Thumbnail** (owner, 2026-12-19): every episode gets one 1080x1920 (9:16) image used on YouTube Shorts, TikTok
+  and Instagram Reels, built from the episode's own layers by `pipeline/thumbnail.py`: a 2-5 word hook in Archivo
+  Black with one gold word, inside the centre square (y 420-1500, survives every crop), the subject and Hex inside
+  the 3:4 profile-grid band (y 240-1680). The control room sets it on YouTube after uploading.
 - **Sign-off**: every script ends with Hex's line "Case closed. Hex out." (after the last story line),
   with Hex on screen, smug. The channel description names him as Hex. `normalize` adds the line and a final
   Hex shot if a script forgets it.

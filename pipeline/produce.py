@@ -340,11 +340,20 @@ def produce(ep):
             auto = [{'id': 'QA', 'ok': False, 'detail': f'automatic checks crashed: {e}'[:300]}]
         auto.append({'id': 'C5', 'ok': not CUTOUT_WARNINGS,
                      'detail': ('may still have scenery around them, look closely: ' + ', '.join(CUTOUT_WARNINGS)) if CUTOUT_WARNINGS else 'new cutouts are clean'})
+        thumb = os.path.join(ep, 'thumbnail.jpg')
+        try:                               # one 9:16 thumbnail for YouTube Shorts, TikTok and Reels (QA T3)
+            import thumbnail
+            _, t3 = thumbnail.make(ep, thumb)
+            st['thumbnail_url'] = apis.r2_upload(thumb, f'thumbnails/{eid}.jpg', content_type='image/jpeg')
+            auto.append(t3)
+        except Exception as e:
+            auto.append({'id': 'T3', 'ok': False, 'detail': f'thumbnail not made: {e}'[:300]})
         st['qa'] = {'auto': auto, 'auto_at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}
         bad = [a for a in auto if not a['ok']]
         log('automatic QA:', 'all passed' if not bad else '; '.join(f"{a['id']} {a['detail']}" for a in bad))
         try:                               # light copy for the control room's player + the contact sheet (best effort)
-            import review_copy; review_copy.make(eid, os.path.join(ep, 'final.mp4'), sheet if os.path.exists(sheet) else None)
+            import review_copy; review_copy.make(eid, os.path.join(ep, 'final.mp4'), sheet if os.path.exists(sheet) else None,
+                                                 thumb if os.path.exists(thumb) else None)
         except Exception as e:
             log('review copy skipped:', e)
         report(eid, stage='qa', progress=1.0, **{**base, 'state': 'qa'}, video_url=url,

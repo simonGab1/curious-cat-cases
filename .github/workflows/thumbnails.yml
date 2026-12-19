@@ -1,0 +1,25 @@
+name: thumbnails
+# Makes thumbnails for episodes that were finished before thumbnails existed, uploads them to R2 and the
+# review-media branch, and records thumbnail_url in each status.json.
+on:
+  workflow_dispatch:
+    inputs:
+      episodes:
+        description: Episode ids separated by spaces
+        required: true
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - run: pip install -q pillow boto3
+      - name: Make and upload
+        env:
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          git config user.name "curious-cat-cases bot"; git config user.email "bot@users.noreply.github.com"
+          python3 pipeline/make_thumbnails.py ${{ inputs.episodes }}

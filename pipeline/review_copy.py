@@ -20,7 +20,35 @@ def git(*a, inp=None):
     return r.stdout.decode().strip()
 
 
-def make(ep_id, src, sheet=None):
+def _push(files, msg):
+    """Add files to the branch, keeping only the newest per folder. Several jobs finish at once, so start from
+    the branch as it is now and push only if nobody pushed in between; otherwise try again."""
+    for attempt in range(5):
+        if subprocess.run(['git', 'fetch', '-q', 'origin', BRANCH], cwd=ROOT, capture_output=True).returncode == 0:
+            base = git('rev-parse', 'FETCH_HEAD'); git('read-tree', 'FETCH_HEAD')
+        else:
+            base = ''; git('read-tree', '--empty')
+        for path, local in files.items():
+            git('update-index', '--add', '--cacheinfo', f"100644,{git('hash-object', '-w', local)},{path}")
+        names = [l.split('\t')[1] for l in git('ls-files', '-s').splitlines() if '\t' in l]
+        for folder in ('videos/', 'qa/', 'thumbs/'):       # episode ids start with their number: lowest = oldest
+            mine = sorted(f for f in names if f.startswith(folder))
+            for f in mine[:max(0, len(mine) - KEEP)]:
+                git('update-index', '--force-remove', f)
+        commit = git('commit-tree', git('write-tree'), '-m', msg)
+        lease = f'--force-with-lease=refs/heads/{BRANCH}:{base}' if base else '--force'
+        if subprocess.run(['git', 'push', '-q', lease, 'origin', f'{commit}:refs/heads/{BRANCH}'], cwd=ROOT,
+                          capture_output=True, env={**os.environ, 'GIT_INDEX_FILE': IDX}).returncode == 0:
+            return
+        import time; time.sleep(2 + 3 * attempt)
+    raise RuntimeError('could not push to ' + BRANCH)
+
+
+def add_file(path, local, msg):
+    _push({path: local}, msg)
+
+
+def make(ep_id, src, sheet=None, thumb=None):
     tmp = tempfile.mkdtemp()
     if src.startswith('https://'):
         local = os.path.join(tmp, 'src.mp4')
@@ -34,23 +62,10 @@ def make(ep_id, src, sheet=None):
     mb = os.path.getsize(out) / 1e6
     if mb > 30: raise RuntimeError(f'review copy too big ({mb:.0f} MB)')
 
-    # add it to the branch, keeping only the newest copies
-    if subprocess.run(['git', 'fetch', '-q', 'origin', BRANCH], cwd=ROOT, capture_output=True).returncode == 0:
-        git('read-tree', 'FETCH_HEAD')
-    else:
-        git('read-tree', '--empty')
-    blob = git('hash-object', '-w', out)
-    git('update-index', '--add', '--cacheinfo', f'100644,{blob},videos/{ep_id}.mp4')
-    if sheet:                              # the QA contact sheet (one labelled frame per shot)
-        git('update-index', '--add', '--cacheinfo', f"100644,{git('hash-object', '-w', sheet)},qa/{ep_id}.jpg")
-    files = [l.split('\t')[1] for l in git('ls-files', '-s').splitlines() if '\t' in l]
-    for folder in ('videos/', 'qa/'):                # episode ids start with their number: lowest = oldest
-        mine = sorted(f for f in files if f.startswith(folder))
-        for f in mine[:max(0, len(mine) - KEEP)]:
-            git('update-index', '--force-remove', f)
-    tree = git('write-tree')
-    commit = git('commit-tree', tree, '-m', f'Review copy of {ep_id}')
-    git('push', '-q', '-f', 'origin', f'{commit}:refs/heads/{BRANCH}')
+    files = {f'videos/{ep_id}.mp4': out}
+    if sheet: files[f'qa/{ep_id}.jpg'] = sheet          # the QA contact sheet (one labelled frame per shot)
+    if thumb: files[f'thumbs/{ep_id}.jpg'] = thumb       # the 9:16 thumbnail, shown on the control room's cards
+    _push(files, f'Review copy of {ep_id}')
     print(f'review copy {ep_id}: {mb:.1f} MB -> {BRANCH}:videos/{ep_id}.mp4')
 
 

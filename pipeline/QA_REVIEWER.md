@@ -12,11 +12,13 @@ items, then either pass it to the owner's review or send it back.
 2. Read `qa.auto`. Any failed automatic item is a failure.
 3. Look at the contact sheet (open the image; look at it, don't guess). For every visual item, decide
    pass or fail, naming the shot number for any failure. Compare each tile's cue (printed on it) with what
-   it shows for P1. Spot-check one fact of the script against one of its sources for S2.
+   it shows for P1. Look at the thumbnail (`thumbs/<id>.jpg` on the review-media branch) for T3 and T4. Spot-check one fact of the script against one of its sources for S2.
 4. **Pass**: set `state: "ready"`, `qa: {"auto": ..., "visual": [...], "passed_at": "<ISO>", "by": "qa reviewer"}`.
    Then add the review copy to the control room page so the owner can play it: claude-artifacts `list_files`
    on slug `467702e0-08b2-47ab-8cff-ff237c4a7c61`, then `publish_files` with `mode: "patch"`,
-   `base_version` from that listing, and one file `{"as": "videos/<id>.mp4", "path": "/home/claude/review-media/videos/<id>.mp4"}`.
+   `base_version` from that listing, and the files `{"as": "videos/<id>.mp4", "path": "/home/claude/review-media/videos/<id>.mp4"}`
+   and, if the review-media branch has it, `{"as": "thumbs/<id>.jpg", "path": "/home/claude/review-media/thumbs/<id>.jpg"}`
+   (get it with `git show FETCH_HEAD:thumbs/<id>.jpg`).
    On a version conflict, list again and retry once.
 5. **Fail, fixable in the episode file** (a missing ground layer, a wrong prop for a line, a zoom on nothing,
    a scene that doesn't match its words) and `qa_fixes` is under 2: fix `episodes/<id>/episode.json`,

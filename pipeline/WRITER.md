@@ -43,6 +43,10 @@ For each, oldest first:
    tags, keywords (8-12 caption words to highlight in gold), script (exactly as approved), sources,
    test: false, publish_at: null, scenes, scenes_light, shots`, plus `new_elements` / `new_cast` / `new_props`
    only for art the bank (`bank/index.json`) doesn't already have, and `applied_insights`.
+   - `thumbnail`: `{"text": "<2-5 word hook in capitals, e.g. ROCKS THAT WALK?>", "gold": ["<1 word>"], "shot": <index>}`.
+     The text teases the mystery without giving the answer; `shot` is the index (from 0) of a shot whose prop or
+     cast member is the most striking picture of the story, placed in the lower half (y 0.5 or more). Production
+     builds one 1080x1920 image from it for YouTube Shorts, TikTok and Instagram Reels (`pipeline/thumbnail.py`).
    - Scenes are stacks of bank elements by layer (`sky`, `far`, `ground`, `near`). A scene with a `far`
      layer always needs a `ground` under it, or the bottom of the frame is empty; a sky-only scene is fine
      for looking up. A room is a

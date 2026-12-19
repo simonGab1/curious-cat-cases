@@ -65,7 +65,7 @@ for d in api('contents/episodes') or []:
     eps.append({'id': eid, 'title': E.get('title', eid).replace(' #shorts', ''), 'test': bool(E.get('test')),
                 'stage': stage, 'progress': L.get('progress', 1.0 if final else 0.0),
                 'attempt': S.get('attempts', L.get('attempt', 0)), 'error': S.get('error') if stage in ('failed', 'skipped') else None,
-                'video_url': S.get('video_url'), 'run_url': L.get('run_url') or (J['url'] if J else active['html_url'] if active and not final else None),
+                'video_url': S.get('video_url'), 'thumbnail_url': S.get('thumbnail_url'), 'run_url': L.get('run_url') or (J['url'] if J else active['html_url'] if active and not final else None),
                 'updated': L.get('updated') or S.get('finished'),
                 'started': L.get('started') or (J['started'] if J else active.get('run_started_at') if active and not final else None),
                 'stages': L.get('stages') or [], 'detail': L.get('detail'),
