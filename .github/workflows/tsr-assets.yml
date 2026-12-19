@@ -1,10 +1,11 @@
 name: tsr-assets
-# Ten Second Rescue: paint art (Seedream), record lines (ElevenLabs), render the Short,
-# and commit everything back to the ten-second-rescue branch (art and audio are reused on re-runs).
+# Ten Second Rescue: for each folder in channels/ten-second-rescue/queue.txt (or the dispatch input),
+# paint art (Seedream), record lines (ElevenLabs), render the Short, and commit it back to the branch.
+# Art and audio already in a folder are reused, so re-runs only redo what is missing.
 on:
   workflow_dispatch:
     inputs:
-      dir: { description: 'Episode folder', default: 'channels/ten-second-rescue/test001' }
+      dir: { description: 'Episode folder', default: '' }
   push:
     branches: ['ten-second-rescue']
     paths: ['channels/ten-second-rescue/queue.txt']
@@ -14,29 +15,31 @@ jobs:
   assets:
     if: "!contains(github.event.head_commit.message, '[tsr-bot]')"
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with: { ref: ten-second-rescue }
-      - name: Pick the folder (dispatch input, else channels/ten-second-rescue/queue.txt)
-        run: echo "DIR=${{ inputs.dir }}" >> $GITHUB_ENV; [ -n "${{ inputs.dir }}" ] || echo "DIR=$(head -1 channels/ten-second-rescue/queue.txt)" >> $GITHUB_ENV
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 > /dev/null
       - run: pip install numpy pillow opencv-python-headless cairocffi "rembg[cpu]"
-      - run: python channels/ten-second-rescue/make_assets.py "$DIR"
+      - name: Make every queued episode
         env:
           ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           MAX_IMAGES_PER_RUN: '14'
-      - name: Render (only for episodes with a scene)
-        run: |
-          if [ -f "$DIR/out/room.png" ]; then python channels/ten-second-rescue/render.py "$DIR" "$DIR/video.mp4"; else echo "No scene, cast only"; fi
-      - name: Commit art, audio and video
-        if: always()
+          INPUT_DIR: ${{ inputs.dir }}
         run: |
           git config user.name "tsr-bot"; git config user.email "tsr-bot@users.noreply.github.com"
-          git add "$DIR/out"
-          for f in "$DIR"/video.mp4 "$DIR"/video.mp4.timing.json; do [ -f "$f" ] && git add "$f"; done
-          git commit -m "[tsr-bot] assets and render for $DIR" || exit 0
-          git pull --rebase -q origin ten-second-rescue && git push origin HEAD:ten-second-rescue
+          if [ -n "$INPUT_DIR" ]; then DIRS="$INPUT_DIR"; else DIRS=$(grep -v '^#' channels/ten-second-rescue/queue.txt | grep -v '^\s*$'); fi
+          for DIR in $DIRS; do
+            echo "::group::$DIR"
+            python channels/ten-second-rescue/make_assets.py "$DIR" || { echo "::error::assets failed for $DIR"; echo "::endgroup::"; continue; }
+            if [ -f "$DIR/out/room.png" ] && python -c "import json,sys;sys.exit(0 if json.load(open('$DIR/plan.json'))['lines'] else 1)"; then
+              python channels/ten-second-rescue/render.py "$DIR" "$DIR/video.mp4" || echo "::error::render failed for $DIR"
+            fi
+            git add "$DIR/out"
+            for f in "$DIR"/video.mp4 "$DIR"/video.mp4.timing.json; do [ -f "$f" ] && git add "$f"; done
+            git commit -q -m "[tsr-bot] assets and render for $DIR" && { git pull --rebase -q origin ten-second-rescue && git push -q origin HEAD:ten-second-rescue; }
+            echo "::endgroup::"
+          done

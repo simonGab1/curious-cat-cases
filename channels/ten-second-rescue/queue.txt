@@ -1,3 +1,5 @@
-channels/ten-second-rescue/cast
-# run 2
-# run 3
+channels/ten-second-rescue/ep001-snowman
+channels/ten-second-rescue/ep002-astro-cat
+channels/ten-second-rescue/ep003-bunny-tornado
+channels/ten-second-rescue/ep004-goldfish
+channels/ten-second-rescue/ep005-panda

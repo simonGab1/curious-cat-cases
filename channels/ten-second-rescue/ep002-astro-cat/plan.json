@@ -1,0 +1,99 @@
+{
+  "id": "ep002-astro-cat",
+  "idea": "astro-cat",
+  "channel": "Ten Second Rescue",
+  "style": "Low-poly 3D render: faceted geometric shapes, flat-shaded facets, bright saturated colours, soft studio light.",
+  "hero": "channels/ten-second-rescue/cast/out/astro-cat.png",
+  "hero_size": 560,
+  "fx": "space",
+  "answer": 3,
+  "item_words": [
+    "rope",
+    "parachute",
+    "fire",
+    "magnet"
+  ],
+  "art": [
+    {
+      "id": "room",
+      "kind": "background",
+      "size": "2048x1824",
+      "prompt": "Outer space: a big space station on the right side, thousands of stars, the blue Earth curving across the bottom, empty dark space in the middle and left. No characters, no astronauts, no text."
+    },
+    {
+      "id": "puppy_happy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "reference": "puppy",
+      "prompt": "The same orange tabby astronaut cat from the reference image, same spacesuit and helmet, now holding a red fire extinguisher that sprays a white jet behind him, flying forward happily with a big smile. Full body, centred."
+    },
+    {
+      "id": "item1",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A coiled climbing rope. Single object, centred."
+    },
+    {
+      "id": "item2",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A folded parachute pack with straps. Single object, centred."
+    },
+    {
+      "id": "item3",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A red fire extinguisher. Single object, centred."
+    },
+    {
+      "id": "item4",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A big red horseshoe magnet. Single object, centred."
+    }
+  ],
+  "voice": "RVdyKCVrUbml5wWND689",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Save the space cat! He's floating away!"
+    },
+    {
+      "id": "items",
+      "text": "Ten seconds! A rope... a parachute... a fire extinguisher... or a big magnet?"
+    },
+    {
+      "id": "tease",
+      "text": "Only one gets him home."
+    },
+    {
+      "id": "count",
+      "text": "Three... two... one!"
+    },
+    {
+      "id": "reveal",
+      "text": "Number three! Spray it, and he shoots right back to the station."
+    },
+    {
+      "id": "win",
+      "text": "Did you get it? Comment your number!"
+    }
+  ],
+  "youtube": {
+    "title": "The Space Cat Is Floating Away\u2026 Which One Gets Him Home? \ud83d\udc31\ud83d\ude80",
+    "description": "His tether snapped and he has 10 seconds. Only ONE of these gets the space cat home. Comment your number before the reveal! \ud83d\udc47\n\n#shorts #puzzle #brainteaser #riddle #tensecondrescue",
+    "tags": [
+      "puzzle",
+      "brain teaser",
+      "riddle",
+      "choose the right item",
+      "10 second challenge",
+      "ten second rescue"
+    ]
+  },
+  "applied_insights": [
+    "editor: panels and timer from frame one, hook under 1.5 s",
+    "editor: 18-20 s loop ending",
+    "ideas: tempting wrong answer"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "ep005-panda",
+  "idea": "panda-quicksand",
+  "channel": "Ten Second Rescue",
+  "style": "Storybook watercolour illustration: soft transparent washes, delicate ink outlines, gentle paper texture.",
+  "hero": "channels/ten-second-rescue/cast/out/panda-quicksand.png",
+  "hero_size": 560,
+  "fx": "sink",
+  "answer": 2,
+  "item_words": [
+    "shovel",
+    "ladder",
+    "bucket",
+    "backpack"
+  ],
+  "art": [
+    {
+      "id": "room",
+      "kind": "background",
+      "size": "2048x1824",
+      "prompt": "A jungle clearing with tall trees, hanging vines and ferns, and a wide pit of wet brown quicksand across the lower middle of the picture. No characters, no animals, no text."
+    },
+    {
+      "id": "puppy_happy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "reference": "puppy",
+      "prompt": "The same panda cub from the reference image, same face and markings, now standing on top of a wooden ladder lying flat, waving happily, a little muddy. Full body, centred."
+    },
+    {
+      "id": "item1",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A garden shovel. Single object, centred."
+    },
+    {
+      "id": "item2",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A wooden ladder. Single object, centred."
+    },
+    {
+      "id": "item3",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A metal bucket of water. Single object, centred."
+    },
+    {
+      "id": "item4",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A heavy stuffed hiking backpack. Single object, centred."
+    }
+  ],
+  "voice": "RVdyKCVrUbml5wWND689",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Save the panda! He's sinking!"
+    },
+    {
+      "id": "items",
+      "text": "Ten seconds! A shovel... a ladder... a bucket of water... or a heavy backpack?"
+    },
+    {
+      "id": "tease",
+      "text": "Only one pulls him out."
+    },
+    {
+      "id": "count",
+      "text": "Three... two... one!"
+    },
+    {
+      "id": "reveal",
+      "text": "Number two! Lay the ladder flat, and he climbs right out."
+    },
+    {
+      "id": "win",
+      "text": "Did you get it? Comment your number!"
+    }
+  ],
+  "youtube": {
+    "title": "The Panda Is Sinking\u2026 Only 1 Pulls Him Out! \ud83d\udc3c",
+    "description": "He's stuck in quicksand with 10 seconds left. Only ONE of these pulls the panda out. Comment your number before the reveal! \ud83d\udc47\n\n#shorts #puzzle #brainteaser #riddle #tensecondrescue",
+    "tags": [
+      "puzzle",
+      "brain teaser",
+      "riddle",
+      "choose the right item",
+      "10 second challenge",
+      "ten second rescue"
+    ]
+  },
+  "applied_insights": [
+    "editor: panels and timer from frame one, hook under 1.5 s",
+    "editor: 18-20 s loop ending",
+    "ideas: tempting wrong answer"
+  ]
+}

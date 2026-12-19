@@ -1,0 +1,99 @@
+{
+  "id": "ep004-goldfish",
+  "idea": "goldfish-bowl",
+  "channel": "Ten Second Rescue",
+  "style": "Felt plush toy style: stitched felt fabric pieces, visible stitching, soft fuzzy texture.",
+  "hero": "channels/ten-second-rescue/cast/out/goldfish-bowl.png",
+  "hero_size": 430,
+  "fx": "flop",
+  "answer": 3,
+  "item_words": [
+    "tape",
+    "sponge",
+    "glass",
+    "towel"
+  ],
+  "art": [
+    {
+      "id": "room",
+      "kind": "background",
+      "size": "2048x1824",
+      "prompt": "A kitchen counter by a sunny window: a cracked, nearly empty round fishbowl on the left with a puddle of water spreading across the counter, a clear empty space in the lower middle of the counter. No fish, no characters, no text."
+    },
+    {
+      "id": "puppy_happy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "reference": "puppy",
+      "prompt": "The same orange felt goldfish from the reference image, same face and fins, now swimming happily inside a tall clear glass full of water with little bubbles. The whole glass visible, centred."
+    },
+    {
+      "id": "item1",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A roll of sticky tape. Single object, centred."
+    },
+    {
+      "id": "item2",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A yellow kitchen sponge. Single object, centred."
+    },
+    {
+      "id": "item3",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A tall glass of clear water. Single object, centred."
+    },
+    {
+      "id": "item4",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A folded striped towel. Single object, centred."
+    }
+  ],
+  "voice": "RVdyKCVrUbml5wWND689",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Save the goldfish! His bowl just cracked!"
+    },
+    {
+      "id": "items",
+      "text": "Ten seconds! Sticky tape... a sponge... a glass of water... or a towel?"
+    },
+    {
+      "id": "tease",
+      "text": "Only one saves him in time."
+    },
+    {
+      "id": "count",
+      "text": "Three... two... one!"
+    },
+    {
+      "id": "reveal",
+      "text": "Number three! Tape is too late. He needs water right now!"
+    },
+    {
+      "id": "win",
+      "text": "Did you get it? Comment your number!"
+    }
+  ],
+  "youtube": {
+    "title": "His Bowl Just Cracked\u2026 Which One Saves the Goldfish? \ud83d\udc1f\ud83d\udca6",
+    "description": "The water is gone and the goldfish has 10 seconds. Only ONE of these saves him in time. Comment your number before the reveal! \ud83d\udc47\n\n#shorts #puzzle #brainteaser #riddle #tensecondrescue",
+    "tags": [
+      "puzzle",
+      "brain teaser",
+      "riddle",
+      "choose the right item",
+      "10 second challenge",
+      "ten second rescue"
+    ]
+  },
+  "applied_insights": [
+    "editor: panels and timer from frame one, hook under 1.5 s",
+    "editor: 18-20 s loop ending",
+    "ideas: tempting wrong answer"
+  ]
+}

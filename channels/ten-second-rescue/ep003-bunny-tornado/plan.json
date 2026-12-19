@@ -1,0 +1,99 @@
+{
+  "id": "ep003-bunny-tornado",
+  "idea": "bunny-tornado",
+  "channel": "Ten Second Rescue",
+  "style": "Layered paper cutout craft style: cut coloured paper pieces with slightly rough edges and soft paper shadows between layers.",
+  "hero": "channels/ten-second-rescue/cast/out/bunny-tornado.png",
+  "hero_size": 560,
+  "fx": "wind",
+  "answer": 3,
+  "item_words": [
+    "kite",
+    "anchor",
+    "bathtub",
+    "trampoline"
+  ],
+  "art": [
+    {
+      "id": "room",
+      "kind": "background",
+      "size": "2048x1824",
+      "prompt": "A farm with a red barn and a white farmhouse under a dark stormy sky, a huge grey tornado funnel approaching on the left, flying leaves, a clear empty patch of grass in the lower middle where a character will stand. No characters, no animals, no text."
+    },
+    {
+      "id": "puppy_happy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "reference": "puppy",
+      "prompt": "The same grey bunny from the reference image, same face and colours, now sitting safely inside a white bathtub with a blanket over the top, peeking out with a relieved smile. Full body and the whole bathtub visible, centred."
+    },
+    {
+      "id": "item1",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A colourful diamond kite with a tail. Single object, centred."
+    },
+    {
+      "id": "item2",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A heavy black iron ship anchor. Single object, centred."
+    },
+    {
+      "id": "item3",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A white clawfoot bathtub. Single object, centred."
+    },
+    {
+      "id": "item4",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A round backyard trampoline. Single object, centred."
+    }
+  ],
+  "voice": "RVdyKCVrUbml5wWND689",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Save the bunny! A tornado is coming!"
+    },
+    {
+      "id": "items",
+      "text": "Ten seconds! A kite... a heavy anchor... a bathtub... or a trampoline?"
+    },
+    {
+      "id": "tease",
+      "text": "Only one keeps him safe."
+    },
+    {
+      "id": "count",
+      "text": "Three... two... one!"
+    },
+    {
+      "id": "reveal",
+      "text": "Number three! Hiding in a bathtub keeps him safe from flying debris."
+    },
+    {
+      "id": "win",
+      "text": "Did you get it? Comment your number!"
+    }
+  ],
+  "youtube": {
+    "title": "A Tornado Is Coming\u2026 Only 1 Saves the Bunny! \ud83d\udc30\ud83c\udf2a\ufe0f",
+    "description": "The tornado is almost here and the bunny has 10 seconds. Only ONE of these keeps him safe. Comment your number before the reveal! \ud83d\udc47\n\n#shorts #puzzle #brainteaser #riddle #tensecondrescue",
+    "tags": [
+      "puzzle",
+      "brain teaser",
+      "riddle",
+      "choose the right item",
+      "10 second challenge",
+      "ten second rescue"
+    ]
+  },
+  "applied_insights": [
+    "editor: panels and timer from frame one, hook under 1.5 s",
+    "editor: 18-20 s loop ending",
+    "ideas: tempting wrong answer"
+  ]
+}

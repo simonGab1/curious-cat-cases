@@ -1,0 +1,99 @@
+{
+  "id": "ep001-snowman",
+  "idea": "snowman-coat",
+  "channel": "Ten Second Rescue",
+  "style": "Claymation style: handmade plasticine models, soft matte clay texture with faint fingerprints, warm studio light.",
+  "hero": "channels/ten-second-rescue/cast/out/snowman-coat.png",
+  "hero_size": 560,
+  "fx": "heat",
+  "answer": 2,
+  "item_words": [
+    "fan",
+    "coat",
+    "glass",
+    "sun"
+  ],
+  "art": [
+    {
+      "id": "room",
+      "kind": "background",
+      "size": "2048x1824",
+      "prompt": "A sunny back garden in a summer heatwave: a blazing sun in a clear blue sky, wavy heat haze, wilting flowers and a lawn, a clear empty patch of grass in the lower middle where a character will stand. No characters, no snowman, no text."
+    },
+    {
+      "id": "puppy_happy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "reference": "puppy",
+      "prompt": "The same snowman from the reference image, same face, carrot nose, coal eyes and red scarf, now wearing a thick puffy winter coat, smiling happily and no longer dripping. Full body, centred."
+    },
+    {
+      "id": "item1",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A small electric desk fan, three-quarter view. Single object, centred."
+    },
+    {
+      "id": "item2",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A thick puffy winter coat with a hood. Single object, centred."
+    },
+    {
+      "id": "item3",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A tall glass of ice water with ice cubes. Single object, centred."
+    },
+    {
+      "id": "item4",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A wide straw sun hat. Single object, centred."
+    }
+  ],
+  "voice": "RVdyKCVrUbml5wWND689",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Save the snowman! He's melting!"
+    },
+    {
+      "id": "items",
+      "text": "Ten seconds! A fan... a winter coat... a glass of ice water... or a sun hat?"
+    },
+    {
+      "id": "tease",
+      "text": "Only one keeps him frozen."
+    },
+    {
+      "id": "count",
+      "text": "Three... two... one!"
+    },
+    {
+      "id": "reveal",
+      "text": "Number two! A coat keeps the heat out, so he stays frozen."
+    },
+    {
+      "id": "win",
+      "text": "Did you get it? Comment your number!"
+    }
+  ],
+  "youtube": {
+    "title": "The Snowman Is Melting\u2026 Only 1 Saves Him! \u2603\ufe0f\ud83d\udd25",
+    "description": "It's a heatwave and the snowman has 10 seconds. Only ONE of these keeps him frozen. Comment your number before the reveal! \ud83d\udc47\n\n#shorts #puzzle #brainteaser #riddle #tensecondrescue",
+    "tags": [
+      "puzzle",
+      "brain teaser",
+      "riddle",
+      "choose the right item",
+      "10 second challenge",
+      "ten second rescue"
+    ]
+  },
+  "applied_insights": [
+    "editor: panels and timer from frame one, hook under 1.5 s",
+    "editor: 18-20 s loop ending",
+    "ideas: tempting wrong answer"
+  ]
+}

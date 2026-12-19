@@ -150,53 +150,62 @@ def smooth(t): t = min(max(t, 0), 1); return t * t * (3 - 2 * t)
 
 
 # ---------- main ----------
+# plan keys used here: answer, item_words (4 words Emma says, to time each panel's highlight),
+# fx (danger effect: fire | heat | space | wind | flop | sink | none), lines (hook, items, tease, count, reveal, win).
 def main(d, out_mp4):
     plan = json.load(open(os.path.join(d, 'plan.json')))
     o = os.path.join(d, 'out')
     answer = plan['answer']
+    fx = plan.get('fx', 'fire')
 
-    # --- voice timeline ---
+    # --- voice timeline: the countdown starts at once; the hook plays over its first second ---
     clips = {ln['id']: mp3_to_pcm(os.path.join(o, ln['id'] + '.mp3')) for ln in plan['lines']}
     aligns = {ln['id']: json.load(open(os.path.join(o, ln['id'] + '.json'))) for ln in plan['lines']}
     dur = {k: v.size / SR for k, v in clips.items()}
-    T = {'hook': 0.25}
-    C0 = T['hook'] + dur['hook'] + 0.25                 # countdown starts
-    T['items'] = C0 + 0.1
+    C0 = 0.15
+    T = {'hook': 0.1}
+    T['items'] = T['hook'] + dur['hook'] + 0.15
     T['count'] = C0 + 10 - dur['count'] + 0.05          # "three, two, one" ends as the ring empties
-    gap = T['count'] - (T['items'] + dur['items'])
-    if gap > dur['tease'] + 0.5:
-        T['tease'] = T['items'] + dur['items'] + (gap - dur['tease']) / 2
+    if 'tease' in dur:
+        gap = T['count'] - (T['items'] + dur['items'])
+        if gap > dur['tease'] + 0.4:
+            T['tease'] = T['items'] + dur['items'] + (gap - dur['tease']) / 2
+    if T['items'] + dur['items'] > T['count'] - 0.15:   # a long item list wins over "three, two, one" (the ticks stay)
+        T.pop('count')
     REVEAL = C0 + 10
-    T['reveal'] = REVEAL + 0.45
-    T['win'] = T['reveal'] + dur['reveal'] + 0.3
-    END = T['win'] + dur['win'] + 0.9
+    T['reveal'] = REVEAL + 0.35
+    T['win'] = T['reveal'] + dur['reveal'] + 0.2
+    END = T['win'] + dur['win'] + 0.75
+    LOOP = 0.35                                          # last frames blend back into frame 0, so the Short loops
     N = int(END * FPS)
 
-    cap = []                                             # caption words
+    cap = []
     for k, t in T.items():
         cap += [(w, s, e, k) for w, s, e in words(aligns[k], t)]
-    # panel pop times: the first word of each item name ("bucket", "storm", "jet", "frozen")
-    keys = ['bucket', 'storm', 'jet', 'frozen']
-    pop = []
+    keys = [w.lower() for w in plan.get('item_words', [])]
+    hl = []                                              # when each item is named
     iw = [w for w in cap if w[3] == 'items']
-    for k in keys:
-        m = [s for w, s, e, _ in iw if w.lower().strip('.,?!') == k]
-        pop.append(m[0] - 0.12 if m else C0 + 0.5 + len(pop) * 1.2)
+    for j in range(4):
+        m = [s for w, s, e, _ in iw if j < len(keys) and w.lower().strip('.,?!') == keys[j]]
+        hl.append(m[0] - 0.1 if m else T['items'] + 0.3 + j * 1.1)
 
     # --- audio mix ---
     mix = np.zeros(int((END + 1) * SR), np.float32)
     def put(x, t, g=1.0):
         i = int(t * SR); mix[i:i + x.size] += x[:max(0, mix.size - i)] * g
     for k, t in T.items(): put(clips[k], t, 1.0)
-    fire = crackle(REVEAL + 0.5)
-    fire[-int(0.5 * SR):] *= np.linspace(1, 0, int(0.5 * SR))
-    put(fire, 0)
-    for s in range(10):
-        put(sfx_tick(loud=s >= 7), C0 + s, 1.0)
-    for t in pop: put(sfx_pop(), t)
+    if fx == 'fire':
+        bed = crackle(REVEAL + 0.5); bed[-int(0.5 * SR):] *= np.linspace(1, 0, int(0.5 * SR)); put(bed, 0)
+    elif fx in ('wind', 'space', 'heat'):
+        n = int((REVEAL + 0.5) * SR); b = rng.normal(0, 1, n).astype(np.float32)
+        b = np.convolve(b, np.ones(120) / 120, mode='same') * (0.5 if fx == 'wind' else 0.25)
+        b[-int(0.5 * SR):] *= np.linspace(1, 0, int(0.5 * SR)); put(b, 0)
+    for s_ in range(10):
+        put(sfx_tick(loud=s_ >= 7), C0 + s_, 1.0)
+    for t in hl: put(sfx_pop() * 0.8, t)
     put(sfx_win(), REVEAL)
-    put(sfx_win() * 0.7, T['win'])
     mix = mix[:int(END * SR)]
+    fade = int(0.25 * SR); mix[-fade:] *= np.linspace(1, 0, fade)
     mix = mix / max(1.0, np.abs(mix).max() / 0.95)
     wav = out_mp4 + '.wav'
     with wave.open(wav, 'wb') as wf:
@@ -205,28 +214,28 @@ def main(d, out_mp4):
 
     # --- static layers ---
     room = cv2.cvtColor(cv2.imread(os.path.join(o, 'room.png')), cv2.COLOR_BGR2RGB)
-    s = max(W * 1.06 / room.shape[1], SEAM * 1.06 / room.shape[0])
-    room = cv2.resize(room, (int(room.shape[1] * s), int(room.shape[0] * s)), interpolation=cv2.INTER_AREA).astype(np.float32)
-    hsv = cv2.cvtColor(np.clip(room, 0, 255).astype(np.uint8), cv2.COLOR_RGB2HSV)
-    fm = ((hsv[..., 0] <= 30) & (hsv[..., 1] > 130) & (hsv[..., 2] > 215)).astype(np.float32)
-    fm = cv2.GaussianBlur(cv2.dilate(fm, np.ones((9, 9), np.uint8)), (0, 0), 6)[..., None]
-    lum = room.mean(axis=2, keepdims=True)
-    out_room = room * (1 - fm) + (lum * 0.25 + np.array([38, 36, 40])) * fm       # charred, smoky where flames were
-    out_room = out_room * np.array([0.78, 0.84, 0.95])                               # cool, rainy light
-    hero = fit(trim(load_rgba(os.path.join(o, 'puppy.png'))), 560, 560)
+    sc0 = max(W * 1.06 / room.shape[1], SEAM * 1.06 / room.shape[0])
+    room = cv2.resize(room, (int(room.shape[1] * sc0), int(room.shape[0] * sc0)), interpolation=cv2.INTER_AREA).astype(np.float32)
+    out_room = room
+    if fx == 'fire':                                     # put the painted flames out after the reveal
+        hsv = cv2.cvtColor(np.clip(room, 0, 255).astype(np.uint8), cv2.COLOR_RGB2HSV)
+        fm = ((hsv[..., 0] <= 30) & (hsv[..., 1] > 130) & (hsv[..., 2] > 215)).astype(np.float32)
+        fm = cv2.GaussianBlur(cv2.dilate(fm, np.ones((9, 9), np.uint8)), (0, 0), 6)[..., None]
+        lum = room.mean(axis=2, keepdims=True)
+        out_room = (room * (1 - fm) + (lum * 0.25 + np.array([38, 36, 40])) * fm) * np.array([0.78, 0.84, 0.95])
+    hsz = plan.get('hero_size', 560)
+    hero = fit(trim(load_rgba(os.path.join(o, 'puppy.png'))), hsz, hsz)
     happy_p = os.path.join(o, 'puppy_happy.png')
-    happy = fit(trim(load_rgba(happy_p)), 560, 560) if os.path.exists(happy_p) else hero
-    steam = []
-    for i in range(26):
-        steam.append((rng.uniform(80, W - 80), rng.uniform(SEAM * 0.25, SEAM * 0.9), rng.uniform(40, 110), rng.uniform(0, 0.6)))
+    happy = fit(trim(load_rgba(happy_p)), hsz, hsz) if os.path.exists(happy_p) else hero
     items = [fit(trim(load_rgba(os.path.join(o, f'item{i}.png'))), 360, 330) for i in range(1, 5)]
     ring = fit(load_rgba(os.path.join(HERE, 'brand', 'ring.png')), 120, 120)
+    steam = [(rng.uniform(80, W - 80), rng.uniform(SEAM * 0.25, SEAM * 0.9), rng.uniform(40, 110), rng.uniform(0, 0.6)) for _ in range(26)]
 
     M, G = 34, 22
     PY = SEAM + 66
-    pw, ph = (W - 2 * M - G) // 2, (H - PY - M - G - 40) // 2
+    pw, ph = (W - 2 * M - G) // 2, (H - PY - M - G - 52) // 2
     boxes = [(M + (i % 2) * (pw + G), PY + (i // 2) * (ph + G)) for i in range(4)]
-    def panel_img(i, glow=False):
+    def panel_img(i, glow=False, lit=False):
         def dr(ctx):
             pad = 30
             if glow:
@@ -238,104 +247,142 @@ def main(d, out_mp4):
             grad = cairo.LinearGradient(0, pad, 0, pad + ph)
             grad.add_color_stop_rgb(0, min(1, r * 1.12), min(1, g * 1.12), min(1, b * 1.12)); grad.add_color_stop_rgb(1, r * 0.86, g * 0.86, b * 0.86)
             ctx.set_source(grad); ctx.fill_preserve()
-            ctx.set_line_width(12 if glow else 8); ctx.set_source_rgb(*( (1, 1, 1) if glow else [c / 255 for c in NAVY])); ctx.stroke()
+            ctx.set_line_width(12 if (glow or lit) else 8); ctx.set_source_rgb(*((1, 1, 1) if (glow or lit) else [c / 255 for c in NAVY])); ctx.stroke()
         return cairo_layer(pw + 60, ph + 60, dr)
     panels = [panel_img(i) for i in range(4)]
+    lit_panels = [panel_img(i, lit=True) for i in range(4)]
     glow_panel = panel_img(answer - 1, glow=True)
     nums = [text_img(str(i + 1), 92, sw=12) for i in range(4)]
+    follow = text_img('FOLLOW FOR TOMORROW\'S RESCUE', 44, fill=(255, 214, 40), sw=7, maxw=W - 80)
     bottom = np.zeros((H - SEAM, W, 3), np.float32) + np.array(NAVY, np.float32)
     yy = np.linspace(0, 1, H - SEAM)[:, None, None]
     bottom = bottom * (1.15 - 0.35 * yy)
 
-    # embers
     E = 70
     ex, ey, ev, er_, eph = rng.uniform(0, W, E), rng.uniform(0, SEAM, E), rng.uniform(60, 160, E), rng.uniform(2, 5, E), rng.uniform(0, 6.3, E)
-    # rain drops
     R = 160
     rx, ry, rv = rng.uniform(0, W, R), rng.uniform(-SEAM, SEAM, R), rng.uniform(1300, 1900, R)
+    SP = 40
+    sang, sdist, ssz = rng.uniform(0, 6.3, SP), rng.uniform(120, 420, SP), rng.uniform(6, 16, SP)
 
     cap_cache = {}
     def caption(t):
         cur = [c for c in cap if c[1] - 0.05 <= t <= c[2] + 0.35]
+        if not cur and t < T['items']: cur = [c for c in cap if c[3] == 'hook'][:1]   # hook text from frame 0
         if not cur: return None
-        k = cur[-1][3]; idx = cap.index(cur[-1])
+        k = cur[-1][3]
         line = [c for c in cap if c[3] == k]
         j = line.index(cur[-1])
-        a = (j // 3) * 3                                     # show words three at a time
+        a = (j // 3) * 3
         chunk = ' '.join(w for w, *_ in line[a:a + 3]).upper().strip()
         if chunk not in cap_cache: cap_cache[chunk] = text_img(chunk, 104, sw=12, maxw=W - 80)
         return cap_cache[chunk]
 
-    ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                           '-i', wav, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p',
-                           '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out_mp4], stdin=subprocess.PIPE)
-    for f in range(N):
-        t = f / FPS
-        rv_t = smooth((t - REVEAL) / 0.6)                         # 0 before reveal, 1 after
+    def draw(t):
+        rv_t = smooth((t - REVEAL) / 0.6)
+        prog = smooth((t - C0) / 10)
         frame = np.zeros((H, W, 3), np.float32)
         # --- top scene ---
-        zoom = 1 + 0.025 * smooth(t / END)
-        sh = room.shape
-        src = room if rv_t <= 0 else (room * (1 - rv_t) + out_room * rv_t)
+        zoom = 1.0 + 0.03 * smooth(t / END)
+        src = room if rv_t <= 0 or out_room is room else (room * (1 - rv_t) + out_room * rv_t)
         rz = cv2.resize(src, None, fx=zoom, fy=zoom, interpolation=cv2.INTER_LINEAR)
         ox = (rz.shape[1] - W) // 2; oy = (rz.shape[0] - SEAM) // 2
         top = rz[oy:oy + SEAM, ox:ox + W].copy()
-        flick = 1 + (0.07 * math.sin(t * 13) + 0.05 * math.sin(t * 29 + 1) + 0.04 * math.sin(t * 7.3)) * (1 - rv_t)
-        warm = np.array([1.0, 0.92, 0.85])
-        top = top * flick * (warm * (1 - rv_t) + np.array([1.0, 1.0, 1.0]) * rv_t)
-        if rv_t > 0:                                           # steam puffs rising where the fire was
+        danger = 1 - rv_t
+        if fx == 'fire':
+            flick = 1 + (0.07 * math.sin(t * 13) + 0.05 * math.sin(t * 29 + 1) + 0.04 * math.sin(t * 7.3)) * danger
+            top = top * flick * (np.array([1.0, 0.92, 0.85]) * danger + rv_t)
+        elif fx == 'heat':
+            p = 1 + 0.05 * math.sin(t * 2.4) * danger
+            top = top * p * (np.array([1.06, 0.98, 0.88]) * danger + np.array([0.96, 1.0, 1.06]) * rv_t)
+        if C0 + 7 <= t < REVEAL:                          # urgency: red pulse in the last 3 seconds
+            p = 0.5 + 0.5 * math.sin((t - C0 - 7) * 2 * math.pi * 2)
+            top = top * (1 - 0.12 * p) + np.array([255, 40, 20]) * 0.12 * p
+        if fx == 'fire' and rv_t > 0:
             sl = np.zeros((SEAM, W), np.float32)
             for (sx, sy, sr, sd) in steam:
                 a = t - REVEAL - sd
                 if a <= 0 or a > 2.6: continue
-                cv2.circle(sl, (int(sx), int(sy - 70 * a)), int(sr * (0.6 + 0.5 * a)), float(0.5 * math.sin(a / 2.6 * math.pi)), -1, cv2.LINE_AA)
+                cv2.circle(sl, (int(sx), int(sy - 70 * a)), int(sr * (0.6 + 0.5 * a)), float(0.4 * math.sin(a / 2.6 * math.pi)), -1, cv2.LINE_AA)
             sl = cv2.GaussianBlur(sl, (0, 0), 18)[..., None]
             top = top * (1 - sl) + 235 * sl
-        # urgency: red pulse in the last 3 seconds
-        if C0 + 7 <= t < REVEAL:
-            p = 0.5 + 0.5 * math.sin((t - C0 - 7) * 2 * math.pi * 2)
-            top = top * (1 - 0.12 * p) + np.array([255, 40, 20]) * 0.12 * p
-        # puppy: tremble before, settle after
-        trem = (1 - rv_t) * (1 + 1.5 * smooth((t - C0) / 10))
-        ang = trem * 1.8 * math.sin(t * 38)
+        # hero: tremble and the scene's own danger motion, then happy after the reveal
+        trem = danger * (1 + 1.5 * prog)
+        ang = trem * 1.8 * math.sin(t * 38) + (danger * 6 * math.sin(t * 3.1) if fx == 'wind' else 0)
         sc = 1 + 0.015 * math.sin(t * 3.2) + 0.04 * rv_t * math.sin(min(max(t - REVEAL, 0), 0.6) / 0.6 * math.pi)
-        hp = transform(happy if t >= REVEAL + 0.25 else hero, sc, ang)
-        hx = W // 2 - hp.shape[1] // 2 + int(trem * 3 * math.sin(t * 51))
-        hy = SEAM - hp.shape[0] - 10 + int(-18 * rv_t * abs(math.sin(min(max(t - REVEAL - 0.6, 0), 1.2) * 2 * math.pi)))
+        dx = dy = 0.0
+        if fx == 'space':
+            sc *= 1 - 0.28 * prog * danger; dx = -230 * prog * danger; dy = -40 * prog * danger + 10 * math.sin(t * 1.3)
+        elif fx == 'sink':
+            dy = 190 * prog * danger
+        elif fx == 'flop':
+            dy = -40 * abs(math.sin(t * 5.5)) * danger
+        pose = happy if t >= REVEAL + 0.25 else hero
+        hp = transform(pose, sc, ang)
+        hx = W // 2 - hp.shape[1] // 2 + int(dx + trem * 3 * math.sin(t * 51))
+        hy = SEAM - hp.shape[0] - 10 + int(dy - 18 * rv_t * abs(math.sin(min(max(t - REVEAL - 0.6, 0), 1.2) * 2 * math.pi)))
+        if fx == 'space': hy -= 120
         over(top, hp, hx, hy)
-        # embers (fade out after reveal) / rain (after reveal)
-        if rv_t < 1:
-            for i in range(E):
-                y = (ey[i] - ev[i] * t) % SEAM; x = ex[i] + 14 * math.sin(t * 2 + eph[i])
-                cv2.circle(top, (int(x), int(y)), int(er_[i]), (255, 190 - 60 * (i % 3 == 0), 60), -1, cv2.LINE_AA)
-        if t >= REVEAL - 0.1:
+        # scene particles
+        if danger > 0.01:
+            if fx == 'fire':
+                for i in range(E):
+                    y = (ey[i] - ev[i] * t) % SEAM; x = ex[i] + 14 * math.sin(t * 2 + eph[i])
+                    cv2.circle(top, (int(x), int(y)), int(er_[i]), (255, 190 - 60 * (i % 3 == 0), 60), -1, cv2.LINE_AA)
+            elif fx == 'wind':
+                for i in range(E):
+                    x = (ex[i] + ev[i] * 6 * t) % (W + 100) - 50; y = (ey[i] + 40 * math.sin(t * 3 + eph[i])) % SEAM
+                    cv2.line(top, (int(x), int(y)), (int(x - 26), int(y - 6)), (120, 105, 90), int(er_[i]), cv2.LINE_AA)
+            elif fx == 'space':
+                for i in range(E // 2):
+                    a = 0.5 + 0.5 * math.sin(t * 3 + eph[i])
+                    cv2.circle(top, (int(ex[i]), int(ey[i])), 2, (255 * a, 255 * a, 255 * a), -1, cv2.LINE_AA)
+            elif fx == 'heat':
+                for i in range(E // 2):
+                    y = (ey[i] - ev[i] * 0.5 * t) % SEAM; x = ex[i] + 20 * math.sin(t * 1.5 + eph[i])
+                    cv2.circle(top, (int(x), int(y)), 2, (255, 230, 170), -1, cv2.LINE_AA)
+        if fx == 'fire' and t >= REVEAL - 0.1:
             k = smooth((t - REVEAL + 0.1) / 0.4)
             for i in range(R):
-                y = (ry[i] + rv[i] * (t - REVEAL)) % (SEAM + 60) - 60; x = rx[i] - 0.18 * (y)
+                y = (ry[i] + rv[i] * (t - REVEAL)) % (SEAM + 60) - 60; x = rx[i] - 0.18 * y
                 cv2.line(top, (int(x), int(y)), (int(x - 6), int(y + 34)), (200, 225, 255), 2, cv2.LINE_AA)
             top = top * (1 - 0.1 * k) + np.array([120, 150, 200]) * 0.1 * k
+        # reveal: sparkle burst around the hero
+        a = t - REVEAL - 0.2
+        if 0 < a < 1.1:
+            cx_, cy_ = W // 2, int(SEAM * 0.55)
+            for i in range(SP):
+                r_ = sdist[i] * smooth(a / 0.8); al = 1 - a / 1.1
+                x = int(cx_ + r_ * math.cos(sang[i])); y = int(cy_ + r_ * math.sin(sang[i]) * 0.8)
+                s_ = int(ssz[i] * al) + 1
+                cv2.line(top, (x - s_, y), (x + s_, y), (255, 245, 180), 3, cv2.LINE_AA)
+                cv2.line(top, (x, y - s_), (x, y + s_), (255, 245, 180), 3, cv2.LINE_AA)
         frame[:SEAM] = top
-        # --- bottom panels ---
+        # --- bottom panels (on screen from frame 0) ---
         frame[SEAM:] = bottom
         for i, (bx, by) in enumerate(boxes):
-            k = ease_out_back((t - pop[i]) / 0.35) if t >= pop[i] else 0
-            if k <= 0.02: continue
             right = (i == answer - 1)
             dim = rv_t if not right else 0
-            grow = 1 + 0.07 * rv_t * (1 if right else -0.6)
-            s_ = max(0.01, k * grow)
-            pimg = glow_panel if (right and rv_t > 0) else panels[i]
-            P = transform(pimg, s_, 0) if s_ != 1 else pimg
+            k_in = 1.0                                                   # panels sit in place from frame 0
+            named = max(0.0, 1 - abs(t - hl[i] - 0.15) / 0.35) if t < REVEAL else 0.0
+            grow = (1 + 0.07 * rv_t * (1 if right else -0.6)) * (1 + 0.07 * named)
+            s_ = max(0.6, k_in) * grow
+            pimg = glow_panel if (right and rv_t > 0) else (lit_panels[i] if named > 0.3 else panels[i])
+            P = transform(pimg, s_, 0) if abs(s_ - 1) > 1e-3 else pimg
             cx, cy = bx + pw // 2, by + ph // 2
             over(frame, P, cx - P.shape[1] // 2, cy - P.shape[0] // 2, alpha=1 - 0.55 * dim)
-            bob = 8 * math.sin(t * 2.6 + i * 1.3)
-            it = items[i]
-            if s_ != 1: it = transform(it, s_, 0)
-            over(frame, it, cx - it.shape[1] // 2, cy - it.shape[0] // 2 + 18 + int(bob * (1 - dim)), alpha=1 - 0.6 * dim)
-            n = nums[i]
-            if k > 0.05:
-                over(frame, n, bx + 22, by + 10, alpha=min(1, k) * (1 - 0.5 * dim))
-            if dim > 0:   # grey out wrong answers
+            if right and REVEAL <= t < REVEAL + 0.6:
+                # the right item flies up into the scene
+                f_ = smooth((t - REVEAL) / 0.5)
+                it = transform(items[i], 1 + 0.4 * f_, 0)
+                tx, ty = cx + (W // 2 - cx) * f_, cy + (SEAM * 0.6 - cy) * f_
+                over(frame, it, int(tx - it.shape[1] // 2), int(ty - it.shape[0] // 2), alpha=1 - smooth((t - REVEAL - 0.3) / 0.3))
+            else:
+                bob = 8 * math.sin(t * 2.6 + i * 1.3)
+                it = items[i] if abs(s_ - 1) < 1e-3 else transform(items[i], s_, 0)
+                over(frame, it, cx - it.shape[1] // 2, cy - it.shape[0] // 2 + 18 + int(bob * (1 - dim)), alpha=1 - 0.6 * dim)
+            over(frame, nums[i], bx + 22, by + 10, alpha=1 - 0.5 * dim)
+            if dim > 0:
                 reg = frame[by:by + ph, bx:bx + pw]
                 g = reg.mean(axis=2, keepdims=True)
                 frame[by:by + ph, bx:bx + pw] = reg * (1 - 0.5 * dim) + g * 0.35 * dim
@@ -346,8 +393,7 @@ def main(d, out_mp4):
             ctx.arc(c, c, R_ + 14, 0, 2 * math.pi); ctx.set_source_rgb(*[v / 255 for v in NAVY]); ctx.fill()
             ctx.set_line_width(16)
             ctx.arc(c, c, R_, 0, 2 * math.pi); ctx.set_source_rgba(1, 1, 1, 0.18); ctx.stroke()
-            frac = 0 if t < C0 else max(0, min(1, rem / 10))
-            if t < C0: frac = 1
+            frac = 1 if t < C0 else max(0, min(1, rem / 10))
             hot = rem <= 3 and t >= C0
             ctx.set_source_rgb(*((1, 0.25, 0.2) if hot else (1, 0.48, 0)))
             if frac > 0:
@@ -355,21 +401,35 @@ def main(d, out_mp4):
         if t < REVEAL + 0.4:
             rl = cairo_layer(210, 210, ring_draw)
             pulse = 1 + (0.08 * max(0, 1 - ((t - C0) % 1) * 4) if t >= C0 else 0)
-            fade = 1 - smooth((t - REVEAL) / 0.4)
+            fd = 1 - smooth((t - REVEAL) / 0.4)
             n = 10 if t < C0 else max(0, math.ceil(rem))
             num = text_img(str(n), 96, fill=(255, 255, 255), sw=0)
             rl2 = transform(rl, pulse, 0)
-            over(frame, rl2, W // 2 - rl2.shape[1] // 2, SEAM - rl2.shape[0] // 2, alpha=fade)
-            over(frame, num, W // 2 - num.shape[1] // 2, SEAM - num.shape[0] // 2 - 4, alpha=fade)
-        # --- logo bug + caption ---
+            over(frame, rl2, W // 2 - rl2.shape[1] // 2, SEAM - rl2.shape[0] // 2, alpha=fd)
+            over(frame, num, W // 2 - num.shape[1] // 2, SEAM - num.shape[0] // 2 - 4, alpha=fd)
+        # --- logo bug, caption, follow prompt ---
         over(frame, ring, W - ring.shape[1] - 26, 26, alpha=0.95)
         ci = caption(t)
         if ci is not None:
             over(frame, ci, W // 2 - ci.shape[1] // 2, 150)
+        if t >= T['win']:
+            over(frame, follow, W // 2 - follow.shape[1] // 2, H - follow.shape[0] - 8, alpha=smooth((t - T['win']) / 0.3))
+        return frame
+
+    first = draw(0.0)
+    ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                           '-i', wav, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p',
+                           '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out_mp4], stdin=subprocess.PIPE)
+    for f in range(N):
+        t = f / FPS
+        frame = first if f == 0 else draw(t)
+        if t > END - LOOP:
+            k = smooth((t - (END - LOOP)) / LOOP)
+            frame = frame * (1 - k) + first * k
         ff.stdin.write(np.clip(frame, 0, 255).astype(np.uint8).tobytes())
     ff.stdin.close(); ff.wait()
     os.remove(wav)
-    json.dump({'C0': C0, 'REVEAL': REVEAL, 'END': END, 'T': T, 'pop': pop}, open(out_mp4 + '.timing.json', 'w'), indent=1)
+    json.dump({'C0': C0, 'REVEAL': REVEAL, 'END': END, 'T': T, 'highlights': hl}, open(out_mp4 + '.timing.json', 'w'), indent=1)
     print('wrote', out_mp4, f'{END:.1f}s')
 
 
