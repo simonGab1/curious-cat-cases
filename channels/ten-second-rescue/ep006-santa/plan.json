@@ -1,0 +1,111 @@
+{
+  "id": "ep006-santa",
+  "idea": "santa-chimney",
+  "channel": "Ten Second Rescue",
+  "style": "Designer vinyl toy style: smooth matte plastic, chunky rounded proportions, big glossy eyes, soft studio light.",
+  "fx": "flop",
+  "answer": 2,
+  "hero_size": 560,
+  "item_words": [
+    "plunger",
+    "butter",
+    "ladder",
+    "cookie"
+  ],
+  "art": [
+    {
+      "id": "room",
+      "kind": "background",
+      "size": "2048x1824",
+      "prompt": "A snowy rooftop on a winter night: snow-covered roof tiles, a clear empty patch of roof in the lower middle where a chimney and character will stand, snow falling, a starry sky, warm window light glowing from the house below, an empty wooden sleigh parked at the roof edge. No people, no Santa, no reindeer, no animals, no chimney in the centre, no text, no logos."
+    },
+    {
+      "id": "puppy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "Santa Claus with a white beard and red suit, stuck waist-deep in the top of a brick chimney, arms flailing, worried face. Full figure and the whole chimney top visible, centred. Generic Santa, no logos or brand marks, no reindeer."
+    },
+    {
+      "id": "puppy_happy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "reference": "puppy",
+      "prompt": "The same Santa Claus from the reference image, same face and suit, now sliding happily down into the chimney with a big laugh, a stick of butter in one hand, only his top half and waving arm still showing. Centred."
+    },
+    {
+      "id": "item1",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A red rubber sink plunger with a wooden handle. Single object, centred."
+    },
+    {
+      "id": "item2",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A stick of butter on a small paper wrapper, partly unwrapped. Single object, centred."
+    },
+    {
+      "id": "item3",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A short wooden ladder. Single object, centred."
+    },
+    {
+      "id": "item4",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A big chocolate chip cookie. Single object, centred."
+    }
+  ],
+  "voice": "RVdyKCVrUbml5wWND689",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Santa's stuck in the chimney!"
+    },
+    {
+      "id": "items",
+      "text": "A plunger... butter... a ladder... or a cookie?"
+    },
+    {
+      "id": "tease",
+      "text": "Only one gets him down."
+    },
+    {
+      "id": "count",
+      "text": "Three... two... one!"
+    },
+    {
+      "id": "reveal",
+      "text": "Number two! Butter makes him slippery, so he slides right down."
+    },
+    {
+      "id": "win",
+      "text": "Did you get it? Comment your number!"
+    }
+  ],
+  "youtube": {
+    "title": "Santa Is Stuck in the Chimney\u2026 Only 1 Gets Him Down! \ud83c\udf85\ud83c\udf84",
+    "description": "Santa is stuck halfway down the chimney with 10 seconds left. Only ONE of these gets him down. Comment your number before the reveal! \ud83d\udc47\n\n#shorts #christmas #santa #puzzle #brainteaser #tensecondrescue",
+    "tags": [
+      "christmas",
+      "santa",
+      "puzzle",
+      "brain teaser",
+      "riddle",
+      "choose the right item",
+      "10 second challenge",
+      "ten second rescue",
+      "christmas puzzle"
+    ],
+    "publish_at": "2026-12-25T12:00:00-05:00"
+  },
+  "status": "approved by growth review",
+  "applied_insights": [
+    "editor: hook under 1.5 s",
+    "editor: 18-20 s loop ending",
+    "ideas: tempting wrong answer (plunger)",
+    "growth review 2026-12-19: all 13 changes applied (insights/reviews/ep006-santa.md)",
+    "note: holiday outlier, keep out of the hook-and-loop experiment"
+  ]
+}
