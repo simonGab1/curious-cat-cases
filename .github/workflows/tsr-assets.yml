@@ -36,6 +36,7 @@ jobs:
         if: always()
         run: |
           git config user.name "tsr-bot"; git config user.email "tsr-bot@users.noreply.github.com"
-          git add "$DIR/out" "$DIR"/video.mp4* || true
+          git add "$DIR/out"
+          for f in "$DIR"/video.mp4 "$DIR"/video.mp4.timing.json; do [ -f "$f" ] && git add "$f"; done
           git commit -m "[tsr-bot] assets and render for $DIR" || exit 0
           git pull --rebase -q origin ten-second-rescue && git push origin HEAD:ten-second-rescue
