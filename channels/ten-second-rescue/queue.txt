@@ -1,1 +1,2 @@
 channels/ten-second-rescue/ep006-santa
+# items repainted without faces

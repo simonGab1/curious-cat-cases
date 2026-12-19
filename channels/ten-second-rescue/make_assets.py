@@ -44,6 +44,8 @@ def main(d):
         if os.path.exists(path): continue
         cut = a['kind'] == 'cutout'
         prompt = (a.get('style') or plan['style']) + ' ' + a['prompt'] + (CUTOUT if cut else BACKGROUND)
+        if a['id'].startswith('item'):   # items are plain objects: faces make it look like a kids' video and can hint the answer
+            prompt += ' A plain ordinary object: no face, no eyes, no mouth, no cartoon features.'
         print('painting', a['id'])
         ref = None
         if a.get('reference'):
