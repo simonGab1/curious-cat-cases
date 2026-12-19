@@ -59,6 +59,11 @@
     "id": "C5",
     "ok": true,
     "detail": "new cutouts are clean"
+   },
+   {
+    "id": "T3",
+    "ok": true,
+    "detail": "title box y 420-906, x 98-981"
    }
   ],
   "auto_at": "2026-12-15T12:37:40Z",
@@ -136,5 +141,6 @@
   ],
   "passed_at": "2026-12-15T13:10:00Z",
   "by": "qa reviewer"
- }
+ },
+ "thumbnail_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/thumbnails/007-voynich-manuscript.jpg"
 }

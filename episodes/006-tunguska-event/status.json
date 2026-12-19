@@ -59,6 +59,11 @@
     "id": "C5",
     "ok": true,
     "detail": "new cutouts are clean"
+   },
+   {
+    "id": "T3",
+    "ok": true,
+    "detail": "title box y 420-729, x 103-976"
    }
   ],
   "auto_at": "2026-12-16T01:30:01Z",
@@ -141,5 +146,6 @@
   ],
   "passed_at": "2026-12-16T01:50:00Z",
   "by": "qa reviewer"
- }
+ },
+ "thumbnail_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/thumbnails/006-tunguska-event.jpg"
 }

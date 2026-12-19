@@ -53,11 +53,17 @@
     "id": "V2",
     "ok": true,
     "detail": "no flat empty areas in the lower frame"
+   },
+   {
+    "id": "T3",
+    "ok": true,
+    "detail": "title box y 420-906, x 110-969"
    }
   ],
   "auto_at": "2026-12-15T06:26:48Z",
   "visual": "all items pass: vultures fly as birds, Hex on the farm fence, 79.0 s",
   "passed_at": "2026-12-15T10:41:31Z",
   "by": "Claude (manual QA)"
- }
+ },
+ "thumbnail_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/thumbnails/003-kentucky-meat-shower.jpg"
 }
