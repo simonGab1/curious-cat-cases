@@ -1,0 +1,59 @@
+{
+    "date": "2026-12-19",
+    "data_as_of": "2026-12-19",
+    "channel": {
+        "videos": 1,
+        "views_28d": 172,
+        "median_views": 172,
+        "stayed_proxy": 0.32,
+        "avg_view_pct": 1.79,
+        "comments_per_1k": 11.6,
+        "followers": 0
+    },
+    "videos": [
+        {
+            "id": "2W8SWkOwHJA",
+            "title": "The Puppy Has 10 Seconds\u2026 Which One Saves Him? \ud83d\udc36\ud83d\udd25",
+            "views": 172,
+            "stayed_proxy": 0.32,
+            "avg_view_pct": 1.79,
+            "biggest_drop": "last quarter: reveal explanation and win line",
+            "comments_per_1k": 11.6,
+            "verdict": "good rewatching, weak first second"
+        }
+    ],
+    "recommendations": [
+        {
+            "for": "editor",
+            "change": "Show panels, the running timer and the question from frame one; hook line under 1 s",
+            "why": "68% of plays stopped in the first seconds",
+            "evidence": "engaged_views 41 of 129",
+            "confidence": "low"
+        },
+        {
+            "for": "editor",
+            "change": "Cut the ending to one reveal line and a quick prompt, loop back to the first frame; aim for 18-20 s",
+            "why": "Viewers rewatch, and most of the drop is after the reveal",
+            "evidence": "avg view % 179; watch ratio falls from 1.68 to 1.34 in the last quarter",
+            "confidence": "low"
+        },
+        {
+            "for": "ideas",
+            "change": "Keep a tempting wrong answer in every puzzle",
+            "why": "Both comments argued for the wrong answer",
+            "evidence": "2 of 2 comments said 1",
+            "confidence": "low"
+        }
+    ],
+    "experiments": [
+        {
+            "name": "hook-and-loop",
+            "change": "frame-one panels and timer, hook under 1 s, 18-20 s loop ending",
+            "videos_needed": 3,
+            "decides_on": "stayed proxy and average view %",
+            "status": "open",
+            "result": ""
+        }
+    ],
+    "comment_reply_drafts": []
+}
