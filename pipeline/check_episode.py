@@ -7,7 +7,6 @@ import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KINDS = ('sky', 'far', 'ground', 'near')
 MOVES = {'push', 'pushFast', 'pull', 'panL', 'panR', 'rise', 'drop', 'hold'}
-SIGNOFF = 'Case closed. Hex out.'
 
 
 def norm(t):
@@ -28,9 +27,13 @@ def check(path):
     if 'Sources:' not in E.get('description', '') and not E.get('test'):
         bad.append('description must contain a "Sources:" line')
     script = E.get('script', '')
-    if not script.rstrip().endswith(SIGNOFF): bad.append('script must end with the sign-off')
+    if 'hex out' in script.lower(): bad.append('no sign-off: end on the twist line so the Short loops (owner, 2026-12-20)')
     words = len(script.split())
-    if not 130 <= words <= 210: bad.append(f'script is {words} words (aim for 150-185)')
+    if not 85 <= words <= 135: bad.append(f'script is {words} words (aim for 95-125, 35-45 s)')
+    first = re.split(r'(?<=[.?!])\s+', script.strip())[0] if script.strip() else ''
+    if len(first.split()) > 10: bad.append(f'hook is {len(first.split())} words: the first sentence must be at most 8 words (H1)')
+    if not E.get('test') and not (E.get('thumbnail') or {}).get('text'):
+        bad.append('thumbnail.text is required: it is the hook drawn over the first 2.5 s (H1)')
 
     new = {kl: {a['id']: a for a in E.get(kl, [])} for kl in ('new_elements', 'new_cast', 'new_props')}
     have_el = set(idx.get('elements', {})) | set(new['new_elements'])
@@ -72,8 +75,13 @@ def check(path):
             zooms += 1
             if not (s.get('cast') or p): bad.append(f'shot {i}: zoom only on a shot with a cast member or prop')
     if zooms > 3: bad.append(f'{zooms} close-ups (at most 3)')
-    if E.get('shots') and not norm(E['shots'][-1].get('cue', '')) == norm('Case closed'):
-        bad.append('last shot must be the sign-off, cue "Case closed", with Hex on screen')
+    shots0 = E.get('shots', [])
+    if shots0 and norm(shots0[-1].get('cue', '')) == norm('Case closed'):
+        bad.append('no sign-off shot: the last shot is the twist line (loop)')
+    if shots0 and not any(s.get('hex') for s in shots0[1:3]):
+        bad.append('Hex must react in shot 1 or 2 (first 3 seconds), "hex": {"mood": "wide"} (H1)')
+    if shots0 and shots0[0].get('move', 'push') in ('pull', 'hold', 'panL', 'panR'):
+        bad.append('shot 0 must hit hard: use "pushFast" (or "push") on the most striking picture, not a calm move (H1)')
     # QA C8 (eps 005, 006, 008, 009): Hex appears in the story's own settings, not a stock scene from another
     # episode. A Hex scene is fine if its distant land (or, without one, its ground) is used by a story shot.
     shots, scenes = E.get('shots', []), E.get('scenes', {})
@@ -85,7 +93,7 @@ def check(path):
             bad.append(f'shot {i + 1} ("{s.get("cue")}"): Hex is in scene "{s.get("scene")}", a place no story shot shows; '
                        f'put him in one of the episode\'s own settings ({", ".join(sorted(story)) or "none"})')
     n = len(E.get('shots', []))
-    if n and not 14 <= n <= 32: bad.append(f'{n} shots (aim for one every 2-4 s: about 18-28)')
+    if n and not 9 <= n <= 24: bad.append(f'{n} shots (aim for one every 2-4 s: about 12-20)')
     return bad
 
 

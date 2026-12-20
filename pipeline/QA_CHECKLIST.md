@@ -11,9 +11,11 @@ A video goes to "Waiting for your review" only when every item passes.
 
 | ID | Check | Where | Came from |
 |---|---|---|---|
-| S1 | The script ends with "Case closed. Hex out." and the last shot shows Hex, smug | pre + auto | Ep 002: the sign-off was missing |
+| S1 | No sign-off: the script ends on its twist or answer line, written to flow back into the hook when the Short loops ("Case closed. Hex out." retired) | pre + auto | Owner, 2026-12-20 (replaces the old sign-off rule from ep 002) |
+| H1 | Opening stops the scroll: hook line at most 8 words, shot 0 the most striking picture with a fast push, the hook text (`thumbnail.text`) on screen for the first 2.5 s, Hex reacting in shot 1 or 2 | pre (`check_episode.py`) + auto (`plan_edit` forces a fast first move, `finish.py` draws the hook) + visual | Owner, 2026-12-20, from the analyst's review: calm wide openings, Hex only at the end |
+| L1 | Clean loop: the video ends within 0.5 s of the last word, no fade, no silent tail | auto (`qa_video.py`) | Owner, 2026-12-20 |
 | S2 | Real story: at least two reliable sources, every fact traceable to them, description has a "Sources:" line | pre + visual (spot-check one fact) | Owner, 2026-12-13: real stories only |
-| S3 | Script 150-185 words; video 50-82 s (aim 60-70). Count the pauses too: many one- or two-word sentences add seconds the word count misses | pre + auto (machine check wanted: duration estimate with sentence pauses, see qa_history "Needs the owner") | Scripts 003/004 ran long; ep 006: 166 words but 82.6 s |
+| S3 | Script 95-125 words; video 28-52 s (aim 35-45, owner 2026-12-20). Count the pauses too: many one- or two-word sentences add seconds the word count misses | pre + auto (machine check wanted: duration estimate with sentence pauses, see qa_history "Needs the owner") | Scripts 003/004 ran long; ep 006: 166 words but 82.6 s |
 | P1 | Picture follows the words: each shot shows what its line says (the clock reads the time said, the person named is on screen) | pre (cues) + visual | Ep 001 felt out of sync |
 | P2 | Cuts land slightly before the word, never late; captions match the voice | auto (plan_edit lead) + visual | Ep 001 felt out of sync |
 | P3 | Everything that moves is a cutout that moves; nothing frozen in a background that should move | visual | Ep 001 test: freighter painted into the sea |
@@ -27,7 +29,7 @@ A video goes to "Waiting for your review" only when every item passes.
 | C8 | Hex appears in the story's own settings, never a stock scene from another episode | auto (`check_episode.py`) + visual | Eps 006, 008, 009: Hex on episode 001's lighthouse pier in Siberia, Greece and Death Valley |
 | C9 | Nothing floats: walls, logs, stages, tables and boards under props rest on the ground or run off the frame edge; no slab with the street or ground visible beneath it | auto (at painting: a solid near frame, such as a wall, log, ledge or desk, must cover the bottom 5% of its picture; one repaint, then flagged) + visual | Ep 005: stone wall, band stage and bread board hovering over the street |
 | C10 | Hex is drawn whole and in front of the scene: never just a head and hat above the horizon with his body hidden behind the ground | auto (seats come only from near frames, never the ground's top edge; a standing Hex takes the ground's depth and layer) + visual | Ep 006: Hex a floating head over the taiga in all three Hex shots; ep 009 again on Racetrack Playa |
-| S4 | Voice length within the limit before rendering | auto (`produce.voice`: over 80 s stops before the render) | Eps 005, 006, 008: 82.2-83.1 s found only after an hour of rendering |
+| S4 | Voice length within the limit before rendering | auto (`produce.voice`: over 50 s stops before the render) | Eps 005, 006, 008: 82.2-83.1 s found only after an hour of rendering |
 | T1 | Captions readable, never over Hex's face, keywords in gold | visual | Format rule |
 | T2 | Captions lift above Hex in every Hex shot, including scenes with no seat where he stands on the ground | auto (`plan_edit` lifts captions over a standing Hex too) + visual | Ep 007: "Theories?", "Wait", "Hex out" over Hex's eyes in the seatless study; ep 008 again in the seatless museum |
 | T3 | Thumbnail: a 1080x1920 image whose title sits in the centre square (y 420-1500), which no platform crops; Hex and the subject inside the 3:4 profile-grid band (y 240-1680) | auto (`thumbnail.check`) + visual | Owner, 2026-12-19: one thumbnail for YouTube, TikTok and Instagram |

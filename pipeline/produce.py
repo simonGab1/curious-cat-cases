@@ -242,8 +242,8 @@ def voice(ep, E):
     log(f'voice {t_new:.1f}s, {len(words)} words')
     # QA S3/F2: the finished video runs about 1.5 s longer than the voice; the limit is 82 s. Stop here,
     # before an hour of rendering, rather than at the quality check (eps 005, 006, 008 failed F2)
-    if t_new > 80.0:
-        raise RuntimeError(f'voice runs {t_new:.1f} s, over the 80 s limit (QA S3): cut a line from the script; '
+    if t_new > 50.0:
+        raise RuntimeError(f'voice runs {t_new:.1f} s, over the 50 s limit (QA S3): cut a line from the script; '
                            f'the recording is kept, so only the new script costs voice credits')
 
 
@@ -258,21 +258,20 @@ def paint_detail(E):
         return None
 
 
-SIGNOFF = 'Case closed. Hex out.'
 MAX_ZOOMS, MAX_ZOOM = 3, 1.35
 
 
 def normalize(ep, E):
     """House rules enforced on every episode, whoever wrote it:
-    - the script ends with Hex's sign-off, on a final shot with Hex on screen, smug
+    - no sign-off (owner, 2026-12-20: the Short ends on its twist line so it loops); an old-style
+      "Case closed. Hex out." line and its shot are removed
     - close-ups only on something named (a cast member or prop in the shot), at most 3, no deeper than 1.35x"""
     changed = False
-    if not E['script'].rstrip().endswith(SIGNOFF):
-        E['script'] = E['script'].rstrip() + ' ' + SIGNOFF; changed = True
-    if not any(norm_cue(s['cue']).startswith('case closed') for s in E['shots']):
-        hexed = [s for s in E['shots'] if s.get('hex') and not s['scene'].startswith('insert:')]
-        scene = hexed[-1]['scene'] if hexed else E['shots'][0]['scene']
-        E['shots'].append({'cue': 'Case closed', 'scene': scene, 'move': 'hold', 'hex': {'mood': 'smug'}}); changed = True
+    old = 'Case closed. Hex out.'
+    if E['script'].rstrip().endswith(old):
+        E['script'] = E['script'].rstrip()[:-len(old)].rstrip(); changed = True
+    if len(E['shots']) > 1 and norm_cue(E['shots'][-1]['cue']).startswith('case closed'):
+        E['shots'].pop(); changed = True
     zooms = 0
     for s in E['shots']:
         if s.get('zoom', 1) <= 1: continue
@@ -282,7 +281,7 @@ def normalize(ep, E):
         zooms += 1
     if changed:
         json.dump(E, open(os.path.join(ep, 'episode.json'), 'w'), indent=1)
-        log('house rules applied (sign-off / close-ups)')
+        log('house rules applied (no sign-off / close-ups)')
     return E
 
 
