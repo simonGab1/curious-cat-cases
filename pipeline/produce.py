@@ -322,6 +322,9 @@ def produce(ep):
                            detail=f'{total:.0f} s of video', **base)
             if p.wait(): raise RuntimeError('render failed')
         report(eid, stage='finishing', progress=0.0, **base)
+        log('music and sound effects')
+        try: run('python3', os.path.join(R, 'sound.py'), ep)
+        except Exception as e: log('sound design failed, plain ambience instead:', e)   # never blocks an episode
         log('captions and mix'); run('python3', os.path.join(R, 'finish.py'), ep)
         report(eid, stage='uploading', progress=0.0, **base)
         os.environ.update(R2_ACCOUNT_ID=CFG['r2_account_id'], R2_BUCKET=CFG['r2_bucket'], R2_PUBLIC_BASE=CFG['r2_public_base'])

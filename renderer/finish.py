@@ -53,11 +53,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 cpath = os.path.join(ep, 'captions.ass'); open(cpath, 'w').write(ass)
 
 out = os.path.join(ep, 'final.mp4')
+snd = os.path.join(ep, 'audio', 'sound.wav')          # music + effects from sound.py; plain ambience if missing
+bed_in = ['-i', snd] if os.path.exists(snd) else ['-f', 'lavfi', '-t', str(total), '-i', 'anoisesrc=color=brown:amplitude=0.5:seed=4']
+bed_fx = '[2]volume=1.0[bg];' if os.path.exists(snd) else '[2]lowpass=f=380,highpass=f=40,tremolo=f=0.12:d=0.5,volume=0.09[bg];'
 for crf in (20, 23, 26):
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', frames, '-i', os.path.join(ep, 'audio', 'voice.wav'),
-                    '-f', 'lavfi', '-t', str(total), '-i', 'anoisesrc=color=brown:amplitude=0.5:seed=4',
+                    *bed_in,
                     '-filter_complex',
-                    f"[2]lowpass=f=380,highpass=f=40,tremolo=f=0.12:d=0.5,volume=0.09[bg];"
+                    bed_fx +
                     f"[1]apad[vo];[vo][bg]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[a];"
                     f"[0:v]ass={cpath}:fontsdir={FONTS}[v]",
                     '-map', '[v]', '-map', '[a]', '-t', f'{total:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(crf),

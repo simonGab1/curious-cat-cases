@@ -53,6 +53,12 @@ Rules that follow from it:
 - **Built to loop, no sign-off** (owner, 2026-12-20): "Case closed. Hex out." is retired. The script ends on its
   twist or answer line, worded so it flows back into the first line when the video replays. The video ends right
   after the last word (no fade, no silence tail).
+- **Sound** (owner, 2026-12-20): every episode gets a music bed and sound effects made in code by
+  `renderer/sound.py` (no licences, no cost): a minor-key pad, drone, soft heartbeat and music-box motif (key and
+  motif seeded from the episode id), ducked under Hex's voice, dropping out on "Wait." and never fading (loop).
+  Effects: impact on the hook card, a pop when Hex appears, soft whooshes on cuts, a tape-stop into "Wait.", a
+  riser into the last line, and word cues (clock, bell, storm, explosion, sea, wind). If it fails, the episode
+  still gets the old ambience.
 - **Comment question** for unsolved cases: one short either/or question just before the last line
   ("Hoax, or a real lost language?"), part of the story, never "like and subscribe".
 - **Picture follows the words.** Each shot shows what the narration says during it (say "the keeper
