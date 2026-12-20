@@ -54,7 +54,7 @@ def main():
     ep = sys.argv[1]
     E = json.load(open(os.path.join(ep, 'episode.json')))
     words = json.load(open(os.path.join(ep, 'audio', 'words.json')))
-    total = words[-1]['end'] + 0.6
+    total = words[-1]['end'] + 0.25      # end right after the last word so the Short loops (owner, 2026-12-20)
     shots, wi = [], 0
     for k, s in enumerate(E['shots']):
         i = find_cue(words, s['cue'], wi) if k else 0
@@ -66,7 +66,9 @@ def main():
         W, H = meta['w'], meta['h']
         light = s.get('light') or E.get('scenes_light', {}).get(ref) or 'night'
         g = GRADE.get(light, 0xffffff)
-        out = {'start': round(start, 3), 'end': None, 'loc': loc, 'move': s.get('move', 'push'), 'grade': g,
+        move = s.get('move', 'push')
+        if k == 0 and move in ('push', 'pull', 'hold', 'panL', 'panR'): move = 'pushFast'   # open hard (H1)
+        out = {'start': round(start, 3), 'end': None, 'loc': loc, 'move': move, 'grade': g,
                'cue': s['cue']}
         if s['scene'].startswith('insert:'): out['insert'] = True
         for key in ('zoom', 'focus', 'shake', 'shakeRamp', 'moveScale', 'tint'):
@@ -107,7 +109,7 @@ def main():
     if cur: chunks.append(cur)
     caps = []
     for i, c in enumerate(chunks):
-        st = c[0]['start']; en = min(chunks[i + 1][0]['start'] if i + 1 < len(chunks) else c[-1]['end'] + 0.4, c[-1]['end'] + 0.6)
+        st = c[0]['start']; en = min(chunks[i + 1][0]['start'] if i + 1 < len(chunks) else total, c[-1]['end'] + 0.6)
         shot = next((x for x in shots if x['start'] <= st < x['end']), shots[-1])
         top = hex_top(shot)
         y = 0.775 if top is None or top > 0.80 else max(0.16, top - 0.03)

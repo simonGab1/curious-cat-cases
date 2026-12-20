@@ -8,6 +8,7 @@ import json, os, subprocess, sys
 ep = sys.argv[1]
 frames = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ep, 'ep_frames.mp4')
 caps = json.load(open(os.path.join(ep, 'captions.json')))
+E = json.load(open(os.path.join(ep, 'episode.json')))
 total = json.load(open(os.path.join(ep, 'timeline.json')))['total']
 FONTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts')
 
@@ -22,6 +23,19 @@ for c in caps:
     pop = r'{\an2\pos(540,%d)\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}' % y
     col = r'{\c&H47B5FF&}' if c['gold'] else ''
     ev.append(f"Dialogue: 0,{ts(c['start'])},{ts(c['end'])},Cap,,0,0,0,,{pop}{col}{c['text'].replace(chr(34), '')}")
+# Hook card (owner, 2026-12-20): the thumbnail's hook text over the first 2.5 s, so the first frame stops the scroll
+HOOK_END = 2.5
+th = E.get('thumbnail') or {}
+if th.get('text'):
+    gold = {g.upper() for g in th.get('gold', [])}
+    lines, cur = [], []
+    for w in th['text'].upper().split():              # at most ~12 characters a line at this size
+        if cur and len(' '.join(cur + [w])) > 12: lines.append(cur); cur = []
+        cur.append(w)
+    if cur: lines.append(cur)
+    txt = r'\N'.join(' '.join((r'{\c&H47B5FF&}' + w + r'{\c&HFFFFFF&}') if w.strip('?!.,') in gold else w for w in ln) for ln in lines)
+    pop = r'{\an5\pos(540,560)\fscx70\fscy70\t(0,120,\fscx106\fscy106)\t(120,200,\fscx100\fscy100)\fad(0,180)}'
+    ev.insert(0, f"Dialogue: 1,{ts(0)},{ts(HOOK_END)},Hook,,0,0,0,,{pop}{txt}")
 ass = """[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -30,6 +44,7 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Archivo Black,132,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,2,0,1,11,4,5,60,60,0,1
 Style: Cap,Archivo Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,8,3,2,60,60,430,1
 
 [Events]
@@ -42,7 +57,7 @@ for crf in (20, 23, 26):
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', frames, '-i', os.path.join(ep, 'audio', 'voice.wav'),
                     '-f', 'lavfi', '-t', str(total), '-i', 'anoisesrc=color=brown:amplitude=0.5:seed=4',
                     '-filter_complex',
-                    f"[2]lowpass=f=380,highpass=f=40,tremolo=f=0.12:d=0.5,volume=0.09,afade=t=in:d=1.2,afade=t=out:st={total - 1.2:.2f}:d=1.2[bg];"
+                    f"[2]lowpass=f=380,highpass=f=40,tremolo=f=0.12:d=0.5,volume=0.09[bg];"
                     f"[1]apad[vo];[vo][bg]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[a];"
                     f"[0:v]ass={cpath}:fontsdir={FONTS}[v]",
                     '-map', '[v]', '-map', '[a]', '-t', f'{total:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(crf),

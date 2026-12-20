@@ -45,7 +45,7 @@ def check(ep, video, sheet=None):
     dur = float(fmt.get('duration', 0)); mb = int(fmt.get('size', 0)) / 1e6
     v = next((s for s in streams if s.get('codec_type') == 'video'), {}); has_audio = any(s.get('codec_type') == 'audio' for s in streams)
     res.append(('F1', v.get('width') == 1080 and v.get('height') == 1920, f"{v.get('width')}x{v.get('height')}"))
-    res.append(('F2', 50 <= dur <= 82, f'{dur:.1f} s (aim 60-70, allowed 50-82)'))
+    res.append(('F2', 28 <= dur <= 52, f'{dur:.1f} s (aim 35-45, allowed 28-52)'))
     res.append(('F3', mb < 95, f'{mb:.1f} MB'))
     # sound: present and not silent
     vol = run('ffmpeg', '-hide_banner', '-i', video, '-af', 'volumedetect', '-vn', '-f', 'null', '-')
@@ -59,7 +59,12 @@ def check(ep, video, sheet=None):
     caps = json.load(open(os.path.join(ep, 'captions.json'))) if os.path.exists(os.path.join(ep, 'captions.json')) else []
     texts = [str(c.get('text', '')) for c in (caps if isinstance(caps, list) else caps.get('lines', []))]
     tail = ' '.join(texts[-4:]).lower()
-    res.append(('S1', SIGNOFF in re.sub(r'[^a-z ]', '', tail), 'last captions: ' + ' / '.join(texts[-3:])[:80]))
+    res.append(('S1', SIGNOFF not in re.sub(r'[^a-z ]', '', tail), 'ends on the story, no sign-off; last captions: ' + ' / '.join(texts[-3:])[:80]))
+    # loop: the video stops right after the last word, no silent tail
+    tl = os.path.join(ep, 'timeline.json')
+    if os.path.exists(tl):
+        T = json.load(open(tl)); last = T['words'][-1]['end'] if T.get('words') else 0
+        res.append(('L1', dur - last <= 0.5, f'{dur - last:.2f} s after the last word (at most 0.5 for a clean loop)'))
     # one frame per shot: empty lower frame, and the contact sheet
     edit = json.load(open(os.path.join(ep, 'edit.json'))) if os.path.exists(os.path.join(ep, 'edit.json')) else {'shots': []}
     shots = edit.get('shots', []); cues = [s.get('cue', '') for s in json.load(open(os.path.join(ep, 'episode.json'))).get('shots', [])]

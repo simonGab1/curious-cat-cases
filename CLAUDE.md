@@ -39,8 +39,22 @@ Rules that follow from it:
   (blink, wide eyes, two mouth shapes, hat-tip sway). Smug, dark-humor cozy detective.
 
 ## Format
-- Ricks Clips 7-beat structure, about 60-70 s, hard cuts every 2-4 s, big centered captions
-  (Archivo Black, gold keywords). Captions must not cover Hex's face.
+- **35-45 s** (owner, 2026-12-20, from the analyst's review: retention falls off on 64-80 s videos), about
+  95-125 words, hard cuts every 2-4 s, big centered captions (Archivo Black, gold keywords). Captions must not
+  cover Hex's face.
+- **Stop the scroll in the first 2 seconds** (owner, 2026-12-20):
+  - The first shot is the strangest, most striking picture of the story, close and bright (the thumbnail's shot
+    is a good choice), never a calm wide establishing shot.
+  - The thumbnail's hook text is on screen from frame 1 for about 2.5 s (`finish.py` draws it from
+    `thumbnail.text`).
+  - The first spoken line is at most 8 words and opens a question (the strangest fact), no dates or names first.
+  - Hex appears in the first 3 seconds: shot 1 or 2 shows him reacting (`"mood": "wide"`) in one of the story's
+    own settings, then the story takes over.
+- **Built to loop, no sign-off** (owner, 2026-12-20): "Case closed. Hex out." is retired. The script ends on its
+  twist or answer line, worded so it flows back into the first line when the video replays. The video ends right
+  after the last word (no fade, no silence tail).
+- **Comment question** for unsolved cases: one short either/or question just before the last line
+  ("Hoax, or a real lost language?"), part of the story, never "like and subscribe".
 - **Picture follows the words.** Each shot shows what the narration says during it (say "the keeper
   wrote in his log" -> keeper with logbook on screen; "two a.m." -> clock reading two). Plan shots
   phrase by phrase from the script, not from a fixed list of scenes.
@@ -60,9 +74,7 @@ Rules that follow from it:
   and Instagram Reels, built from the episode's own layers by `pipeline/thumbnail.py`: a 2-5 word hook in Archivo
   Black with one gold word, inside the centre square (y 420-1500, survives every crop), the subject and Hex inside
   the 3:4 profile-grid band (y 240-1680). The control room sets it on YouTube after uploading.
-- **Sign-off**: every script ends with Hex's line "Case closed. Hex out." (after the last story line),
-  with Hex on screen, smug. The channel description names him as Hex. `normalize` adds the line and a final
-  Hex shot if a script forgets it.
+- The channel description names Hex as the channel's detective.
 - **Real stories only** (decided by the channel owner, 2026-12-13), in English. Every episode is a true,
   documented mystery or strange event: researched first, with at least two reliable sources (news archives,
   official reports, books, museum or government pages), listed in `episode.json` under `sources`.

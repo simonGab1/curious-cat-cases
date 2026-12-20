@@ -5,23 +5,32 @@ The control room (artifact slug `467702e0-08b2-47ab-8cff-ff237c4a7c61`) is where
 and approves them; you read and write its database with the claude-artifacts tools `db_get`, `db_list`
 and `db_write` (always read a document's version first and pass it as `ifVersion`).
 
-Read first: `CLAUDE.md` (house rules: real stories only, sources, format, art direction, sign-off) and
+Read first: `CLAUDE.md` (house rules: real stories only, sources, format, hook, loop, art direction) and
 `insights/latest.json` (the analyst's advice).
 
 ## Job 1: write new scripts (when `requests/scripts` has `status: "requested"`)
 
 1. Set the request's `status` to `"working"`.
 2. List `scripts` and every `episodes/*/episode.json` so you never repeat a case.
-3. Pick `count` real, documented mysteries or strange events that suit 60-70 seconds and the channel's
+3. Pick `count` real, documented mysteries or strange events that suit 35-45 seconds and the channel's
    painted, cozy-dark style. Vary them: era, place, sea/land/sky, solved vs unsolved, odd vs eerie.
    Avoid recent tragedies, living private people, and cases whose only sources are forums or listicles.
 4. For each, research with web search and **open** at least two reliable pages (official records,
    museums, government or science agencies, established newspapers or magazines). Every name, date,
    place and number in the script must be on a page you opened.
-5. Write the script (150-185 words), in our own words, in the 7-beat shape:
-   hook (strangest fact, first sentence) → who/where → the impossible detail → escalation →
-   the wild theories → "Wait." turn → the best explanation (labelled as a theory if unsolved) →
-   one dry Hex line → "Case closed. Hex out."
+5. Write the script (95-125 words, 35-45 s), in our own words, in this shape:
+   - **Hook**, at most 8 words: the strangest fact as a curiosity gap ("This book can't be read by anyone
+     alive."). No date, name or "In 1912" first.
+   - **Who/where**, one or two short sentences.
+   - **The impossible detail**, then one escalation.
+   - **Theories**, two or three in one breath, then "Wait." and the turn.
+   - **The answer**, labelled as a theory if unsolved.
+   - **Unsolved cases only:** one either/or comment question ("Hoax, or a real lost language?").
+   - **Last line: the twist, written to loop.** It must lead straight back into the hook when the Short
+     replays. Example: last line "...which is why, six hundred years later," then the hook "This book can't be
+     read by anyone alive." No sign-off: "Case closed. Hex out." is retired (owner, 2026-12-20).
+   - Cut everything that doesn't serve the hook or the answer: extra owners, dates, side theories.
+   - Keep one dry Hex aside if it fits.
 6. Save each to the database as `scripts/<slug>` (slug: lowercase-hyphenated case name), `op: "set"`:
    ```json
    {"id": "<slug>", "title": "<episode title, no #shorts>", "case": "<case name, year>",
@@ -52,11 +61,16 @@ For each, oldest first:
      for looking up. A room is a
      `ground` element with `"template": "backdrop"`. Reuse first. Anything that moves is a prop or cast
      cutout, never painted into a background (CLAUDE.md).
-   - Shots: one every 2-4 seconds of narration (about 18-28), each with a `cue` (the first words of its
+   - **Opening** (owner, 2026-12-20): shot 0 is the strangest, most striking picture of the story, close and
+     bright (`move: "pushFast"`, a prop or cast member filling the frame; the thumbnail's shot is a good pick),
+     never a calm wide establishing shot. Shot 1 or 2 (within the first 3 seconds) shows Hex reacting,
+     `"hex": {"mood": "wide"}`, in one of the story's own settings. The thumbnail's hook text is drawn over the
+     first 2.5 s automatically.
+   - Shots: one every 2-4 seconds of narration (about 12-20), each with a `cue` (the first words of its
      phrase, exactly as in the script, in order) and a scene that shows what those words say. Inserts
      (`"insert:<scene>"`) show one prop up close. Moves calm by default; at most 3 `zoom`s, only on a
-     shot with a cast member or prop. The last shot is the sign-off: cue `"Case closed"`, Hex in one of
-     this story's own settings (the farm, the museum, the desert), `"hex": {"mood": "smug"}`. Hex never
+     shot with a cast member or prop. The last shot shows the twist line, a picture that cuts well back into
+     shot 0 for the loop (no sign-off shot). Hex can appear again for the answer, smug. Hex never
      appears in a scene the story itself doesn't use (no stock lighthouse pier), and every Hex scene needs
      a near layer with a flat top for him to sit on (`"seat": true` in the bank), or he stands on the ground.
 3. Run `python3 pipeline/check_episode.py episodes/<id>/episode.json` and fix everything it reports.
