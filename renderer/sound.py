@@ -8,7 +8,7 @@ Owner, 2026-12-20: mystery lives on its sound. Everything here is synthesized fr
   opens up as the story goes on, drops out on "Wait." and comes back for the answer. It never fades: the
   Short loops, so the end cuts straight back into the start.
 - Ducked under Hex's voice (follows the voice's loudness).
-- Effects: an impact on frame 1 (the hook card), a pop when Hex first appears, soft whooshes on cuts, a
+- Effects: an impact on frame 1 (the hook card), a pop when Hex first appears, a
   tape-stop into "Wait.", a riser into the last line, and word cues (clock -> ticks, bell -> bell, storm ->
   thunder, explosion -> boom, sea/ship -> water, wind/desert/snow -> wind), each at most once every 4 s.
 Reads timeline.json (words, total) and edit.json (shots) from plan_edit.py, and audio/voice.wav.
@@ -211,9 +211,7 @@ def main():
         i = int(max(0, at) * SR); sig = sig[:max(0, N - i)]; fx[i:i + len(sig)] += sig * g
     put(fx_impact(rng), 0.0, 0.55)                                        # hook card
     if hex_at is not None: put(fx_pop(rng), hex_at + 0.05, 0.35)          # Hex arrives
-    for s in edit['shots'][1:]:                                           # cuts
-        if hex_at is not None and abs(s['start'] - hex_at) < 0.1: continue
-        put(fx_whoosh(rng, 0.4), s['start'] - 0.2, 0.12)
+    # no sound on cuts (owner, 2026-12-20: too much on every cut)
     if wait: put(fx_tapestop(rng), wait - 0.45, 0.4)
     if last_line > 2: put(fx_riser(rng), last_line - 1.3, 0.35); put(fx_impact(rng), last_line, 0.3)
     last = {}

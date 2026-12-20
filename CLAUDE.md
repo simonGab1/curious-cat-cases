@@ -56,7 +56,7 @@ Rules that follow from it:
 - **Sound** (owner, 2026-12-20): every episode gets a music bed and sound effects made in code by
   `renderer/sound.py` (no licences, no cost): a minor-key pad, drone, soft heartbeat and music-box motif (key and
   motif seeded from the episode id), ducked under Hex's voice, dropping out on "Wait." and never fading (loop).
-  Effects: impact on the hook card, a pop when Hex appears, soft whooshes on cuts, a tape-stop into "Wait.", a
+  Effects: impact on the hook card, a pop when Hex appears (no sound on cuts), a tape-stop into "Wait.", a
   riser into the last line, and word cues (clock, bell, storm, explosion, sea, wind). If it fails, the episode
   still gets the old ambience.
 - **Comment question** for unsolved cases: one short either/or question just before the last line
