@@ -36,6 +36,7 @@ A video goes to "Waiting for your review" only when every item passes.
 | T4 | Thumbnail picture: the subject is clearly visible (not hidden behind Hex or the title), and the text teases without giving the answer | visual | Owner, 2026-12-19 |
 | U1 | The YouTube thumbnail is set after YouTube has processed the upload, not seconds after it (it is silently ignored then) | auto (control room waits 4 minutes, and catches up when the page next opens) | Ep 006, 2026-12-19: set twice right after upload, reported as done, not shown |
 | A1 | Sound present at a normal level, Hex's voice clear | auto | Format rule |
+| A2 | Music and effects present (`audio/sound.wav` made by `sound.py`) and well under the voice: Hex is always easy to understand | visual (listen to the review copy) | Owner, 2026-12-20 |
 | V1 | No black flashes or blank frames | auto | Safety net |
 | F1 | 1080x1920, under 95 MB | auto | Upload limits |
 
