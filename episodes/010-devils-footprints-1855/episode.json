@@ -233,7 +233,7 @@
   },
   {
    "id": "kangaroo_snow",
-   "prompt": "a single kangaroo standing upright on its hind legs, startled and out of place, a little snow on its back",
+   "prompt": "a single kangaroo standing upright on its hind legs, startled and out of place, a little snow on its back; the animal alone on a plain empty background, no ground, no snow patch, no sun, no sky, no landscape, no shadow pool around its feet",
    "tags": [
     "kangaroo",
     "animal",
@@ -433,12 +433,13 @@
   },
   {
    "cue": "An escaped kangaroo",
-   "scene": "insert:field",
+   "scene": "field",
    "move": "hold",
    "prop": {
     "id": "kangaroo_snow",
-    "anim": "float",
-    "size": 0.55
+    "x": 0.5,
+    "y": 0.86,
+    "h": 0.5
    }
   },
   {
@@ -503,5 +504,6 @@
    "move": "pushFast"
   }
  ],
- "applied_insights": []
+ "applied_insights": [],
+ "qa_fixes": 2
 }

@@ -1378,19 +1378,6 @@
    ],
    "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
   },
-  "kangaroo_snow": {
-   "file": "props/kangaroo_snow.png",
-   "kind": "prop",
-   "w": 1021,
-   "h": 891,
-   "tags": [
-    "kangaroo",
-    "animal",
-    "theory",
-    "escaped"
-   ],
-   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
-  },
   "badger_snow": {
    "file": "props/badger_snow.png",
    "kind": "prop",
