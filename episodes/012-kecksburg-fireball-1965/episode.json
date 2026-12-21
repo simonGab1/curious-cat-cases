@@ -1,0 +1,451 @@
+{
+ "id": "012-kecksburg-fireball-1965",
+ "test": false,
+ "publish_at": null,
+ "title": "Something Fell in the Woods #shorts",
+ "description": "On a December evening in 1965 a fireball crossed several states and seemed to land near Kecksburg, Pennsylvania; the Army searched the woods and officially found nothing.\n\nSources:\nDiscovery UK: The Kecksburg UFO Incident: A Cold War Mystery https://www.discoveryuk.com/?p=23392186\nHistoric Mysteries: Kecksburg UFO 1965, the Air Force memo and the search https://www.historicmysteries.com/unexplained-mysteries/kecksburg-ufo-1965-air-force-memo-search/40172/\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "unsolved",
+  "true story",
+  "history",
+  "shorts",
+  "curious cat cases",
+  "kecksburg",
+  "pennsylvania",
+  "1965",
+  "ufo",
+  "meteor"
+ ],
+ "keywords": [
+  "sky",
+  "Army",
+  "fireball",
+  "woods",
+  "memo",
+  "anything",
+  "acorn",
+  "truck",
+  "NASA",
+  "satellite",
+  "steep",
+  "meteor"
+ ],
+ "script": "Something fell from the sky. The Army came. Kecksburg, Pennsylvania, December 1965. A fireball crossed several states and Canada. Locals said it came down in the woods. The Army sealed them off. The official memo: \"They could not find anything.\" Decades later, witnesses described a metal acorn on a truck. NASA blamed a Soviet satellite, then misplaced the documents. Wait. The fireball's path was too steep for a satellite. Best guess: a meteor, ending over Lake Erie. Meteor, or cover-up? Either way, that winter evening,",
+ "sources": [
+  {
+   "title": "Discovery UK: The Kecksburg UFO Incident: A Cold War Mystery",
+   "url": "https://www.discoveryuk.com/?p=23392186"
+  },
+  {
+   "title": "Historic Mysteries: Kecksburg UFO 1965, the Air Force memo and the search",
+   "url": "https://www.historicmysteries.com/unexplained-mysteries/kecksburg-ufo-1965-air-force-memo-search/40172/"
+  }
+ ],
+ "thumbnail": {
+  "text": "WHAT FELL IN THE WOODS?",
+  "gold": [
+   "WOODS"
+  ],
+  "shot": 0
+ },
+ "new_elements": [
+  {
+   "id": "sky_winter_dusk",
+   "kind": "sky",
+   "prompt": "a cold December evening sky just after sunset, a last band of orange-gold glow low on the left fading to teal and deep indigo above, the first few stars, a few thin dark clouds; sky only, no land, no trees",
+   "tags": [
+    "dusk",
+    "winter",
+    "evening",
+    "stars",
+    "cold"
+   ],
+   "time": "dusk",
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "far_pa_wooded_hills",
+   "kind": "far",
+   "ref": "sky_winter_dusk",
+   "prompt": "distant low rolling Pennsylvania hills covered in bare winter woods, a small 1960s rural village with a white church steeple and a few warm lit windows, all small in the distance sitting on the horizon line",
+   "tags": [
+    "hills",
+    "woods",
+    "village",
+    "pennsylvania",
+    "1960s",
+    "winter"
+   ],
+   "time": "dusk",
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_winter_woods_edge",
+   "kind": "ground",
+   "ref": "sky_winter_dusk",
+   "prompt": "the edge of a bare winter woodland in rural Pennsylvania at dusk, brown leaf litter and thin patches of snow, a muddy dirt track leading in between bare oak trunks toward the horizon; no people, no vehicles",
+   "tags": [
+    "woods",
+    "forest",
+    "winter",
+    "track",
+    "pennsylvania",
+    "dusk"
+   ],
+   "time": "dusk",
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_lake_erie_dusk",
+   "kind": "ground",
+   "ref": "sky_winter_dusk",
+   "prompt": "a wide flat cold lake stretching all the way to the horizon at dusk, small dark waves catching the last orange glow, a thin low shoreline of rocks and dry reeds in the immediate foreground across the full width",
+   "tags": [
+    "lake",
+    "lake erie",
+    "water",
+    "dusk",
+    "winter"
+   ],
+   "time": "dusk",
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  {
+   "id": "near_frosty_fence",
+   "kind": "near",
+   "ref": "sky_winter_dusk",
+   "seat": true,
+   "prompt": "a weathered wooden split-rail farm fence seen close up in the foreground, frost on the wood, its flat top rail just below the middle of the frame running from the left edge to the right edge, thick posts and lower rails filling the frame down to the very bottom edge with frosty dead grass, no gap",
+   "tags": [
+    "fence",
+    "wood",
+    "frost",
+    "rural",
+    "seat",
+    "dusk"
+   ],
+   "time": "dusk",
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  }
+ ],
+ "new_cast": [
+  {
+   "id": "army_soldiers_1965",
+   "prompt": "two 1960s U.S. Army soldiers in olive winter field jackets and helmets, one holding up a flat hand to stop someone, the other holding a flashlight, standing guard",
+   "tags": [
+    "soldiers",
+    "army",
+    "1965",
+    "guard",
+    "military"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
+  },
+  {
+   "id": "locals_1965",
+   "prompt": "a small group of 1960s small-town Pennsylvania locals in winter coats, scarves and hats, one man pointing excitedly toward the woods",
+   "tags": [
+    "locals",
+    "townspeople",
+    "1965",
+    "witnesses",
+    "pointing"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
+  },
+  {
+   "id": "witness_elderly",
+   "prompt": "a generic elderly man in a winter coat and cap standing, holding his hands apart to show the size of something, earnest expression",
+   "tags": [
+    "witness",
+    "elderly",
+    "man",
+    "describing"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
+  }
+ ],
+ "new_props": [
+  {
+   "id": "acorn_on_truck",
+   "prompt": "a 1960s olive-green military flatbed truck carrying a large bronze-coloured acorn-shaped metal object, half covered by a canvas tarp, a band of strange raised markings around its base; the truck alone on a plain empty background, no ground, no sky, no landscape",
+   "tags": [
+    "truck",
+    "army",
+    "acorn",
+    "object",
+    "1965",
+    "tarp"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
+  },
+  {
+   "id": "air_force_memo_1965",
+   "prompt": "a typed 1965 U.S. Air Force memo page on yellowed paper with an official stamp, dense lines of tiny typewritten text, no legible words",
+   "tags": [
+    "memo",
+    "document",
+    "air force",
+    "1965",
+    "official"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
+  },
+  {
+   "id": "soviet_probe_falling",
+   "prompt": "a 1960s space probe satellite, a metal sphere-and-cylinder body with long antennas, tumbling and glowing hot orange at its leading edge; the satellite alone on a plain empty background, no sky, no earth",
+   "tags": [
+    "satellite",
+    "probe",
+    "soviet",
+    "space",
+    "falling"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
+  },
+  {
+   "id": "empty_records_box",
+   "prompt": "an open, empty cardboard archive records box with its lid off beside it, a blank index card and a couple of empty manila folders lying loose",
+   "tags": [
+    "box",
+    "records",
+    "archive",
+    "missing",
+    "documents"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
+  }
+ ],
+ "scenes": {
+  "woods": {
+   "sky": "sky_winter_dusk",
+   "far": "far_pa_wooded_hills",
+   "ground": "ground_winter_woods_edge"
+  },
+  "fence": {
+   "sky": "sky_winter_dusk",
+   "far": "far_pa_wooded_hills",
+   "ground": "ground_winter_woods_edge",
+   "near": "near_frosty_fence"
+  },
+  "sky": {
+   "sky": "sky_winter_dusk"
+  },
+  "lake": {
+   "sky": "sky_winter_dusk",
+   "ground": "ground_lake_erie_dusk"
+  }
+ },
+ "scenes_light": {
+  "woods": "dusk",
+  "fence": "dusk",
+  "sky": "dusk",
+  "lake": "dusk"
+ },
+ "shots": [
+  {
+   "cue": "Something fell from the",
+   "scene": "woods",
+   "move": "pushFast",
+   "prop": {
+    "id": "fireball_streak",
+    "x": 0.5,
+    "y": 0.55,
+    "h": 0.5
+   }
+  },
+  {
+   "cue": "The Army came",
+   "scene": "woods",
+   "move": "push",
+   "cast": [
+    {
+     "id": "army_soldiers_1965",
+     "x": 0.5,
+     "y": 0.9,
+     "h": 0.45
+    }
+   ]
+  },
+  {
+   "cue": "Kecksburg, Pennsylvania",
+   "scene": "fence",
+   "move": "push",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "A fireball crossed several",
+   "scene": "sky",
+   "move": "panR",
+   "prop": {
+    "id": "fireball_streak",
+    "x": 0.4,
+    "y": 0.45,
+    "h": 0.35,
+    "anim": "drift",
+    "walk": [
+     0.15,
+     0
+    ]
+   }
+  },
+  {
+   "cue": "Locals said it came",
+   "scene": "woods",
+   "move": "push",
+   "cast": [
+    {
+     "id": "locals_1965",
+     "x": 0.4,
+     "y": 0.9,
+     "h": 0.42
+    }
+   ]
+  },
+  {
+   "cue": "The Army sealed them",
+   "scene": "woods",
+   "move": "hold",
+   "cast": [
+    {
+     "id": "army_soldiers_1965",
+     "x": 0.5,
+     "y": 0.9,
+     "h": 0.5
+    }
+   ]
+  },
+  {
+   "cue": "The official memo",
+   "scene": "insert:woods",
+   "move": "hold",
+   "prop": {
+    "id": "air_force_memo_1965",
+    "anim": "float",
+    "size": 0.62
+   }
+  },
+  {
+   "cue": "Decades later, witnesses described",
+   "scene": "woods",
+   "move": "push",
+   "cast": [
+    {
+     "id": "witness_elderly",
+     "x": 0.5,
+     "y": 0.92,
+     "h": 0.5
+    }
+   ]
+  },
+  {
+   "cue": "a metal acorn on",
+   "scene": "woods",
+   "move": "push",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.76
+   ],
+   "prop": {
+    "id": "acorn_on_truck",
+    "x": 0.5,
+    "y": 0.86,
+    "h": 0.4
+   }
+  },
+  {
+   "cue": "NASA blamed a Soviet",
+   "scene": "sky",
+   "move": "rise",
+   "prop": {
+    "id": "soviet_probe_falling",
+    "x": 0.5,
+    "y": 0.45,
+    "h": 0.3,
+    "anim": "drift"
+   }
+  },
+  {
+   "cue": "then misplaced the documents",
+   "scene": "insert:woods",
+   "move": "hold",
+   "prop": {
+    "id": "empty_records_box",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "Wait",
+   "scene": "fence",
+   "move": "pushFast",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "The fireball's path was",
+   "scene": "sky",
+   "move": "drop",
+   "prop": {
+    "id": "fireball_streak",
+    "x": 0.5,
+    "y": 0.45,
+    "h": 0.4,
+    "anim": "drift"
+   }
+  },
+  {
+   "cue": "Best guess: a meteor",
+   "scene": "lake",
+   "move": "push",
+   "prop": {
+    "id": "space_rock_burning",
+    "x": 0.55,
+    "y": 0.35,
+    "h": 0.3,
+    "anim": "drift"
+   }
+  },
+  {
+   "cue": "ending over Lake Erie",
+   "scene": "lake",
+   "move": "pull"
+  },
+  {
+   "cue": "Meteor, or cover-up",
+   "scene": "fence",
+   "move": "hold",
+   "hex": {
+    "mood": "smug"
+   }
+  },
+  {
+   "cue": "Either way, that winter",
+   "scene": "woods",
+   "move": "pushFast",
+   "prop": {
+    "id": "fireball_streak",
+    "x": 0.6,
+    "y": 0.35,
+    "h": 0.25,
+    "anim": "drift"
+   }
+  }
+ ],
+ "applied_insights": []
+}
