@@ -6,13 +6,7 @@
    "loc": "../episodes/010-devils-footprints-1855/scenes/rooftops",
    "move": "pushFast",
    "grade": 16777215,
-   "cue": "Hoofprints crossed the rooftops",
-   "prop": {
-    "id": "hoofprint_closeup",
-    "x": 576.0,
-    "y": 1638.4,
-    "h": 0.26
-   }
+   "cue": "Hoofprints crossed the rooftops"
   },
   {
    "start": 3.112,
@@ -28,11 +22,19 @@
   },
   {
    "start": 6.653,
+   "end": 8.139,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/field",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "After a heavy snowfall"
+  },
+  {
+   "start": 8.139,
    "end": 12.4,
    "loc": "../episodes/010-devils-footprints-1855/scenes/lane",
    "move": "push",
    "grade": 16777215,
-   "cue": "After a heavy snowfall",
+   "cue": "a single line of",
    "prop": {
     "id": "hoofprint_trail",
     "x": 576.0,
@@ -252,13 +254,7 @@
    "loc": "../episodes/010-devils-footprints-1855/scenes/rooftops",
    "move": "pushFast",
    "grade": 16777215,
-   "cue": "Because in 1855",
-   "prop": {
-    "id": "hoofprint_closeup",
-    "x": 576.0,
-    "y": 1638.4,
-    "h": 0.22
-   }
+   "cue": "Because in 1855"
   }
  ]
 }
