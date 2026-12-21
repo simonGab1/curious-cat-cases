@@ -40,7 +40,7 @@ Rules that follow from it:
 
 ## Format
 - **35-45 s** (owner, 2026-12-20, from the analyst's review: retention falls off on 64-80 s videos), about
-  95-125 words, hard cuts every 2-4 s, big centered captions (Archivo Black, gold keywords). Captions must not
+  75-88 words (Hex speaks about 1.9 words a second; ep 010 ran 51-52 s at 99-113 words), hard cuts every 2-4 s, big centered captions (Archivo Black, gold keywords). Captions must not
   cover Hex's face.
 - **Stop the scroll in the first 2 seconds** (owner, 2026-12-20):
   - The first shot is the strangest, most striking picture of the story, close and bright (the thumbnail's shot

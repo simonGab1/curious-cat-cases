@@ -30,7 +30,7 @@
   "balloon",
   "unsolved"
  ],
- "script": "Hoofprints crossed the rooftops in one night. Devon, England, 1855. After a heavy snowfall, a single line of small cloven prints ran through the villages. Over walls. Across roofs. Up to front doors, where they stopped. One farmer found them on one side of a haystack, then again on the other. The stack untouched. Theories? An escaped kangaroo. Badgers. A balloon dragging its shackles. Wait. Researcher Mike Dash gathered every report, and no single answer fits them all. Best guess: animals and hoaxers, together. Still unsolved. Animal, or hoax? If it snows tonight, check your roof. Because in 1855,",
+ "script": "Hoofprints crossed the rooftops in one night. Devon, England, 1855. After a heavy snowfall, a single line of small cloven prints ran through the villages. Over walls. Across roofs. Up to front doors, where they stopped. One farmer found them on one side of a haystack, then again on the other. The stack untouched. Theories? An escaped kangaroo. A balloon dragging its shackles. Wait. Best guess: animals and hoaxers, together. Still unsolved. Animal, or hoax? If it snows tonight, check your roof. Because in 1855,",
  "sources": [
   {
    "title": "Discovery UK: The Mystery of the Devil's Footprints",
@@ -455,16 +455,6 @@
    }
   },
   {
-   "cue": "Badgers",
-   "scene": "insert:field",
-   "move": "hold",
-   "prop": {
-    "id": "badger_snow",
-    "anim": "float",
-    "size": 0.5
-   }
-  },
-  {
    "cue": "A balloon dragging its",
    "scene": "field",
    "move": "rise",
@@ -486,29 +476,6 @@
    "move": "pushFast",
    "hex": {
     "mood": "wide"
-   }
-  },
-  {
-   "cue": "Researcher Mike Dash gathered",
-   "scene": "vault",
-   "move": "push",
-   "cast": [
-    {
-     "id": "researcher_archive",
-     "x": 0.5,
-     "y": 0.9,
-     "h": 0.5
-    }
-   ]
-  },
-  {
-   "cue": "and no single answer",
-   "scene": "insert:vault",
-   "move": "hold",
-   "prop": {
-    "id": "letters_pile_1855",
-    "anim": "float",
-    "size": 0.55
    }
   },
   {

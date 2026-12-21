@@ -18,7 +18,7 @@ Read first: `CLAUDE.md` (house rules: real stories only, sources, format, hook, 
 4. For each, research with web search and **open** at least two reliable pages (official records,
    museums, government or science agencies, established newspapers or magazines). Every name, date,
    place and number in the script must be on a page you opened.
-5. Write the script (95-110 words, 35-45 s; Hex's many short sentences read slowly: 113 words came out at 52.5 s in ep 010, over the 50 s voice limit), in our own words, in this shape:
+5. Write the script (75-88 words for 35-45 s: Hex speaks about 1.9 words a second, so 99 words ran 51 s and 113 ran 52.5 s in ep 010; the voice limit is 50 s), in our own words, in this shape:
    - **Hook**, at most 8 words: the strangest fact as a curiosity gap ("This book can't be read by anyone
      alive."). No date, name or "In 1912" first.
    - **Who/where**, one or two short sentences.

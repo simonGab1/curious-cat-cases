@@ -29,7 +29,7 @@ def check(path):
     script = E.get('script', '')
     if 'hex out' in script.lower(): bad.append('no sign-off: end on the twist line so the Short loops (owner, 2026-12-20)')
     words = len(script.split())
-    if not 85 <= words <= 135: bad.append(f'script is {words} words (aim for 95-125, 35-45 s)')
+    if not 70 <= words <= 92: bad.append(f'script is {words} words (aim for 75-88: Hex speaks about 1.9 words a second, and the voice limit is 50 s)')
     first = re.split(r'(?<=[.?!])\s+', script.strip())[0] if script.strip() else ''
     if len(first.split()) > 10: bad.append(f'hook is {len(first.split())} words: the first sentence must be at most 8 words (H1)')
     if not E.get('test') and not (E.get('thumbnail') or {}).get('text'):
