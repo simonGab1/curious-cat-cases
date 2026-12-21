@@ -369,6 +369,47 @@
     "surprised"
    ],
    "light": "warm morning light through a small window on the left, cool teal shadows inside the log room"
+  },
+  "farmer_1855": {
+   "file": "cast/farmer_1855.png",
+   "kind": "cast",
+   "w": 1061,
+   "h": 1456,
+   "tags": [
+    "farmer",
+    "1855",
+    "victorian",
+    "devon",
+    "winter"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "researcher_archive": {
+   "file": "cast/researcher_archive.png",
+   "kind": "cast",
+   "w": 648,
+   "h": 1459,
+   "tags": [
+    "researcher",
+    "historian",
+    "archive",
+    "modern"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  "hoaxer_1855": {
+   "file": "cast/hoaxer_1855.png",
+   "kind": "cast",
+   "w": 1100,
+   "h": 1486,
+   "tags": [
+    "hoaxer",
+    "prankster",
+    "1855",
+    "victorian",
+    "village"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
   }
  },
  "props": {
@@ -1270,6 +1311,153 @@
     "bread"
    ],
    "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
+  },
+  "hoofprint_closeup": {
+   "file": "props/hoofprint_closeup.png",
+   "kind": "prop",
+   "w": 883,
+   "h": 704,
+   "tags": [
+    "hoofprint",
+    "snow",
+    "print",
+    "cloven",
+    "devil's footprints"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "hoofprint_trail": {
+   "file": "props/hoofprint_trail.png",
+   "kind": "prop",
+   "w": 766,
+   "h": 765,
+   "tags": [
+    "hoofprints",
+    "trail",
+    "snow",
+    "line"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "wall_with_prints": {
+   "file": "props/wall_with_prints.png",
+   "kind": "prop",
+   "w": 1065,
+   "h": 513,
+   "tags": [
+    "wall",
+    "stone",
+    "snow",
+    "hoofprints"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "front_door_snowy": {
+   "file": "props/front_door_snowy.png",
+   "kind": "prop",
+   "w": 1095,
+   "h": 1040,
+   "tags": [
+    "door",
+    "cottage",
+    "doorstep",
+    "snow",
+    "hoofprints"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "haystack_snowy": {
+   "file": "props/haystack_snowy.png",
+   "kind": "prop",
+   "w": 1082,
+   "h": 776,
+   "tags": [
+    "haystack",
+    "farm",
+    "snow",
+    "untouched"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "times_newspaper_1855": {
+   "file": "props/times_newspaper_1855.png",
+   "kind": "prop",
+   "w": 1015,
+   "h": 1018,
+   "tags": [
+    "newspaper",
+    "the times",
+    "1855",
+    "victorian"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  "kangaroo_snow": {
+   "file": "props/kangaroo_snow.png",
+   "kind": "prop",
+   "w": 1021,
+   "h": 891,
+   "tags": [
+    "kangaroo",
+    "animal",
+    "theory",
+    "escaped"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "badger_snow": {
+   "file": "props/badger_snow.png",
+   "kind": "prop",
+   "w": 948,
+   "h": 671,
+   "tags": [
+    "badger",
+    "animal",
+    "theory",
+    "devon"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "wood_mouse_hopping": {
+   "file": "props/wood_mouse_hopping.png",
+   "kind": "prop",
+   "w": 1123,
+   "h": 776,
+   "tags": [
+    "mouse",
+    "hopping",
+    "animal",
+    "theory"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "balloon_shackles": {
+   "file": "props/balloon_shackles.png",
+   "kind": "prop",
+   "w": 574,
+   "h": 999,
+   "tags": [
+    "balloon",
+    "shackles",
+    "chain",
+    "theory",
+    "1855"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "letters_pile_1855": {
+   "file": "props/letters_pile_1855.png",
+   "kind": "prop",
+   "w": 1059,
+   "h": 932,
+   "tags": [
+    "letters",
+    "reports",
+    "archive",
+    "clippings",
+    "research"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
   }
  },
  "elements": {
@@ -2170,6 +2358,93 @@
    "time": "day",
    "light": "clear low winter sun from the upper left, long soft shadows to the right, warm gold on rock, cool teal and indigo shadows",
    "horizon": 0.5,
+   "camera": "eye level",
+   "seat": true
+  },
+  "far_devon_snowy_village": {
+   "file": "elements/far_devon_snowy_village.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "village",
+    "devon",
+    "england",
+    "snow",
+    "1855",
+    "victorian"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  "ground_snowy_village_lane": {
+   "file": "elements/ground_snowy_village_lane.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "lane",
+    "snow",
+    "village",
+    "devon",
+    "winter"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  "ground_snowy_field": {
+   "file": "elements/ground_snowy_field.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "field",
+    "snow",
+    "farm",
+    "devon",
+    "winter"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  "ground_snowy_rooftops": {
+   "file": "elements/ground_snowy_rooftops.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "rooftops",
+    "snow",
+    "village",
+    "hoofprints",
+    "devon"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  "near_snowy_windowsill": {
+   "file": "elements/near_snowy_windowsill.png",
+   "kind": "near",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "windowsill",
+    "snow",
+    "stone",
+    "cottage",
+    "seat"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
    "camera": "eye level",
    "seat": true
   }
