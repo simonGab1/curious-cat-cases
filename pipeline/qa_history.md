@@ -66,3 +66,6 @@
 
 ### Needs the owner
 - **Auto checks missed two faults again**: C5's subject finder passed a prop with a painted sunrise and snow patch (`kangaroo_snow`), and V2 only flags bright flat areas, so the dark empty lower third of an `insert:` shot passed. Wanted: V2 also flags large flat dark areas in the lower frame, and inserts of animals/cast should stand them on a ground instead of floating.
+
+## 2026-12-21 12:00 UTC (QA reviewer, scheduled)
+- 010-devils-footprints-1855: **passed** (after fix 2). Auto all pass (40.1 s, 36.8 MB, -15.7 dB, loop tail 0.26 s, V2, C5, T3 ok). The fix holds: the repainted kangaroo is the animal alone, standing on the snowy field (shot 12), no sunrise sticker and no empty lower third. Everything else still passes: hook text over the printed rooftops from frame 1, Hex wide-eyed on the sill in shot 2 and in 11, 14, 16 with captions above him, P1 cue by cue, no disc (1, 18, thumbnail), no edges, nothing floats. Thumbnail: prints on the roofs clear, Hex to the side, title in the centre square. S2: haystack prints and Musgrave's kangaroo theory match Discovery UK. Minor notes unchanged (farmer cut by the left edge in 9; the door in 7 stands in a field with no cottage). Audio peaks at 0.0 dB (possible clipping; not heard here). No new kind of mistake. Review copy and thumbnail added to the control room.

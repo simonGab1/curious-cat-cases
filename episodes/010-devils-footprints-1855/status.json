@@ -1,6 +1,6 @@
 {
  "attempts": 1,
- "state": "qa",
+ "state": "ready",
  "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/010-devils-footprints-1855.mp4",
  "title": "The Footprints on the Rooftops #shorts",
  "description": "In February 1855, after a night of heavy snow, a line of small hoofprints ran across Devon's villages, over walls and rooftops. Nobody has explained them since.\n\nSources:\nDiscovery UK: The Mystery of the Devil's Footprints https://www.discoveryuk.com/mysteries/the-mystery-of-the-devils-footprints/\nMental Floss: The Ongoing Mystery of the Devil's Footprints https://www.mentalfloss.com/history/mystery/ongoing-mystery-devils-footprints\n\n#mystery #shorts",
@@ -72,6 +72,92 @@
     "detail": "title box y 420-828, x 96-983"
    }
   ],
-  "auto_at": "2026-12-21T11:46:18Z"
+  "auto_at": "2026-12-21T11:46:18Z",
+  "visual": [
+   {
+    "id": "H1",
+    "ok": true,
+    "detail": "hook text frame 1 over the printed rooftops; Hex wide-eyed on the snowy sill in shot 2"
+   },
+   {
+    "id": "P1",
+    "ok": true,
+    "detail": "cue by cue: lane with prints (4), wall with prints (5), roofs (6), doors (7-8), farmer at haystack (9-10), kangaroo (12), balloon with chain (13), hoaxer and badger (15), roofs (17-18)"
+   },
+   {
+    "id": "P3",
+    "ok": true
+   },
+   {
+    "id": "P4",
+    "ok": true,
+    "detail": "no shot over ~4.3 s"
+   },
+   {
+    "id": "C2",
+    "ok": true
+   },
+   {
+    "id": "C3",
+    "ok": true
+   },
+   {
+    "id": "C4",
+    "ok": true,
+    "detail": "shot 12 kangaroo now stands on the snowy field, no empty lower third"
+   },
+   {
+    "id": "C5",
+    "ok": true,
+    "detail": "repainted kangaroo is the animal alone, no sunrise or snow patch"
+   },
+   {
+    "id": "C7",
+    "ok": true
+   },
+   {
+    "id": "C8",
+    "ok": true
+   },
+   {
+    "id": "C9",
+    "ok": true
+   },
+   {
+    "id": "C10",
+    "ok": true
+   },
+   {
+    "id": "C11",
+    "ok": true,
+    "detail": "no glowing disc (1, 18, thumbnail)"
+   },
+   {
+    "id": "T1",
+    "ok": true
+   },
+   {
+    "id": "T2",
+    "ok": true,
+    "detail": "captions above Hex (2, 11, 14, 16)"
+   },
+   {
+    "id": "T4",
+    "ok": true,
+    "detail": "thumbnail: prints on the roofs clearly visible, Hex at the side, text teases"
+   },
+   {
+    "id": "A2",
+    "ok": true,
+    "detail": "audio stream present at -15.7 dB mean; not listened by ear"
+   },
+   {
+    "id": "S2",
+    "ok": true,
+    "detail": "spot-check: haystack prints and Musgrave's kangaroo theory match Discovery UK"
+   }
+  ],
+  "passed_at": "2026-12-21T12:00:00Z",
+  "by": "qa reviewer"
  }
 }
