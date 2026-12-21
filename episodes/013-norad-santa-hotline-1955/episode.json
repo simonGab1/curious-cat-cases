@@ -1,0 +1,438 @@
+{
+ "id": "013-norad-santa-hotline-1955",
+ "test": false,
+ "publish_at": null,
+ "title": "The Phone That Only Rang for War #shorts",
+ "description": "In 1955 a misprinted Sears ad sent children's calls for Santa to a secret Cold War air-defense hotline, and the colonel who answered started a Christmas tradition.\n\nSources:\nSmithsonian Magazine: Why NORAD Tracks Santa Claus https://www.smithsonianmag.com/blogs/air-space-museum/2020/12/21/why-norad-tracks-santa-claus/\nNPR / StoryCorps: NORAD's Santa Tracker Began With A Typo And A Good Sport https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport\n\n#mystery #shorts",
+ "tags": [
+  "true story",
+  "history",
+  "christmas",
+  "shorts",
+  "curious cat cases",
+  "norad",
+  "santa tracker",
+  "cold war",
+  "1955",
+  "colorado springs"
+ ],
+ "keywords": [
+  "phone",
+  "war",
+  "Colonel",
+  "Santa",
+  "Sears",
+  "secret",
+  "children",
+  "airmen",
+  "sleigh",
+  "board",
+  "radar",
+  "Christmas"
+ ],
+ "script": "The phone that only rang for war rang. Colorado Springs, 1955. Air defense headquarters, the Cold War at its coldest. Colonel Harry Shoup grabbed the red line. Then a small voice: \"Is this Santa Claus?\" A Sears ad had printed his secret number. More children called. Wait. He didn't hang up. His airmen answered as Santa. On Christmas Eve, someone drew a sleigh on the tracking board. Shoup let it stay. So every Christmas Eve, military radar still watches the sky. Because in 1955,",
+ "sources": [
+  {
+   "title": "Smithsonian Magazine: Why NORAD Tracks Santa Claus",
+   "url": "https://www.smithsonianmag.com/blogs/air-space-museum/2020/12/21/why-norad-tracks-santa-claus/"
+  },
+  {
+   "title": "NPR / StoryCorps: NORAD's Santa Tracker Began With A Typo And A Good Sport",
+   "url": "https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport"
+  }
+ ],
+ "thumbnail": {
+  "text": "WHO CALLED THE WAR PHONE?",
+  "gold": [
+   "WAR"
+  ],
+  "shot": 0
+ },
+ "new_elements": [
+  {
+   "id": "room_air_defense_ops_1955",
+   "kind": "ground",
+   "template": "backdrop",
+   "prompt": "a 1950s Cold War air defense operations room at night: a huge glass plotting board with a map outline of North America and grid lines filling the back wall, rows of wooden desks with black telephones and round radar scopes glowing green, a raised supervisor's desk; no people, nothing drawn on the board",
+   "tags": [
+    "interior",
+    "operations room",
+    "air defense",
+    "1950s",
+    "cold war",
+    "night",
+    "plotting board"
+   ],
+   "time": "night",
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents",
+   "camera": "eye level"
+  },
+  {
+   "id": "near_ops_desk",
+   "kind": "near",
+   "ref": "room_air_defense_ops_1955",
+   "seat": true,
+   "prompt": "the edge of a heavy 1950s wooden office desk seen close up in the foreground, its flat polished top just below the middle of the frame running from the left edge to the right edge, its solid wooden front panel filling the frame all the way down to the very bottom edge, no gap and no floor visible beneath it, nothing on the desk",
+   "tags": [
+    "desk",
+    "wood",
+    "office",
+    "1950s",
+    "seat",
+    "night"
+   ],
+   "time": "night",
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents",
+   "camera": "eye level"
+  },
+  {
+   "id": "room_living_room_1955",
+   "kind": "ground",
+   "template": "backdrop",
+   "prompt": "a cozy 1955 American living room at night before Christmas: a decorated Christmas tree with warm lights and tinsel, a patterned sofa, a wooden side table with a black telephone, a window with falling snow outside; no people",
+   "tags": [
+    "interior",
+    "living room",
+    "1955",
+    "christmas",
+    "home",
+    "night"
+   ],
+   "time": "night",
+   "light": "warm Christmas tree and lamp light from the left, cool blue snowy window light, gold accents",
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_snowy_plain_night",
+   "kind": "ground",
+   "ref": "sky_night_storm_clouds",
+   "prompt": "a flat snowy high plain at night stretching to the horizon, low dark foothills along the horizon line, smooth wind-swept snow; no buildings, no people",
+   "tags": [
+    "plain",
+    "snow",
+    "night",
+    "colorado",
+    "winter"
+   ],
+   "time": "night",
+   "light": "warm lamp key from upper right, cool moonlit fill",
+   "horizon": 0.485,
+   "camera": "eye level"
+  }
+ ],
+ "new_cast": [
+  {
+   "id": "colonel_1955",
+   "prompt": "a generic 1950s U.S. Air Force colonel in a blue service uniform, short grey hair, holding a heavy telephone receiver to his ear, his stern face softening into a surprised smile",
+   "tags": [
+    "colonel",
+    "air force",
+    "1955",
+    "officer",
+    "telephone"
+   ],
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents"
+  },
+  {
+   "id": "child_on_phone_1955",
+   "prompt": "a small 1950s American child in striped pajamas standing on tiptoe, holding a big black telephone receiver to the ear with both hands, hopeful and excited",
+   "tags": [
+    "child",
+    "kid",
+    "1955",
+    "telephone",
+    "christmas"
+   ],
+   "light": "warm Christmas tree and lamp light from the left, cool blue snowy window light, gold accents"
+  },
+  {
+   "id": "airmen_on_phones_1955",
+   "prompt": "three generic 1950s U.S. Air Force airmen in uniform sitting at a row of desks, each talking on a black telephone, smiling warmly",
+   "tags": [
+    "airmen",
+    "air force",
+    "1955",
+    "telephones",
+    "group"
+   ],
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents"
+  }
+ ],
+ "new_props": [
+  {
+   "id": "red_phone_1950s",
+   "prompt": "a heavy 1950s bright red desk telephone with no dial, the receiver resting on its cradle, a coiled cord; the telephone alone on a plain empty background, no ground, no sky, no landscape",
+   "tags": [
+    "telephone",
+    "red phone",
+    "hotline",
+    "1950s",
+    "cold war"
+   ],
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents"
+  },
+  {
+   "id": "santa_ad_1955",
+   "prompt": "a yellowed 1955 newspaper page with a cheerful generic advertisement: a drawing of a smiling Santa Claus beside a big bold telephone number and a line inviting children to call him, no store logo, no brand names",
+   "tags": [
+    "newspaper",
+    "advert",
+    "santa",
+    "1955",
+    "phone number"
+   ],
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents"
+  },
+  {
+   "id": "black_phones_row",
+   "prompt": "a row of four heavy black 1950s desk telephones side by side, their receivers lifted off the cradles; the telephones alone on a plain empty background, no ground, no sky, no landscape",
+   "tags": [
+    "telephones",
+    "row",
+    "1950s",
+    "calls"
+   ],
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents"
+  },
+  {
+   "id": "sleigh_drawing",
+   "prompt": "a simple hand-drawn outline of Santa's sleigh pulled by reindeer, drawn in glowing white grease pencil lines, cheerful and childlike; the drawing alone on a plain empty background",
+   "tags": [
+    "sleigh",
+    "drawing",
+    "santa",
+    "reindeer",
+    "grease pencil"
+   ],
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents"
+  },
+  {
+   "id": "radar_dish_tower",
+   "prompt": "a large modern military radar dish on a steel lattice tower, a small red warning light on top; the radar alone on a plain empty background, no ground, no sky, no landscape",
+   "tags": [
+    "radar",
+    "dish",
+    "military",
+    "tower",
+    "modern"
+   ],
+   "light": "warm lamp key from upper right, cool moonlit fill"
+  }
+ ],
+ "scenes": {
+  "desk": {
+   "ground": "room_air_defense_ops_1955",
+   "near": "near_ops_desk"
+  },
+  "ops": {
+   "ground": "room_air_defense_ops_1955"
+  },
+  "home": {
+   "ground": "room_living_room_1955"
+  },
+  "radar": {
+   "sky": "sky_night_storm_clouds",
+   "ground": "ground_snowy_plain_night"
+  }
+ },
+ "scenes_light": {
+  "desk": "night",
+  "ops": "night",
+  "home": "night",
+  "radar": "night"
+ },
+ "shots": [
+  {
+   "cue": "The phone that only",
+   "scene": "desk",
+   "move": "pushFast",
+   "prop": {
+    "id": "red_phone_1950s",
+    "x": 0.5,
+    "y": 0.62,
+    "h": 0.32
+   }
+  },
+  {
+   "cue": "Colorado Springs, 1955",
+   "scene": "desk",
+   "move": "push",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "Air defense headquarters, the",
+   "scene": "ops",
+   "move": "push"
+  },
+  {
+   "cue": "Colonel Harry Shoup grabbed",
+   "scene": "ops",
+   "move": "push",
+   "cast": [
+    {
+     "id": "colonel_1955",
+     "x": 0.5,
+     "y": 0.92,
+     "h": 0.6
+    }
+   ]
+  },
+  {
+   "cue": "Then a small voice",
+   "scene": "home",
+   "move": "push",
+   "cast": [
+    {
+     "id": "child_on_phone_1955",
+     "x": 0.5,
+     "y": 0.9,
+     "h": 0.45
+    }
+   ]
+  },
+  {
+   "cue": "Is this Santa Claus",
+   "scene": "home",
+   "move": "hold",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "cast": [
+    {
+     "id": "child_on_phone_1955",
+     "x": 0.5,
+     "y": 0.9,
+     "h": 0.45
+    }
+   ]
+  },
+  {
+   "cue": "A Sears ad had",
+   "scene": "insert:ops",
+   "move": "hold",
+   "prop": {
+    "id": "santa_ad_1955",
+    "anim": "float",
+    "size": 0.62
+   }
+  },
+  {
+   "cue": "More children called",
+   "scene": "desk",
+   "move": "push",
+   "prop": {
+    "id": "black_phones_row",
+    "x": 0.5,
+    "y": 0.6,
+    "h": 0.2
+   }
+  },
+  {
+   "cue": "Wait",
+   "scene": "desk",
+   "move": "pushFast",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "He didn't hang up",
+   "scene": "ops",
+   "move": "hold",
+   "zoom": 1.2,
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "cast": [
+    {
+     "id": "colonel_1955",
+     "x": 0.5,
+     "y": 0.92,
+     "h": 0.6
+    }
+   ]
+  },
+  {
+   "cue": "His airmen answered as",
+   "scene": "ops",
+   "move": "push",
+   "cast": [
+    {
+     "id": "airmen_on_phones_1955",
+     "x": 0.5,
+     "y": 0.92,
+     "h": 0.45
+    }
+   ]
+  },
+  {
+   "cue": "On Christmas Eve, someone",
+   "scene": "ops",
+   "move": "push",
+   "prop": {
+    "id": "sleigh_drawing",
+    "x": 0.5,
+    "y": 0.33,
+    "h": 0.16
+   }
+  },
+  {
+   "cue": "Shoup let it stay",
+   "scene": "ops",
+   "move": "hold",
+   "cast": [
+    {
+     "id": "colonel_1955",
+     "x": 0.3,
+     "y": 0.92,
+     "h": 0.55
+    }
+   ],
+   "prop": {
+    "id": "sleigh_drawing",
+    "x": 0.6,
+    "y": 0.33,
+    "h": 0.16
+   }
+  },
+  {
+   "cue": "So every Christmas Eve",
+   "scene": "radar",
+   "move": "push",
+   "prop": {
+    "id": "radar_dish_tower",
+    "x": 0.5,
+    "y": 0.86,
+    "h": 0.45
+   }
+  },
+  {
+   "cue": "military radar still watches",
+   "scene": "radar",
+   "move": "rise",
+   "prop": {
+    "id": "radar_dish_tower",
+    "x": 0.5,
+    "y": 0.86,
+    "h": 0.45
+   }
+  },
+  {
+   "cue": "Because in 1955",
+   "scene": "desk",
+   "move": "push",
+   "prop": {
+    "id": "red_phone_1950s",
+    "x": 0.5,
+    "y": 0.62,
+    "h": 0.3
+   }
+  }
+ ],
+ "applied_insights": []
+}
