@@ -176,18 +176,6 @@
  ],
  "new_props": [
   {
-   "id": "hoofprint_closeup",
-   "prompt": "a close-up of a single small cloven hoof-shaped print pressed into fresh smooth snow, crisp edges, a soft blue shadow inside it, seen from above at an angle",
-   "tags": [
-    "hoofprint",
-    "snow",
-    "print",
-    "cloven",
-    "devil's footprints"
-   ],
-   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
-  },
-  {
    "id": "hoofprint_trail",
    "prompt": "a single straight line of small cloven hoof-shaped prints in a strip of fresh snow, one print directly in front of the next, receding in perspective",
    "tags": [
@@ -337,13 +325,7 @@
   {
    "cue": "Hoofprints crossed the rooftops",
    "scene": "rooftops",
-   "move": "pushFast",
-   "prop": {
-    "id": "hoofprint_closeup",
-    "x": 0.5,
-    "y": 0.8,
-    "h": 0.26
-   }
+   "move": "pushFast"
   },
   {
    "cue": "Devon, England, 1855",
@@ -355,6 +337,11 @@
   },
   {
    "cue": "After a heavy snowfall",
+   "scene": "field",
+   "move": "push"
+  },
+  {
+   "cue": "a single line of",
    "scene": "lane",
    "move": "push",
    "prop": {
@@ -513,13 +500,7 @@
   {
    "cue": "Because in 1855",
    "scene": "rooftops",
-   "move": "pushFast",
-   "prop": {
-    "id": "hoofprint_closeup",
-    "x": 0.5,
-    "y": 0.8,
-    "h": 0.22
-   }
+   "move": "pushFast"
   }
  ],
  "applied_insights": []

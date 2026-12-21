@@ -1312,20 +1312,6 @@
    ],
    "light": "hot bright summer afternoon sun from the upper right, warm gold highlights, cool teal shadows"
   },
-  "hoofprint_closeup": {
-   "file": "props/hoofprint_closeup.png",
-   "kind": "prop",
-   "w": 883,
-   "h": 704,
-   "tags": [
-    "hoofprint",
-    "snow",
-    "print",
-    "cloven",
-    "devil's footprints"
-   ],
-   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
-  },
   "hoofprint_trail": {
    "file": "props/hoofprint_trail.png",
    "kind": "prop",
