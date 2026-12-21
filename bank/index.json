@@ -410,6 +410,48 @@
     "village"
    ],
    "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "colonel_1955": {
+   "file": "cast/colonel_1955.png",
+   "kind": "cast",
+   "w": 751,
+   "h": 1444,
+   "tags": [
+    "colonel",
+    "air force",
+    "1955",
+    "officer",
+    "telephone"
+   ],
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents"
+  },
+  "child_on_phone_1955": {
+   "file": "cast/child_on_phone_1955.png",
+   "kind": "cast",
+   "w": 1099,
+   "h": 1456,
+   "tags": [
+    "child",
+    "kid",
+    "1955",
+    "telephone",
+    "christmas"
+   ],
+   "light": "warm Christmas tree and lamp light from the left, cool blue snowy window light, gold accents"
+  },
+  "airmen_on_phones_1955": {
+   "file": "cast/airmen_on_phones_1955.png",
+   "kind": "cast",
+   "w": 994,
+   "h": 847,
+   "tags": [
+    "airmen",
+    "air force",
+    "1955",
+    "telephones",
+    "group"
+   ],
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents"
   }
  },
  "props": {
@@ -1444,6 +1486,75 @@
     "escaped"
    ],
    "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "red_phone_1950s": {
+   "file": "props/red_phone_1950s.png",
+   "kind": "prop",
+   "w": 998,
+   "h": 655,
+   "tags": [
+    "telephone",
+    "red phone",
+    "hotline",
+    "1950s",
+    "cold war"
+   ],
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents"
+  },
+  "santa_ad_1955": {
+   "file": "props/santa_ad_1955.png",
+   "kind": "prop",
+   "w": 1070,
+   "h": 912,
+   "tags": [
+    "newspaper",
+    "advert",
+    "santa",
+    "1955",
+    "phone number"
+   ],
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents"
+  },
+  "black_phones_row": {
+   "file": "props/black_phones_row.png",
+   "kind": "prop",
+   "w": 1077,
+   "h": 355,
+   "tags": [
+    "telephones",
+    "row",
+    "1950s",
+    "calls"
+   ],
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents"
+  },
+  "sleigh_drawing": {
+   "file": "props/sleigh_drawing.png",
+   "kind": "prop",
+   "w": 1058,
+   "h": 624,
+   "tags": [
+    "sleigh",
+    "drawing",
+    "santa",
+    "reindeer",
+    "grease pencil"
+   ],
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents"
+  },
+  "radar_dish_tower": {
+   "file": "props/radar_dish_tower.png",
+   "kind": "prop",
+   "w": 712,
+   "h": 959,
+   "tags": [
+    "radar",
+    "dish",
+    "military",
+    "tower",
+    "modern"
+   ],
+   "light": "warm lamp key from upper right, cool moonlit fill"
   }
  },
  "elements": {
@@ -2433,6 +2544,76 @@
    "horizon": 0.44,
    "camera": "eye level",
    "seat": true
+  },
+  "room_air_defense_ops_1955": {
+   "file": "elements/room_air_defense_ops_1955.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "interior",
+    "operations room",
+    "air defense",
+    "1950s",
+    "cold war",
+    "night",
+    "plotting board"
+   ],
+   "time": "night",
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents",
+   "camera": "eye level"
+  },
+  "near_ops_desk": {
+   "file": "elements/near_ops_desk.png",
+   "kind": "near",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "desk",
+    "wood",
+    "office",
+    "1950s",
+    "seat",
+    "night"
+   ],
+   "time": "night",
+   "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents",
+   "camera": "eye level",
+   "seat": true
+  },
+  "room_living_room_1955": {
+   "file": "elements/room_living_room_1955.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "interior",
+    "living room",
+    "1955",
+    "christmas",
+    "home",
+    "night"
+   ],
+   "time": "night",
+   "light": "warm Christmas tree and lamp light from the left, cool blue snowy window light, gold accents",
+   "camera": "eye level"
+  },
+  "ground_snowy_plain_night": {
+   "file": "elements/ground_snowy_plain_night.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "plain",
+    "snow",
+    "night",
+    "colorado",
+    "winter"
+   ],
+   "time": "night",
+   "light": "warm lamp key from upper right, cool moonlit fill",
+   "horizon": 0.485,
+   "camera": "eye level"
   }
  }
 }

@@ -1,0 +1,289 @@
+{
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 2.6830000000000003,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/desk",
+   "move": "pushFast",
+   "grade": 12371164,
+   "cue": "The phone that only",
+   "prop": {
+    "id": "red_phone_1950s",
+    "x": 576.0,
+    "y": 1269.76,
+    "h": 0.32
+   }
+  },
+  {
+   "start": 2.683,
+   "end": 5.236999999999999,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/desk",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "Colorado Springs, 1955",
+   "hex": {
+    "size": 0.27,
+    "mood": "wide"
+   }
+  },
+  {
+   "start": 5.237,
+   "end": 8.905999999999999,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/ops",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "Air defense headquarters, the"
+  },
+  {
+   "start": 8.906,
+   "end": 12.168,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/ops",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "Colonel Harry Shoup grabbed",
+   "cast": [
+    {
+     "id": "colonel_1955",
+     "x": 576.0,
+     "y": 1884.16,
+     "h": 0.6,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 12371164
+    }
+   ]
+  },
+  {
+   "start": 12.168,
+   "end": 13.852,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/home",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "Then a small voice",
+   "cast": [
+    {
+     "id": "child_on_phone_1955",
+     "x": 576.0,
+     "y": 1843.2,
+     "h": 0.45,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 12371164
+    }
+   ]
+  },
+  {
+   "start": 13.852,
+   "end": 15.535,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/home",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "Is this Santa Claus",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "cast": [
+    {
+     "id": "child_on_phone_1955",
+     "x": 576.0,
+     "y": 1843.2,
+     "h": 0.45,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 12371164
+    }
+   ]
+  },
+  {
+   "start": 15.535,
+   "end": 18.275000000000002,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/ops",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "A Sears ad had",
+   "insert": true,
+   "prop": {
+    "id": "santa_ad_1955",
+    "anim": "float",
+    "size": 0.62,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 18.275,
+   "end": 19.807000000000002,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/desk",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "More children called",
+   "prop": {
+    "id": "black_phones_row",
+    "x": 576.0,
+    "y": 1228.8,
+    "h": 0.2
+   }
+  },
+  {
+   "start": 19.807,
+   "end": 20.736,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/desk",
+   "move": "pushFast",
+   "grade": 12371164,
+   "cue": "Wait",
+   "hex": {
+    "size": 0.27,
+    "mood": "wide"
+   }
+  },
+  {
+   "start": 20.736,
+   "end": 22.257,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/ops",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "He didn't hang up",
+   "zoom": 1.2,
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "cast": [
+    {
+     "id": "colonel_1955",
+     "x": 576.0,
+     "y": 1884.16,
+     "h": 0.6,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 12371164
+    }
+   ]
+  },
+  {
+   "start": 22.257,
+   "end": 24.463,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/ops",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "His airmen answered as",
+   "cast": [
+    {
+     "id": "airmen_on_phones_1955",
+     "x": 576.0,
+     "y": 1884.16,
+     "h": 0.45,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 12371164
+    }
+   ]
+  },
+  {
+   "start": 24.463,
+   "end": 28.155,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/ops",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "On Christmas Eve, someone",
+   "prop": {
+    "id": "sleigh_drawing",
+    "x": 576.0,
+    "y": 675.84,
+    "h": 0.16
+   }
+  },
+  {
+   "start": 28.155,
+   "end": 29.990000000000002,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/ops",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "Shoup let it stay",
+   "cast": [
+    {
+     "id": "colonel_1955",
+     "x": 345.59999999999997,
+     "y": 1884.16,
+     "h": 0.55,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 12371164
+    }
+   ],
+   "prop": {
+    "id": "sleigh_drawing",
+    "x": 691.1999999999999,
+    "y": 675.84,
+    "h": 0.16
+   }
+  },
+  {
+   "start": 29.99,
+   "end": 31.859,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/radar",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "So every Christmas Eve",
+   "prop": {
+    "id": "radar_dish_tower",
+    "x": 752.0,
+    "y": 2311.68,
+    "h": 0.45
+   }
+  },
+  {
+   "start": 31.859,
+   "end": 34.959,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/radar",
+   "move": "rise",
+   "grade": 12371164,
+   "cue": "military radar still watches",
+   "prop": {
+    "id": "radar_dish_tower",
+    "x": 752.0,
+    "y": 2311.68,
+    "h": 0.45
+   }
+  },
+  {
+   "start": 34.959,
+   "end": 37.263,
+   "loc": "../episodes/013-norad-santa-hotline-1955/scenes/desk",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "Because in 1955",
+   "prop": {
+    "id": "red_phone_1950s",
+    "x": 576.0,
+    "y": 1269.76,
+    "h": 0.3
+   }
+  }
+ ]
+}

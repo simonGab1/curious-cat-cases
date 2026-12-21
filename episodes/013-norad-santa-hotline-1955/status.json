@@ -1,0 +1,77 @@
+{
+ "attempts": 1,
+ "state": "qa",
+ "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/013-norad-santa-hotline-1955.mp4",
+ "title": "The Phone That Only Rang for War #shorts",
+ "description": "In 1955 a misprinted Sears ad sent children's calls for Santa to a secret Cold War air-defense hotline, and the colonel who answered started a Christmas tradition.\n\nSources:\nSmithsonian Magazine: Why NORAD Tracks Santa Claus https://www.smithsonianmag.com/blogs/air-space-museum/2020/12/21/why-norad-tracks-santa-claus/\nNPR / StoryCorps: NORAD's Santa Tracker Began With A Typo And A Good Sport https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport\n\n#mystery #shorts",
+ "tags": [
+  "true story",
+  "history",
+  "christmas",
+  "shorts",
+  "curious cat cases",
+  "norad",
+  "santa tracker",
+  "cold war",
+  "1955",
+  "colorado springs"
+ ],
+ "publish_at": null,
+ "finished": "2026-12-21T20:50:35Z",
+ "thumbnail_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/thumbnails/013-norad-santa-hotline-1955.jpg",
+ "qa": {
+  "auto": [
+   {
+    "id": "F1",
+    "ok": true,
+    "detail": "1080x1920"
+   },
+   {
+    "id": "F2",
+    "ok": true,
+    "detail": "37.3 s (aim 35-45, allowed 28-52)"
+   },
+   {
+    "id": "F3",
+    "ok": true,
+    "detail": "33.4 MB"
+   },
+   {
+    "id": "A1",
+    "ok": true,
+    "detail": "mean volume -15.7 dB"
+   },
+   {
+    "id": "V1",
+    "ok": true,
+    "detail": "0 black stretch(es)"
+   },
+   {
+    "id": "S1",
+    "ok": true,
+    "detail": "ends on the story, no sign-off; last captions: the sky / Because / in 1955"
+   },
+   {
+    "id": "L1",
+    "ok": true,
+    "detail": "0.25 s after the last word (at most 0.5 for a clean loop)"
+   },
+   {
+    "id": "V2",
+    "ok": true,
+    "detail": "no flat empty areas in the lower frame"
+   },
+   {
+    "id": "C5",
+    "ok": true,
+    "detail": "new cutouts are clean"
+   },
+   {
+    "id": "T3",
+    "ok": true,
+    "detail": "title box y 420-807, x 96-983"
+   }
+  ],
+  "auto_at": "2026-12-21T20:50:45Z"
+ }
+}

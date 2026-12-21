@@ -1,0 +1,436 @@
+[
+ {
+  "start": 0.058,
+  "end": 0.627,
+  "text": "The phone",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 0.627,
+  "end": 0.801,
+  "text": "that",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 0.801,
+  "end": 1.115,
+  "text": "only",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 1.115,
+  "end": 1.591,
+  "text": "rang",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 1.591,
+  "end": 2.148,
+  "text": "for war",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 2.148,
+  "end": 2.833,
+  "text": "rang",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 2.833,
+  "end": 3.425,
+  "text": "Colorado",
+  "y": 0.206,
+  "gold": false
+ },
+ {
+  "start": 3.425,
+  "end": 4.029,
+  "text": "Springs",
+  "y": 0.206,
+  "gold": false
+ },
+ {
+  "start": 4.029,
+  "end": 5.387,
+  "text": "1955",
+  "y": 0.206,
+  "gold": true
+ },
+ {
+  "start": 5.387,
+  "end": 6.06,
+  "text": "Air defense",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.06,
+  "end": 6.908,
+  "text": "headquarters",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.908,
+  "end": 7.349,
+  "text": "the Cold",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 7.349,
+  "end": 7.825,
+  "text": "War at",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 7.825,
+  "end": 9.056,
+  "text": "its coldest",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.056,
+  "end": 9.555,
+  "text": "Colonel",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 9.555,
+  "end": 9.95,
+  "text": "Harry",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.95,
+  "end": 10.472,
+  "text": "Shoup",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.472,
+  "end": 11.053,
+  "text": "grabbed",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.053,
+  "end": 11.483,
+  "text": "the red",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.483,
+  "end": 12.318,
+  "text": "line",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.318,
+  "end": 12.783,
+  "text": "Then",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.783,
+  "end": 13.317,
+  "text": "a small",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 13.317,
+  "end": 14.002,
+  "text": "voice",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.002,
+  "end": 14.408,
+  "text": "Is this",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.408,
+  "end": 14.757,
+  "text": "Santa",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 14.757,
+  "end": 15.685,
+  "text": "Claus?",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 15.685,
+  "end": 16.3,
+  "text": "A Sears",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 16.3,
+  "end": 16.776,
+  "text": "ad had",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 16.776,
+  "end": 17.159,
+  "text": "printed",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.159,
+  "end": 17.728,
+  "text": "his secret",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 17.728,
+  "end": 18.425,
+  "text": "number",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.425,
+  "end": 18.692,
+  "text": "More",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.692,
+  "end": 19.179,
+  "text": "children",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 19.179,
+  "end": 19.957,
+  "text": "called",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.957,
+  "end": 20.886,
+  "text": "Wait",
+  "y": 0.206,
+  "gold": false
+ },
+ {
+  "start": 20.886,
+  "end": 21.339,
+  "text": "He didn't",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.339,
+  "end": 21.594,
+  "text": "hang",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.594,
+  "end": 22.407,
+  "text": "up",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 22.407,
+  "end": 23.127,
+  "text": "His airmen",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 23.127,
+  "end": 23.627,
+  "text": "answered",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 23.627,
+  "end": 24.613,
+  "text": "as Santa",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 24.613,
+  "end": 25.24,
+  "text": "On Christmas",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 25.24,
+  "end": 25.751,
+  "text": "Eve",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 25.751,
+  "end": 26.134,
+  "text": "someone",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 26.134,
+  "end": 26.343,
+  "text": "drew",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 26.343,
+  "end": 26.924,
+  "text": "a sleigh",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 26.924,
+  "end": 27.144,
+  "text": "on the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 27.144,
+  "end": 27.551,
+  "text": "tracking",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 27.551,
+  "end": 28.305,
+  "text": "board",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 28.305,
+  "end": 28.874,
+  "text": "Shoup",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.874,
+  "end": 29.257,
+  "text": "let it",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 29.257,
+  "end": 30.14,
+  "text": "stay",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 30.14,
+  "end": 30.662,
+  "text": "So every",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 30.662,
+  "end": 31.185,
+  "text": "Christmas",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 31.185,
+  "end": 32.009,
+  "text": "Eve",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.009,
+  "end": 32.566,
+  "text": "military",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.566,
+  "end": 33.182,
+  "text": "radar",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 33.182,
+  "end": 33.576,
+  "text": "still",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 33.576,
+  "end": 34.017,
+  "text": "watches",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 34.017,
+  "end": 35.109,
+  "text": "the sky",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 35.109,
+  "end": 35.457,
+  "text": "Because",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 35.457,
+  "end": 37.263,
+  "text": "in 1955",
+  "y": 0.775,
+  "gold": true
+ }
+]
