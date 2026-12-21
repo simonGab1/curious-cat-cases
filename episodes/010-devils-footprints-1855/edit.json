@@ -1,0 +1,264 @@
+{
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 3.112,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/rooftops",
+   "move": "pushFast",
+   "grade": 16777215,
+   "cue": "Hoofprints crossed the rooftops",
+   "prop": {
+    "id": "hoofprint_closeup",
+    "x": 576.0,
+    "y": 1638.4,
+    "h": 0.26
+   }
+  },
+  {
+   "start": 3.112,
+   "end": 6.653,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/sill",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "Devon, England, 1855",
+   "hex": {
+    "size": 0.27,
+    "mood": "wide"
+   }
+  },
+  {
+   "start": 6.653,
+   "end": 12.4,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/lane",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "After a heavy snowfall",
+   "prop": {
+    "id": "hoofprint_trail",
+    "x": 576.0,
+    "y": 1761.28,
+    "h": 0.16
+   }
+  },
+  {
+   "start": 12.4,
+   "end": 13.375,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/lane",
+   "move": "hold",
+   "grade": 16777215,
+   "cue": "Over walls",
+   "insert": true,
+   "prop": {
+    "id": "wall_with_prints",
+    "anim": "float",
+    "size": 0.6,
+    "grade": 16777215
+   }
+  },
+  {
+   "start": 13.375,
+   "end": 14.639999999999999,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/rooftops",
+   "move": "panR",
+   "grade": 16777215,
+   "cue": "Across roofs"
+  },
+  {
+   "start": 14.64,
+   "end": 15.941,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/lane",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "Up to front doors",
+   "prop": {
+    "id": "front_door_snowy",
+    "x": 576.0,
+    "y": 1843.2,
+    "h": 0.42
+   }
+  },
+  {
+   "start": 15.941,
+   "end": 17.241,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/lane",
+   "move": "hold",
+   "grade": 16777215,
+   "cue": "where they stopped",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.8
+   ],
+   "prop": {
+    "id": "front_door_snowy",
+    "x": 576.0,
+    "y": 1843.2,
+    "h": 0.42
+   }
+  },
+  {
+   "start": 17.241,
+   "end": 19.853,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/field",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "One farmer found them",
+   "cast": [
+    {
+     "id": "farmer_1855",
+     "x": 368.64,
+     "y": 1843.2,
+     "h": 0.44,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 16777215
+    }
+   ],
+   "prop": {
+    "id": "haystack_snowy",
+    "x": 783.36,
+    "y": 1638.4,
+    "h": 0.26
+   }
+  },
+  {
+   "start": 19.853,
+   "end": 22.977,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/field",
+   "move": "panL",
+   "grade": 16777215,
+   "cue": "then again on the",
+   "prop": {
+    "id": "haystack_snowy",
+    "x": 576.0,
+    "y": 1638.4,
+    "h": 0.28
+   }
+  },
+  {
+   "start": 22.977,
+   "end": 23.963,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/sill",
+   "move": "hold",
+   "grade": 16777215,
+   "cue": "Theories",
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  },
+  {
+   "start": 23.963,
+   "end": 25.403000000000002,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/field",
+   "move": "hold",
+   "grade": 16777215,
+   "cue": "An escaped kangaroo",
+   "insert": true,
+   "prop": {
+    "id": "kangaroo_snow",
+    "anim": "float",
+    "size": 0.55,
+    "grade": 16777215
+   }
+  },
+  {
+   "start": 25.403,
+   "end": 27.899,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/field",
+   "move": "rise",
+   "grade": 16777215,
+   "cue": "A balloon dragging its",
+   "prop": {
+    "id": "balloon_shackles",
+    "x": 460.8,
+    "y": 860.16,
+    "h": 0.3,
+    "anim": "drift",
+    "move": [
+     138.24,
+     0
+    ]
+   }
+  },
+  {
+   "start": 27.899,
+   "end": 28.735000000000003,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/sill",
+   "move": "pushFast",
+   "grade": 16777215,
+   "cue": "Wait",
+   "hex": {
+    "size": 0.27,
+    "mood": "wide"
+   }
+  },
+  {
+   "start": 28.735,
+   "end": 32.056000000000004,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/field",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "Best guess: animals and",
+   "cast": [
+    {
+     "id": "hoaxer_1855",
+     "x": 737.28,
+     "y": 1843.2,
+     "h": 0.42,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 16777215
+    }
+   ],
+   "prop": {
+    "id": "badger_snow",
+    "x": 345.59999999999997,
+    "y": 1761.28,
+    "h": 0.12
+   }
+  },
+  {
+   "start": 32.056,
+   "end": 35.190000000000005,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/sill",
+   "move": "hold",
+   "grade": 16777215,
+   "cue": "Still unsolved",
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  },
+  {
+   "start": 35.19,
+   "end": 37.942,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/rooftops",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "If it snows tonight"
+  },
+  {
+   "start": 37.942,
+   "end": 40.06,
+   "loc": "../episodes/010-devils-footprints-1855/scenes/rooftops",
+   "move": "pushFast",
+   "grade": 16777215,
+   "cue": "Because in 1855",
+   "prop": {
+    "id": "hoofprint_closeup",
+    "x": 576.0,
+    "y": 1638.4,
+    "h": 0.22
+   }
+  }
+ ]
+}

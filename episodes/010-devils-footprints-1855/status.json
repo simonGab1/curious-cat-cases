@@ -1,0 +1,77 @@
+{
+ "attempts": 1,
+ "state": "qa",
+ "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/010-devils-footprints-1855.mp4",
+ "title": "The Footprints on the Rooftops #shorts",
+ "description": "In February 1855, after a night of heavy snow, a line of small hoofprints ran across Devon's villages, over walls and rooftops. Nobody has explained them since.\n\nSources:\nDiscovery UK: The Mystery of the Devil's Footprints https://www.discoveryuk.com/mysteries/the-mystery-of-the-devils-footprints/\nMental Floss: The Ongoing Mystery of the Devil's Footprints https://www.mentalfloss.com/history/mystery/ongoing-mystery-devils-footprints\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "unsolved",
+  "true story",
+  "history",
+  "shorts",
+  "curious cat cases",
+  "devil's footprints",
+  "devon",
+  "1855",
+  "victorian england"
+ ],
+ "publish_at": null,
+ "finished": "2026-12-21T02:14:19Z",
+ "thumbnail_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/thumbnails/010-devils-footprints-1855.jpg",
+ "qa": {
+  "auto": [
+   {
+    "id": "F1",
+    "ok": true,
+    "detail": "1080x1920"
+   },
+   {
+    "id": "F2",
+    "ok": true,
+    "detail": "40.1 s (aim 35-45, allowed 28-52)"
+   },
+   {
+    "id": "F3",
+    "ok": true,
+    "detail": "37.5 MB"
+   },
+   {
+    "id": "A1",
+    "ok": true,
+    "detail": "mean volume -15.7 dB"
+   },
+   {
+    "id": "V1",
+    "ok": true,
+    "detail": "0 black stretch(es)"
+   },
+   {
+    "id": "S1",
+    "ok": true,
+    "detail": "ends on the story, no sign-off; last captions: roof / Because / in 1855"
+   },
+   {
+    "id": "L1",
+    "ok": true,
+    "detail": "0.26 s after the last word (at most 0.5 for a clean loop)"
+   },
+   {
+    "id": "V2",
+    "ok": true,
+    "detail": "no flat empty areas in the lower frame"
+   },
+   {
+    "id": "C5",
+    "ok": true,
+    "detail": "new cutouts are clean"
+   },
+   {
+    "id": "T3",
+    "ok": true,
+    "detail": "title box y 420-828, x 96-983"
+   }
+  ],
+  "auto_at": "2026-12-21T02:14:29Z"
+ }
+}

@@ -1,0 +1,457 @@
+[
+ {
+  "start": 0.046,
+  "end": 0.766,
+  "text": "Hoofprints",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 0.766,
+  "end": 1.103,
+  "text": "crossed",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 1.103,
+  "end": 1.858,
+  "text": "the rooftops",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 1.858,
+  "end": 2.38,
+  "text": "in one",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 2.38,
+  "end": 3.262,
+  "text": "night",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.262,
+  "end": 4.202,
+  "text": "Devon",
+  "y": 0.16,
+  "gold": false
+ },
+ {
+  "start": 4.202,
+  "end": 5.073,
+  "text": "England",
+  "y": 0.16,
+  "gold": false
+ },
+ {
+  "start": 5.073,
+  "end": 6.803,
+  "text": "1855",
+  "y": 0.16,
+  "gold": true
+ },
+ {
+  "start": 6.803,
+  "end": 7.174,
+  "text": "After",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 7.174,
+  "end": 7.58,
+  "text": "a heavy",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 7.58,
+  "end": 8.289,
+  "text": "snowfall",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 8.289,
+  "end": 8.939,
+  "text": "a single",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 8.939,
+  "end": 9.241,
+  "text": "line",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.241,
+  "end": 9.786,
+  "text": "of small",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.786,
+  "end": 10.309,
+  "text": "cloven",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 10.309,
+  "end": 10.796,
+  "text": "prints",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.796,
+  "end": 11.458,
+  "text": "ran through",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.458,
+  "end": 12.55,
+  "text": "the villages",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.55,
+  "end": 12.909,
+  "text": "Over",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.909,
+  "end": 13.525,
+  "text": "walls",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 13.525,
+  "end": 14.152,
+  "text": "Across",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.152,
+  "end": 14.79,
+  "text": "roofs",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.79,
+  "end": 15.22,
+  "text": "Up to",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 15.22,
+  "end": 15.568,
+  "text": "front",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 15.568,
+  "end": 16.091,
+  "text": "doors",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 16.091,
+  "end": 16.323,
+  "text": "where",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 16.323,
+  "end": 16.497,
+  "text": "they",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 16.497,
+  "end": 17.391,
+  "text": "stopped",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.391,
+  "end": 18.123,
+  "text": "One farmer",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.123,
+  "end": 18.413,
+  "text": "found",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.413,
+  "end": 18.587,
+  "text": "them",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.587,
+  "end": 18.993,
+  "text": "on one",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.993,
+  "end": 19.26,
+  "text": "side",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.26,
+  "end": 19.446,
+  "text": "of a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.446,
+  "end": 20.003,
+  "text": "haystack",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 20.003,
+  "end": 20.178,
+  "text": "then",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 20.178,
+  "end": 20.514,
+  "text": "again",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 20.514,
+  "end": 20.77,
+  "text": "on the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 20.77,
+  "end": 21.292,
+  "text": "other",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.292,
+  "end": 21.989,
+  "text": "The stack",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.989,
+  "end": 23.127,
+  "text": "untouched",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 23.127,
+  "end": 24.113,
+  "text": "Theories?",
+  "y": 0.16,
+  "gold": false
+ },
+ {
+  "start": 24.113,
+  "end": 24.717,
+  "text": "An escaped",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.717,
+  "end": 25.553,
+  "text": "kangaroo",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 25.553,
+  "end": 26.424,
+  "text": "A balloon",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 26.424,
+  "end": 26.888,
+  "text": "dragging",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 26.888,
+  "end": 28.049,
+  "text": "its shackles",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.049,
+  "end": 28.885,
+  "text": "Wait",
+  "y": 0.16,
+  "gold": false
+ },
+ {
+  "start": 28.885,
+  "end": 29.176,
+  "text": "Best",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 29.176,
+  "end": 29.826,
+  "text": "guess",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 29.826,
+  "end": 30.453,
+  "text": "animals",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 30.453,
+  "end": 31.509,
+  "text": "and hoaxers",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 31.509,
+  "end": 32.206,
+  "text": "together",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.206,
+  "end": 32.566,
+  "text": "Still",
+  "y": 0.16,
+  "gold": false
+ },
+ {
+  "start": 32.566,
+  "end": 33.46,
+  "text": "unsolved",
+  "y": 0.16,
+  "gold": true
+ },
+ {
+  "start": 33.46,
+  "end": 34.156,
+  "text": "Animal",
+  "y": 0.16,
+  "gold": false
+ },
+ {
+  "start": 34.156,
+  "end": 35.34,
+  "text": "or hoax?",
+  "y": 0.16,
+  "gold": false
+ },
+ {
+  "start": 35.34,
+  "end": 35.666,
+  "text": "If it",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 35.666,
+  "end": 36.037,
+  "text": "snows",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 36.037,
+  "end": 36.757,
+  "text": "tonight",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 36.757,
+  "end": 37.059,
+  "text": "check",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 37.059,
+  "end": 37.233,
+  "text": "your",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 37.233,
+  "end": 38.092,
+  "text": "roof",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.092,
+  "end": 38.44,
+  "text": "Because",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.44,
+  "end": 40.06,
+  "text": "in 1855",
+  "y": 0.775,
+  "gold": true
+ }
+]
