@@ -1,0 +1,77 @@
+{
+ "attempts": 1,
+ "state": "qa",
+ "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/011-dyatlov-pass-1959.mp4",
+ "title": "Why Did They Cut Open Their Own Tent? #shorts",
+ "description": "In February 1959 nine hikers in the Ural Mountains cut their way out of their tent and fled into minus 25 degrees. A 2021 study suggests a delayed slab avalanche.\n\nSources:\nEPFL: Using science to explore a 60-year-old Russian mystery https://longread.epfl.ch/en/dossier/q\nThe Moscow Times (AFP): Study Sheds New Light on Russia's Dyatlov Pass Mountain Mystery https://www.themoscowtimes.com/2021/01/28/study-sheds-new-light-on-russias-dyatlov-pass-mountain-mystery-a72771\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "unsolved",
+  "true story",
+  "history",
+  "shorts",
+  "curious cat cases",
+  "dyatlov pass",
+  "ural mountains",
+  "1959",
+  "avalanche"
+ ],
+ "publish_at": null,
+ "finished": "2026-12-21T21:05:37Z",
+ "thumbnail_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/thumbnails/011-dyatlov-pass-1959.jpg",
+ "qa": {
+  "auto": [
+   {
+    "id": "F1",
+    "ok": true,
+    "detail": "1080x1920"
+   },
+   {
+    "id": "F2",
+    "ok": true,
+    "detail": "39.9 s (aim 35-45, allowed 28-52)"
+   },
+   {
+    "id": "F3",
+    "ok": true,
+    "detail": "36.4 MB"
+   },
+   {
+    "id": "A1",
+    "ok": true,
+    "detail": "mean volume -15.7 dB"
+   },
+   {
+    "id": "V1",
+    "ok": true,
+    "detail": "0 black stretch(es)"
+   },
+   {
+    "id": "S1",
+    "ok": true,
+    "detail": "ends on the story, no sign-off; last captions: back / to explain / why"
+   },
+   {
+    "id": "L1",
+    "ok": true,
+    "detail": "0.25 s after the last word (at most 0.5 for a clean loop)"
+   },
+   {
+    "id": "V2",
+    "ok": true,
+    "detail": "no flat empty areas in the lower frame"
+   },
+   {
+    "id": "C5",
+    "ok": false,
+    "detail": "may still have scenery around them, look closely: canvas_slits"
+   },
+   {
+    "id": "T3",
+    "ok": true,
+    "detail": "title box y 420-867, x 96-983"
+   }
+  ],
+  "auto_at": "2026-12-21T21:05:48Z"
+ }
+}

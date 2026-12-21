@@ -1,0 +1,471 @@
+[
+ {
+  "start": 0.035,
+  "end": 0.499,
+  "text": "Nine",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 0.499,
+  "end": 1.103,
+  "text": "hikers",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 1.103,
+  "end": 1.544,
+  "text": "cut their",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 1.544,
+  "end": 2.078,
+  "text": "own tent",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 2.078,
+  "end": 2.891,
+  "text": "open",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 2.891,
+  "end": 3.32,
+  "text": "Ural",
+  "y": 0.225,
+  "gold": true
+ },
+ {
+  "start": 3.32,
+  "end": 4.191,
+  "text": "Mountains",
+  "y": 0.225,
+  "gold": false
+ },
+ {
+  "start": 4.191,
+  "end": 4.69,
+  "text": "February",
+  "y": 0.225,
+  "gold": false
+ },
+ {
+  "start": 4.69,
+  "end": 5.979,
+  "text": "1959",
+  "y": 0.225,
+  "gold": true
+ },
+ {
+  "start": 5.979,
+  "end": 6.467,
+  "text": "Minus",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 6.467,
+  "end": 7.779,
+  "text": "twenty-five",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 7.779,
+  "end": 8.221,
+  "text": "After",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 8.221,
+  "end": 9.022,
+  "text": "midnight",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 9.022,
+  "end": 9.509,
+  "text": "something",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.509,
+  "end": 9.73,
+  "text": "made",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.73,
+  "end": 9.974,
+  "text": "them",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.974,
+  "end": 10.473,
+  "text": "slash",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.473,
+  "end": 10.775,
+  "text": "through",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.775,
+  "end": 11.576,
+  "text": "the canvas",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 11.576,
+  "end": 12.133,
+  "text": "and run",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.133,
+  "end": 12.4,
+  "text": "for the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.4,
+  "end": 13.074,
+  "text": "forest",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 13.074,
+  "end": 13.735,
+  "text": "a kilometer",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 13.735,
+  "end": 14.281,
+  "text": "away",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.281,
+  "end": 14.687,
+  "text": "without",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.687,
+  "end": 15.036,
+  "text": "proper",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 15.036,
+  "end": 16.057,
+  "text": "clothes",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 16.057,
+  "end": 16.637,
+  "text": "Searchers",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 16.637,
+  "end": 16.928,
+  "text": "found",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 16.928,
+  "end": 17.438,
+  "text": "the tent",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 17.438,
+  "end": 17.81,
+  "text": "weeks",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.81,
+  "end": 18.553,
+  "text": "later",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.553,
+  "end": 18.808,
+  "text": "Some",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.808,
+  "end": 19.052,
+  "text": "of the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.052,
+  "end": 19.4,
+  "text": "nine",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.4,
+  "end": 19.993,
+  "text": "had chest",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.993,
+  "end": 20.55,
+  "text": "and skull",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 20.55,
+  "end": 21.467,
+  "text": "fractures",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 21.467,
+  "end": 22.454,
+  "text": "Theories?",
+  "y": 0.225,
+  "gold": false
+ },
+ {
+  "start": 22.454,
+  "end": 23.394,
+  "text": "A yeti",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 23.394,
+  "end": 24.056,
+  "text": "A secret",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.056,
+  "end": 24.52,
+  "text": "weapons",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 24.52,
+  "end": 25.403,
+  "text": "test",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 25.403,
+  "end": 26.262,
+  "text": "Wait",
+  "y": 0.225,
+  "gold": false
+ },
+ {
+  "start": 26.262,
+  "end": 27.853,
+  "text": "In 2021",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 27.853,
+  "end": 28.596,
+  "text": "scientists",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.596,
+  "end": 28.968,
+  "text": "modelled",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.968,
+  "end": 29.548,
+  "text": "a small",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 29.548,
+  "end": 29.989,
+  "text": "slab",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 29.989,
+  "end": 30.93,
+  "text": "avalanche",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 30.93,
+  "end": 31.417,
+  "text": "released",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 31.417,
+  "end": 31.998,
+  "text": "hours",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 31.998,
+  "end": 32.346,
+  "text": "after",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.346,
+  "end": 32.555,
+  "text": "they",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.555,
+  "end": 33.043,
+  "text": "dug into",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 33.043,
+  "end": 33.832,
+  "text": "the slope",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 33.832,
+  "end": 34.296,
+  "text": "A best",
+  "y": 0.225,
+  "gold": false
+ },
+ {
+  "start": 34.296,
+  "end": 34.749,
+  "text": "guess",
+  "y": 0.225,
+  "gold": false
+ },
+ {
+  "start": 34.749,
+  "end": 35.887,
+  "text": "not proof",
+  "y": 0.225,
+  "gold": true
+ },
+ {
+  "start": 35.887,
+  "end": 36.607,
+  "text": "Avalanche",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 36.607,
+  "end": 37.152,
+  "text": "or something",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 37.152,
+  "end": 37.791,
+  "text": "else?",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 37.791,
+  "end": 38.279,
+  "text": "Nobody",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.279,
+  "end": 38.522,
+  "text": "came",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.522,
+  "end": 38.755,
+  "text": "back",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 38.755,
+  "end": 39.393,
+  "text": "to explain",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 39.393,
+  "end": 39.945,
+  "text": "why",
+  "y": 0.775,
+  "gold": false
+ }
+]

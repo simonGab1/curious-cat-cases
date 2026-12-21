@@ -1,0 +1,305 @@
+{
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 2.741,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/found",
+   "move": "pushFast",
+   "grade": 16777215,
+   "cue": "Nine hikers cut",
+   "prop": {
+    "id": "torn_tent_1959",
+    "x": 576.0,
+    "y": 1679.36,
+    "h": 0.34
+   }
+  },
+  {
+   "start": 2.741,
+   "end": 5.829,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/rock",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "Ural Mountains",
+   "hex": {
+    "size": 0.27,
+    "mood": "wide"
+   }
+  },
+  {
+   "start": 5.829,
+   "end": 7.629,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/night",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "Minus twenty-five",
+   "insert": true,
+   "prop": {
+    "id": "thermometer_minus25",
+    "anim": "float",
+    "size": 0.6,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 7.629,
+   "end": 9.824,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/night",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "After midnight, something made",
+   "prop": {
+    "id": "tent_dug_in_1959",
+    "x": 576.0,
+    "y": 1720.32,
+    "h": 0.28
+   }
+  },
+  {
+   "start": 9.824,
+   "end": 11.426,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/night",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "slash through the canvas",
+   "insert": true,
+   "prop": {
+    "id": "canvas_slits",
+    "anim": "float",
+    "size": 0.6,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 11.426,
+   "end": 14.131,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/night",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "and run for the",
+   "cast": [
+    {
+     "id": "hikers_fleeing_1959",
+     "x": 576.0,
+     "y": 1638.4,
+     "h": 0.22,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 12371164
+    }
+   ]
+  },
+  {
+   "start": 14.131,
+   "end": 15.906999999999998,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/night",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "without proper clothes",
+   "insert": true,
+   "prop": {
+    "id": "gear_left_behind",
+    "anim": "float",
+    "size": 0.6,
+    "grade": 12371164
+   }
+  },
+  {
+   "start": 15.907,
+   "end": 18.403000000000002,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/found",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "Searchers found the tent",
+   "cast": [
+    {
+     "id": "searchers_skis_1959",
+     "x": 368.64,
+     "y": 1843.2,
+     "h": 0.42,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 16777215
+    }
+   ],
+   "prop": {
+    "id": "torn_tent_1959",
+    "x": 806.4,
+    "y": 1638.4,
+    "h": 0.24
+   }
+  },
+  {
+   "start": 18.403,
+   "end": 21.317,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/found",
+   "move": "hold",
+   "grade": 16777215,
+   "cue": "Some of the nine",
+   "insert": true,
+   "prop": {
+    "id": "case_file_1959",
+    "anim": "float",
+    "size": 0.6,
+    "grade": 16777215
+   }
+  },
+  {
+   "start": 21.317,
+   "end": 22.304000000000002,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/rock",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "Theories",
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  },
+  {
+   "start": 22.304,
+   "end": 23.244,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/night",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "A yeti",
+   "prop": {
+    "id": "yeti_storybook",
+    "x": 576.0,
+    "y": 1761.28,
+    "h": 0.5
+   }
+  },
+  {
+   "start": 23.244,
+   "end": 25.253,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/night",
+   "move": "rise",
+   "grade": 12371164,
+   "cue": "A secret weapons test",
+   "prop": {
+    "id": "rocket_trail_night",
+    "x": 691.1999999999999,
+    "y": 778.24,
+    "h": 0.4,
+    "anim": "drift"
+   }
+  },
+  {
+   "start": 25.253,
+   "end": 26.112000000000002,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/rock",
+   "move": "pushFast",
+   "grade": 12371164,
+   "cue": "Wait",
+   "hex": {
+    "size": 0.27,
+    "mood": "wide"
+   }
+  },
+  {
+   "start": 26.112,
+   "end": 28.818,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/lab",
+   "move": "push",
+   "grade": 15921128,
+   "cue": "In 2021, scientists modelled",
+   "cast": [
+    {
+     "id": "lab_scientist_modern",
+     "x": 576.0,
+     "y": 1884.16,
+     "h": 0.55,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 15921128
+    }
+   ]
+  },
+  {
+   "start": 28.818,
+   "end": 30.78,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/night",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "a small slab avalanche",
+   "prop": {
+    "id": "snow_slab_breaking",
+    "x": 576.0,
+    "y": 1556.48,
+    "h": 0.34
+   }
+  },
+  {
+   "start": 30.78,
+   "end": 33.682,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/night",
+   "move": "push",
+   "grade": 12371164,
+   "cue": "released hours after they",
+   "zoom": 1.2,
+   "focus": [
+    0.5,
+    0.78
+   ],
+   "prop": {
+    "id": "tent_dug_in_1959",
+    "x": 576.0,
+    "y": 1720.32,
+    "h": 0.3
+   }
+  },
+  {
+   "start": 33.682,
+   "end": 35.737,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/rock",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "A best guess, not proof",
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  },
+  {
+   "start": 35.737,
+   "end": 37.641,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/night",
+   "move": "hold",
+   "grade": 12371164,
+   "cue": "Avalanche, or something else",
+   "prop": {
+    "id": "snow_slab_breaking",
+    "x": 576.0,
+    "y": 1556.48,
+    "h": 0.34
+   }
+  },
+  {
+   "start": 37.641,
+   "end": 39.945,
+   "loc": "../episodes/011-dyatlov-pass-1959/scenes/found",
+   "move": "push",
+   "grade": 16777215,
+   "cue": "Nobody came back to",
+   "prop": {
+    "id": "torn_tent_1959",
+    "x": 576.0,
+    "y": 1679.36,
+    "h": 0.34
+   }
+  }
+ ]
+}

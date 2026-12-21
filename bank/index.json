@@ -452,6 +452,34 @@
     "group"
    ],
    "light": "warm desk lamp light from the lower right, cool teal glow from the big plotting board, gold accents"
+  },
+  "hikers_fleeing_1959": {
+   "file": "cast/hikers_fleeing_1959.png",
+   "kind": "cast",
+   "w": 1146,
+   "h": 965,
+   "tags": [
+    "hikers",
+    "1959",
+    "group",
+    "snow",
+    "fleeing"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  "searchers_skis_1959": {
+   "file": "cast/searchers_skis_1959.png",
+   "kind": "cast",
+   "w": 1107,
+   "h": 835,
+   "tags": [
+    "searchers",
+    "rescue",
+    "1959",
+    "skis",
+    "soviet"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
   }
  },
  "props": {
@@ -1555,6 +1583,130 @@
     "modern"
    ],
    "light": "warm lamp key from upper right, cool moonlit fill"
+  },
+  "torn_tent_1959": {
+   "file": "props/torn_tent_1959.png",
+   "kind": "prop",
+   "w": 1145,
+   "h": 652,
+   "tags": [
+    "tent",
+    "torn",
+    "slashed",
+    "canvas",
+    "1959",
+    "snow"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "tent_dug_in_1959": {
+   "file": "props/tent_dug_in_1959.png",
+   "kind": "prop",
+   "w": 1132,
+   "h": 615,
+   "tags": [
+    "tent",
+    "intact",
+    "canvas",
+    "1959",
+    "snow"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  "canvas_slits": {
+   "file": "props/canvas_slits.png",
+   "kind": "prop",
+   "w": 916,
+   "h": 810,
+   "tags": [
+    "canvas",
+    "slit",
+    "cut",
+    "tent",
+    "knife"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  "thermometer_minus25": {
+   "file": "props/thermometer_minus25.png",
+   "kind": "prop",
+   "w": 771,
+   "h": 1020,
+   "tags": [
+    "thermometer",
+    "cold",
+    "minus 25",
+    "frost"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  "gear_left_behind": {
+   "file": "props/gear_left_behind.png",
+   "kind": "prop",
+   "w": 1072,
+   "h": 787,
+   "tags": [
+    "boots",
+    "coats",
+    "gear",
+    "abandoned",
+    "snow"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  "case_file_1959": {
+   "file": "props/case_file_1959.png",
+   "kind": "prop",
+   "w": 1065,
+   "h": 1074,
+   "tags": [
+    "file",
+    "report",
+    "document",
+    "1959",
+    "soviet"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "yeti_storybook": {
+   "file": "props/yeti_storybook.png",
+   "kind": "prop",
+   "w": 979,
+   "h": 1003,
+   "tags": [
+    "yeti",
+    "monster",
+    "theory",
+    "snow"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  "rocket_trail_night": {
+   "file": "props/rocket_trail_night.png",
+   "kind": "prop",
+   "w": 1035,
+   "h": 1012,
+   "tags": [
+    "rocket",
+    "missile",
+    "weapons test",
+    "theory",
+    "trail"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  "snow_slab_breaking": {
+   "file": "props/snow_slab_breaking.png",
+   "kind": "prop",
+   "w": 1084,
+   "h": 689,
+   "tags": [
+    "avalanche",
+    "slab",
+    "snow",
+    "crack"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
   }
  },
  "elements": {
@@ -2613,6 +2765,115 @@
    "time": "night",
    "light": "warm lamp key from upper right, cool moonlit fill",
    "horizon": 0.485,
+   "camera": "eye level"
+  },
+  "sky_winter_night_mountains": {
+   "file": "elements/sky_winter_night_mountains.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "night",
+    "winter",
+    "stars",
+    "moon",
+    "clear",
+    "cold"
+   ],
+   "time": "night",
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  "far_ural_ridge_night": {
+   "file": "elements/far_ural_ridge_night.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "mountains",
+    "ural",
+    "snow",
+    "ridge",
+    "forest",
+    "night",
+    "russia"
+   ],
+   "time": "night",
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  "ground_snowy_slope_night": {
+   "file": "elements/ground_snowy_slope_night.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "slope",
+    "snow",
+    "mountain",
+    "night",
+    "winter"
+   ],
+   "time": "night",
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  "near_snow_rock_ledge": {
+   "file": "elements/near_snow_rock_ledge.png",
+   "kind": "near",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "rock",
+    "boulder",
+    "snow",
+    "ledge",
+    "seat",
+    "night"
+   ],
+   "time": "night",
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents",
+   "horizon": 0.44,
+   "camera": "eye level",
+   "seat": true
+  },
+  "far_ural_ridge_dawn": {
+   "file": "elements/far_ural_ridge_dawn.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "mountains",
+    "ural",
+    "snow",
+    "ridge",
+    "forest",
+    "dawn",
+    "russia"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  "ground_snowy_slope_dawn": {
+   "file": "elements/ground_snowy_slope_dawn.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "slope",
+    "snow",
+    "mountain",
+    "dawn",
+    "winter"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
    "camera": "eye level"
   }
  }
