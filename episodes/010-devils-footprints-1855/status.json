@@ -1,5 +1,0 @@
-{
- "attempts": 1,
- "state": "failed",
- "error": "voice runs 52.5 s, over the 50 s limit (QA S3): cut a line from the script; the recording is kept, so only the new script costs voice credits"
-}
