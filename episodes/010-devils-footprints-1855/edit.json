@@ -160,12 +160,11 @@
    "move": "hold",
    "grade": 16777215,
    "cue": "An escaped kangaroo",
-   "insert": true,
    "prop": {
     "id": "kangaroo_snow",
-    "anim": "float",
-    "size": 0.55,
-    "grade": 16777215
+    "x": 576.0,
+    "y": 1761.28,
+    "h": 0.5
    }
   },
   {
