@@ -480,6 +480,47 @@
     "soviet"
    ],
    "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  "army_soldiers_1965": {
+   "file": "cast/army_soldiers_1965.png",
+   "kind": "cast",
+   "w": 1116,
+   "h": 1506,
+   "tags": [
+    "soldiers",
+    "army",
+    "1965",
+    "guard",
+    "military"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
+  },
+  "locals_1965": {
+   "file": "cast/locals_1965.png",
+   "kind": "cast",
+   "w": 1132,
+   "h": 1154,
+   "tags": [
+    "locals",
+    "townspeople",
+    "1965",
+    "witnesses",
+    "pointing"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
+  },
+  "witness_elderly": {
+   "file": "cast/witness_elderly.png",
+   "kind": "cast",
+   "w": 691,
+   "h": 1497,
+   "tags": [
+    "witness",
+    "elderly",
+    "man",
+    "describing"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
   }
  },
  "props": {
@@ -1707,6 +1748,63 @@
     "crack"
    ],
    "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  "acorn_on_truck": {
+   "file": "props/acorn_on_truck.png",
+   "kind": "prop",
+   "w": 1023,
+   "h": 769,
+   "tags": [
+    "truck",
+    "army",
+    "acorn",
+    "object",
+    "1965",
+    "tarp"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
+  },
+  "air_force_memo_1965": {
+   "file": "props/air_force_memo_1965.png",
+   "kind": "prop",
+   "w": 1012,
+   "h": 1052,
+   "tags": [
+    "memo",
+    "document",
+    "air force",
+    "1965",
+    "official"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
+  },
+  "soviet_probe_falling": {
+   "file": "props/soviet_probe_falling.png",
+   "kind": "prop",
+   "w": 1079,
+   "h": 995,
+   "tags": [
+    "satellite",
+    "probe",
+    "soviet",
+    "space",
+    "falling"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
+  },
+  "empty_records_box": {
+   "file": "props/empty_records_box.png",
+   "kind": "prop",
+   "w": 1044,
+   "h": 720,
+   "tags": [
+    "box",
+    "records",
+    "archive",
+    "missing",
+    "documents"
+   ],
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents"
   }
  },
  "elements": {
@@ -2875,6 +2973,95 @@
    "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
    "horizon": 0.44,
    "camera": "eye level"
+  },
+  "sky_winter_dusk": {
+   "file": "elements/sky_winter_dusk.png",
+   "kind": "sky",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "dusk",
+    "winter",
+    "evening",
+    "stars",
+    "cold"
+   ],
+   "time": "dusk",
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "far_pa_wooded_hills": {
+   "file": "elements/far_pa_wooded_hills.png",
+   "kind": "far",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "hills",
+    "woods",
+    "village",
+    "pennsylvania",
+    "1960s",
+    "winter"
+   ],
+   "time": "dusk",
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_winter_woods_edge": {
+   "file": "elements/ground_winter_woods_edge.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "woods",
+    "forest",
+    "winter",
+    "track",
+    "pennsylvania",
+    "dusk"
+   ],
+   "time": "dusk",
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "ground_lake_erie_dusk": {
+   "file": "elements/ground_lake_erie_dusk.png",
+   "kind": "ground",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "lake",
+    "lake erie",
+    "water",
+    "dusk",
+    "winter"
+   ],
+   "time": "dusk",
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents",
+   "horizon": 0.5,
+   "camera": "eye level"
+  },
+  "near_frosty_fence": {
+   "file": "elements/near_frosty_fence.png",
+   "kind": "near",
+   "w": 1152,
+   "h": 2048,
+   "tags": [
+    "fence",
+    "wood",
+    "frost",
+    "rural",
+    "seat",
+    "dusk"
+   ],
+   "time": "dusk",
+   "light": "last orange dusk glow low from the left, cold blue-indigo shadows, gold accents",
+   "horizon": 0.5,
+   "camera": "eye level",
+   "seat": true
   }
  }
 }

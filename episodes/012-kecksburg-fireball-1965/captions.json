@@ -1,0 +1,471 @@
+[
+ {
+  "start": 0.035,
+  "end": 0.639,
+  "text": "Something",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 0.639,
+  "end": 1.08,
+  "text": "fell",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 1.08,
+  "end": 1.312,
+  "text": "from",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 1.312,
+  "end": 2.334,
+  "text": "the sky",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 2.334,
+  "end": 3.007,
+  "text": "The Army",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 3.007,
+  "end": 3.692,
+  "text": "came",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 3.692,
+  "end": 4.47,
+  "text": "Kecksburg",
+  "y": 0.166,
+  "gold": false
+ },
+ {
+  "start": 4.47,
+  "end": 5.445,
+  "text": "Pennsylvania",
+  "y": 0.166,
+  "gold": false
+ },
+ {
+  "start": 5.445,
+  "end": 6.06,
+  "text": "December",
+  "y": 0.166,
+  "gold": false
+ },
+ {
+  "start": 6.06,
+  "end": 7.744,
+  "text": "1965",
+  "y": 0.166,
+  "gold": true
+ },
+ {
+  "start": 7.744,
+  "end": 8.51,
+  "text": "A fireball",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 8.51,
+  "end": 8.905,
+  "text": "crossed",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 8.905,
+  "end": 9.242,
+  "text": "several",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.242,
+  "end": 9.625,
+  "text": "states",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 9.625,
+  "end": 10.612,
+  "text": "and Canada",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 10.612,
+  "end": 11.181,
+  "text": "Locals",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.181,
+  "end": 11.424,
+  "text": "said",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.424,
+  "end": 11.796,
+  "text": "it came",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 11.796,
+  "end": 12.028,
+  "text": "down",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.028,
+  "end": 12.237,
+  "text": "in the",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 12.237,
+  "end": 13.119,
+  "text": "woods",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 13.119,
+  "end": 13.723,
+  "text": "The Army",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 13.723,
+  "end": 14.13,
+  "text": "sealed",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.13,
+  "end": 14.315,
+  "text": "them",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.315,
+  "end": 14.919,
+  "text": "off",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 14.919,
+  "end": 15.558,
+  "text": "The official",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 15.558,
+  "end": 16.243,
+  "text": "memo",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 16.243,
+  "end": 16.544,
+  "text": "They",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 16.544,
+  "end": 16.777,
+  "text": "could",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 16.777,
+  "end": 17.415,
+  "text": "not find",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 17.415,
+  "end": 18.379,
+  "text": "anything",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 18.379,
+  "end": 18.913,
+  "text": "Decades",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 18.913,
+  "end": 19.482,
+  "text": "later",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 19.482,
+  "end": 20.074,
+  "text": "witnesses",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 20.074,
+  "end": 20.573,
+  "text": "described",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 20.573,
+  "end": 21.014,
+  "text": "a metal",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.014,
+  "end": 21.525,
+  "text": "acorn",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 21.525,
+  "end": 21.723,
+  "text": "on a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 21.723,
+  "end": 22.419,
+  "text": "truck",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 22.419,
+  "end": 22.884,
+  "text": "NASA",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 22.884,
+  "end": 23.267,
+  "text": "blamed",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 23.267,
+  "end": 23.847,
+  "text": "a Soviet",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 23.847,
+  "end": 24.648,
+  "text": "satellite",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 24.648,
+  "end": 24.892,
+  "text": "then",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 24.892,
+  "end": 25.449,
+  "text": "misplaced",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 25.449,
+  "end": 26.378,
+  "text": "the documents",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 26.378,
+  "end": 26.947,
+  "text": "Wait",
+  "y": 0.166,
+  "gold": false
+ },
+ {
+  "start": 26.947,
+  "end": 27.736,
+  "text": "The fireball's",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 27.736,
+  "end": 28.096,
+  "text": "path",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.096,
+  "end": 28.526,
+  "text": "was too",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 28.526,
+  "end": 28.897,
+  "text": "steep",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 28.897,
+  "end": 29.13,
+  "text": "for a",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 29.13,
+  "end": 29.942,
+  "text": "satellite",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 29.942,
+  "end": 30.244,
+  "text": "Best",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 30.244,
+  "end": 30.906,
+  "text": "guess",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 30.906,
+  "end": 31.858,
+  "text": "a meteor",
+  "y": 0.775,
+  "gold": true
+ },
+ {
+  "start": 31.858,
+  "end": 32.346,
+  "text": "ending",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.346,
+  "end": 32.682,
+  "text": "over",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.682,
+  "end": 32.996,
+  "text": "Lake",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 32.996,
+  "end": 33.751,
+  "text": "Erie",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 33.751,
+  "end": 34.61,
+  "text": "Meteor",
+  "y": 0.166,
+  "gold": true
+ },
+ {
+  "start": 34.61,
+  "end": 35.643,
+  "text": "or cover-up?",
+  "y": 0.166,
+  "gold": false
+ },
+ {
+  "start": 35.643,
+  "end": 36.014,
+  "text": "Either",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 36.014,
+  "end": 36.572,
+  "text": "way",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 36.572,
+  "end": 36.839,
+  "text": "that",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 36.839,
+  "end": 37.257,
+  "text": "winter",
+  "y": 0.775,
+  "gold": false
+ },
+ {
+  "start": 37.257,
+  "end": 38.029,
+  "text": "evening",
+  "y": 0.775,
+  "gold": false
+ }
+]

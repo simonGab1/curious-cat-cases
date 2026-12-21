@@ -1,0 +1,282 @@
+{
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 2.184,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/woods",
+   "move": "pushFast",
+   "grade": 14272964,
+   "cue": "Something fell from the",
+   "prop": {
+    "id": "fireball_streak",
+    "x": 576.0,
+    "y": 1126.4,
+    "h": 0.5
+   }
+  },
+  {
+   "start": 2.184,
+   "end": 3.5420000000000003,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/woods",
+   "move": "push",
+   "grade": 14272964,
+   "cue": "The Army came",
+   "cast": [
+    {
+     "id": "army_soldiers_1965",
+     "x": 576.0,
+     "y": 1843.2,
+     "h": 0.45,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 14272964
+    }
+   ]
+  },
+  {
+   "start": 3.542,
+   "end": 7.593999999999999,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/fence",
+   "move": "push",
+   "grade": 14272964,
+   "cue": "Kecksburg, Pennsylvania",
+   "hex": {
+    "size": 0.27,
+    "mood": "wide"
+   }
+  },
+  {
+   "start": 7.594,
+   "end": 10.462,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/sky",
+   "move": "panR",
+   "grade": 14272964,
+   "cue": "A fireball crossed several",
+   "prop": {
+    "id": "fireball_streak",
+    "x": 460.8,
+    "y": 921.6,
+    "h": 0.35,
+    "anim": "drift",
+    "move": [
+     172.79999999999998,
+     0
+    ]
+   }
+  },
+  {
+   "start": 10.462,
+   "end": 12.969,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/woods",
+   "move": "push",
+   "grade": 14272964,
+   "cue": "Locals said it came",
+   "cast": [
+    {
+     "id": "locals_1965",
+     "x": 460.8,
+     "y": 1843.2,
+     "h": 0.42,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 14272964
+    }
+   ]
+  },
+  {
+   "start": 12.969,
+   "end": 14.769,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/woods",
+   "move": "hold",
+   "grade": 14272964,
+   "cue": "The Army sealed them",
+   "cast": [
+    {
+     "id": "army_soldiers_1965",
+     "x": 576.0,
+     "y": 1843.2,
+     "h": 0.5,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 14272964
+    }
+   ]
+  },
+  {
+   "start": 14.769,
+   "end": 18.229000000000003,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/woods",
+   "move": "hold",
+   "grade": 14272964,
+   "cue": "The official memo",
+   "insert": true,
+   "prop": {
+    "id": "air_force_memo_1965",
+    "anim": "float",
+    "size": 0.62,
+    "grade": 14272964
+   }
+  },
+  {
+   "start": 18.229,
+   "end": 20.423000000000002,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/woods",
+   "move": "push",
+   "grade": 14272964,
+   "cue": "Decades later, witnesses described",
+   "cast": [
+    {
+     "id": "witness_elderly",
+     "x": 576.0,
+     "y": 1884.16,
+     "h": 0.5,
+     "anim": "idle",
+     "flip": false,
+     "move": [
+      0,
+      0
+     ],
+     "grade": 14272964
+    }
+   ]
+  },
+  {
+   "start": 20.423,
+   "end": 22.269000000000002,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/woods",
+   "move": "push",
+   "grade": 14272964,
+   "cue": "a metal acorn on",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.76
+   ],
+   "prop": {
+    "id": "acorn_on_truck",
+    "x": 576.0,
+    "y": 1761.28,
+    "h": 0.4
+   }
+  },
+  {
+   "start": 22.269,
+   "end": 24.498,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/sky",
+   "move": "rise",
+   "grade": 14272964,
+   "cue": "NASA blamed a Soviet",
+   "prop": {
+    "id": "soviet_probe_falling",
+    "x": 576.0,
+    "y": 921.6,
+    "h": 0.3,
+    "anim": "drift"
+   }
+  },
+  {
+   "start": 24.498,
+   "end": 26.228,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/woods",
+   "move": "hold",
+   "grade": 14272964,
+   "cue": "then misplaced the documents",
+   "insert": true,
+   "prop": {
+    "id": "empty_records_box",
+    "anim": "float",
+    "size": 0.6,
+    "grade": 14272964
+   }
+  },
+  {
+   "start": 26.228,
+   "end": 26.797,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/fence",
+   "move": "pushFast",
+   "grade": 14272964,
+   "cue": "Wait",
+   "hex": {
+    "size": 0.27,
+    "mood": "wide"
+   }
+  },
+  {
+   "start": 26.797,
+   "end": 29.792,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/sky",
+   "move": "drop",
+   "grade": 14272964,
+   "cue": "The fireball's path was",
+   "prop": {
+    "id": "fireball_streak",
+    "x": 576.0,
+    "y": 921.6,
+    "h": 0.4,
+    "anim": "drift"
+   }
+  },
+  {
+   "start": 29.792,
+   "end": 31.708000000000002,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/lake",
+   "move": "push",
+   "grade": 14272964,
+   "cue": "Best guess: a meteor",
+   "prop": {
+    "id": "space_rock_burning",
+    "x": 633.6,
+    "y": 716.8,
+    "h": 0.3,
+    "anim": "drift"
+   }
+  },
+  {
+   "start": 31.708,
+   "end": 33.601,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/lake",
+   "move": "pull",
+   "grade": 14272964,
+   "cue": "ending over Lake Erie"
+  },
+  {
+   "start": 33.601,
+   "end": 35.493,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/fence",
+   "move": "hold",
+   "grade": 14272964,
+   "cue": "Meteor, or cover-up",
+   "hex": {
+    "size": 0.27,
+    "mood": "smug"
+   }
+  },
+  {
+   "start": 35.493,
+   "end": 38.029,
+   "loc": "../episodes/012-kecksburg-fireball-1965/scenes/woods",
+   "move": "pushFast",
+   "grade": 14272964,
+   "cue": "Either way, that winter",
+   "prop": {
+    "id": "fireball_streak",
+    "x": 691.1999999999999,
+    "y": 716.8,
+    "h": 0.25,
+    "anim": "drift"
+   }
+  }
+ ]
+}

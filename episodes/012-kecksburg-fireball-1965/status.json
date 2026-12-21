@@ -1,0 +1,78 @@
+{
+ "attempts": 1,
+ "state": "qa",
+ "video_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/episodes/012-kecksburg-fireball-1965.mp4",
+ "title": "Something Fell in the Woods #shorts",
+ "description": "On a December evening in 1965 a fireball crossed several states and seemed to land near Kecksburg, Pennsylvania; the Army searched the woods and officially found nothing.\n\nSources:\nDiscovery UK: The Kecksburg UFO Incident: A Cold War Mystery https://www.discoveryuk.com/?p=23392186\nHistoric Mysteries: Kecksburg UFO 1965, the Air Force memo and the search https://www.historicmysteries.com/unexplained-mysteries/kecksburg-ufo-1965-air-force-memo-search/40172/\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "unsolved",
+  "true story",
+  "history",
+  "shorts",
+  "curious cat cases",
+  "kecksburg",
+  "pennsylvania",
+  "1965",
+  "ufo",
+  "meteor"
+ ],
+ "publish_at": null,
+ "finished": "2026-12-21T21:21:10Z",
+ "thumbnail_url": "https://pub-a269be2d3c154ab9991ad5b3cfa42633.r2.dev/thumbnails/012-kecksburg-fireball-1965.jpg",
+ "qa": {
+  "auto": [
+   {
+    "id": "F1",
+    "ok": true,
+    "detail": "1080x1920"
+   },
+   {
+    "id": "F2",
+    "ok": true,
+    "detail": "38.0 s (aim 35-45, allowed 28-52)"
+   },
+   {
+    "id": "F3",
+    "ok": true,
+    "detail": "35.1 MB"
+   },
+   {
+    "id": "A1",
+    "ok": true,
+    "detail": "mean volume -15.9 dB"
+   },
+   {
+    "id": "V1",
+    "ok": true,
+    "detail": "0 black stretch(es)"
+   },
+   {
+    "id": "S1",
+    "ok": true,
+    "detail": "ends on the story, no sign-off; last captions: that / winter / evening"
+   },
+   {
+    "id": "L1",
+    "ok": true,
+    "detail": "0.25 s after the last word (at most 0.5 for a clean loop)"
+   },
+   {
+    "id": "V2",
+    "ok": true,
+    "detail": "no flat empty areas in the lower frame"
+   },
+   {
+    "id": "C5",
+    "ok": true,
+    "detail": "new cutouts are clean"
+   },
+   {
+    "id": "T3",
+    "ok": true,
+    "detail": "title box y 420-867, x 103-976"
+   }
+  ],
+  "auto_at": "2026-12-21T21:21:23Z"
+ }
+}
