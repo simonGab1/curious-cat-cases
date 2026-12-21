@@ -1,0 +1,579 @@
+{
+ "id": "010-devils-footprints-1855",
+ "test": false,
+ "publish_at": null,
+ "title": "The Footprints on the Rooftops #shorts",
+ "description": "In February 1855, after a night of heavy snow, a line of small hoofprints ran across Devon's villages, over walls and rooftops. Nobody has explained them since.\n\nSources:\nDiscovery UK: The Mystery of the Devil's Footprints https://www.discoveryuk.com/mysteries/the-mystery-of-the-devils-footprints/\nMental Floss: The Ongoing Mystery of the Devil's Footprints https://www.mentalfloss.com/history/mystery/ongoing-mystery-devils-footprints\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "unsolved",
+  "true story",
+  "history",
+  "shorts",
+  "curious cat cases",
+  "devil's footprints",
+  "devon",
+  "1855",
+  "victorian england"
+ ],
+ "keywords": [
+  "Hoofprints",
+  "rooftops",
+  "snowfall",
+  "cloven",
+  "walls",
+  "doors",
+  "haystack",
+  "untouched",
+  "Times",
+  "kangaroo",
+  "balloon",
+  "unsolved"
+ ],
+ "script": "Hoofprints crossed the rooftops in one night. Devon, England, 1855. After a heavy snowfall, a single line of small cloven prints ran through the villages. Over walls. Across roofs. Up to front doors, where they stopped. One farmer found them on one side of a haystack, then again on the other. The stack untouched. The Times called them tracks \"of a most strange and mysterious description.\" Theories? An escaped kangaroo. Badgers. Hopping mice. A balloon dragging its shackles. Wait. Researcher Mike Dash gathered every report, and no single answer fits them all. Best guess: animals and hoaxers, together. Still unsolved. Animal, or hoax? If it snows tonight, check your roof. Because in 1855,",
+ "sources": [
+  {
+   "title": "Discovery UK: The Mystery of the Devil's Footprints",
+   "url": "https://www.discoveryuk.com/mysteries/the-mystery-of-the-devils-footprints/"
+  },
+  {
+   "title": "Mental Floss: The Ongoing Mystery of the Devil's Footprints",
+   "url": "https://www.mentalfloss.com/history/mystery/ongoing-mystery-devils-footprints"
+  }
+ ],
+ "thumbnail": {
+  "text": "WHO WALKED ON THE ROOFS?",
+  "gold": [
+   "ROOFS"
+  ],
+  "shot": 0
+ },
+ "new_elements": [
+  {
+   "id": "far_devon_snowy_village",
+   "kind": "far",
+   "ref": "sky_winter_dawn",
+   "prompt": "a distant small English village of 1855 under fresh snow: thatched and slate cottages, a squat stone church tower, low rolling Devon hills, bare hedgerow trees, chimney smoke, low and long on the horizon line",
+   "tags": [
+    "village",
+    "devon",
+    "england",
+    "snow",
+    "1855",
+    "victorian"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_snowy_village_lane",
+   "kind": "ground",
+   "ref": "sky_winter_dawn",
+   "prompt": "a narrow village lane covered in smooth fresh snow, low stone garden walls on both sides, receding to the horizon; untouched snow, no footprints, no people",
+   "tags": [
+    "lane",
+    "snow",
+    "village",
+    "devon",
+    "winter"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_snowy_field",
+   "kind": "ground",
+   "ref": "sky_winter_dawn",
+   "prompt": "a wide snow-covered English farm field with a few low hedgerows, gently receding to the horizon; smooth untouched snow, no footprints, no animals, no haystack",
+   "tags": [
+    "field",
+    "snow",
+    "farm",
+    "devon",
+    "winter"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_snowy_rooftops",
+   "kind": "ground",
+   "ref": "sky_winter_dawn",
+   "prompt": "a jumble of steep snow-covered cottage rooftops of an 1855 English village seen from just above roof height, thatch and slate under thick fresh snow, chimneys, receding to the horizon; one single neat line of small hoof-shaped prints runs up a roof slope in the foreground, over the ridge and across the next roofs; no people, no animals",
+   "tags": [
+    "rooftops",
+    "snow",
+    "village",
+    "hoofprints",
+    "devon"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  {
+   "id": "near_snowy_windowsill",
+   "kind": "near",
+   "ref": "sky_winter_dawn",
+   "prompt": "a deep stone cottage windowsill thick with fresh snow seen close up in the foreground, its flat snowy top just below the middle of the frame, its solid stone wall running all the way down to the very bottom edge of the frame and from the left edge to the right edge, no gap and no ground visible beneath it, a hint of a frosted window pane at one side",
+   "tags": [
+    "windowsill",
+    "snow",
+    "stone",
+    "cottage",
+    "seat"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level",
+   "seat": true
+  }
+ ],
+ "new_cast": [
+  {
+   "id": "farmer_1855",
+   "prompt": "a Victorian English farmer of 1855 in a heavy wool coat, scarf and flat cap, holding a lantern, bending forward and staring down at the snow in puzzlement",
+   "tags": [
+    "farmer",
+    "1855",
+    "victorian",
+    "devon",
+    "winter"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  {
+   "id": "researcher_archive",
+   "prompt": "a modern researcher, generic and middle-aged, in a cardigan and glasses, holding an armful of old letters and newspaper clippings, reading one closely",
+   "tags": [
+    "researcher",
+    "historian",
+    "archive",
+    "modern"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  {
+   "id": "hoaxer_1855",
+   "prompt": "a mischievous Victorian village youth of 1855 in a patched coat and woollen cap, sneaking along holding a stick with a small carved hoof-shaped block on its end, grinning",
+   "tags": [
+    "hoaxer",
+    "prankster",
+    "1855",
+    "victorian",
+    "village"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  }
+ ],
+ "new_props": [
+  {
+   "id": "hoofprint_closeup",
+   "prompt": "a close-up of a single small cloven hoof-shaped print pressed into fresh smooth snow, crisp edges, a soft blue shadow inside it, seen from above at an angle",
+   "tags": [
+    "hoofprint",
+    "snow",
+    "print",
+    "cloven",
+    "devil's footprints"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  {
+   "id": "hoofprint_trail",
+   "prompt": "a single straight line of small cloven hoof-shaped prints in a strip of fresh snow, one print directly in front of the next, receding in perspective",
+   "tags": [
+    "hoofprints",
+    "trail",
+    "snow",
+    "line"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  {
+   "id": "wall_with_prints",
+   "prompt": "a short section of old Devon garden wall made of rough stone, capped with fresh snow, with a neat line of small hoof-shaped prints running along the snow on its top",
+   "tags": [
+    "wall",
+    "stone",
+    "snow",
+    "hoofprints"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  {
+   "id": "front_door_snowy",
+   "prompt": "the closed wooden front door of a Victorian cottage with a stone doorstep, snow drifted against it, a neat line of small hoof-shaped prints in the snow leading up to the doorstep and stopping there",
+   "tags": [
+    "door",
+    "cottage",
+    "doorstep",
+    "snow",
+    "hoofprints"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  {
+   "id": "haystack_snowy",
+   "prompt": "a large rounded farm haystack covered in a thick cap of fresh snow, untouched smooth snow on its top",
+   "tags": [
+    "haystack",
+    "farm",
+    "snow",
+    "untouched"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  {
+   "id": "times_newspaper_1855",
+   "prompt": "a folded Victorian broadsheet newspaper of 1855 with a bold gothic masthead reading \"THE TIMES\" and dense columns of tiny unreadable print",
+   "tags": [
+    "newspaper",
+    "the times",
+    "1855",
+    "victorian"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  },
+  {
+   "id": "kangaroo_snow",
+   "prompt": "a single kangaroo standing upright on its hind legs, startled and out of place, a little snow on its back",
+   "tags": [
+    "kangaroo",
+    "animal",
+    "theory",
+    "escaped"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  {
+   "id": "badger_snow",
+   "prompt": "a single European badger with a black and white striped face trotting forward, a little snow on its back",
+   "tags": [
+    "badger",
+    "animal",
+    "theory",
+    "devon"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  {
+   "id": "wood_mouse_hopping",
+   "prompt": "a small brown wood mouse caught mid-hop, long tail and big ears, tiny puffs of snow under it",
+   "tags": [
+    "mouse",
+    "hopping",
+    "animal",
+    "theory"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  {
+   "id": "balloon_shackles",
+   "prompt": "a small loose Victorian gas balloon of patched cloth drifting free, a long iron chain and shackle dangling beneath it",
+   "tags": [
+    "balloon",
+    "shackles",
+    "chain",
+    "theory",
+    "1855"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  {
+   "id": "letters_pile_1855",
+   "prompt": "a messy pile of old handwritten Victorian letters, newspaper clippings and hand-drawn sketches of hoofprints, tied loosely with string",
+   "tags": [
+    "letters",
+    "reports",
+    "archive",
+    "clippings",
+    "research"
+   ],
+   "light": "warm lamp light from the upper left, deep cool teal and indigo shadows, gold accents"
+  }
+ ],
+ "scenes": {
+  "rooftops": {
+   "sky": "sky_winter_dawn",
+   "ground": "ground_snowy_rooftops"
+  },
+  "lane": {
+   "sky": "sky_winter_dawn",
+   "far": "far_devon_snowy_village",
+   "ground": "ground_snowy_village_lane"
+  },
+  "field": {
+   "sky": "sky_winter_dawn",
+   "far": "far_devon_snowy_village",
+   "ground": "ground_snowy_field"
+  },
+  "sill": {
+   "sky": "sky_winter_dawn",
+   "far": "far_devon_snowy_village",
+   "ground": "ground_snowy_village_lane",
+   "near": "near_snowy_windowsill"
+  },
+  "vault": {
+   "ground": "room_rare_book_vault"
+  }
+ },
+ "scenes_light": {
+  "rooftops": "dawn",
+  "lane": "dawn",
+  "field": "dawn",
+  "sill": "dawn",
+  "vault": "night"
+ },
+ "shots": [
+  {
+   "cue": "Hoofprints crossed the rooftops",
+   "scene": "rooftops",
+   "move": "pushFast",
+   "prop": {
+    "id": "hoofprint_closeup",
+    "x": 0.5,
+    "y": 0.8,
+    "h": 0.26
+   }
+  },
+  {
+   "cue": "Devon, England, 1855",
+   "scene": "sill",
+   "move": "push",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "After a heavy snowfall",
+   "scene": "lane",
+   "move": "push",
+   "prop": {
+    "id": "hoofprint_trail",
+    "x": 0.5,
+    "y": 0.86,
+    "h": 0.16
+   }
+  },
+  {
+   "cue": "Over walls",
+   "scene": "insert:lane",
+   "move": "hold",
+   "prop": {
+    "id": "wall_with_prints",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "Across roofs",
+   "scene": "rooftops",
+   "move": "panR"
+  },
+  {
+   "cue": "Up to front doors",
+   "scene": "lane",
+   "move": "push",
+   "prop": {
+    "id": "front_door_snowy",
+    "x": 0.5,
+    "y": 0.9,
+    "h": 0.42
+   }
+  },
+  {
+   "cue": "where they stopped",
+   "scene": "lane",
+   "move": "hold",
+   "zoom": 1.25,
+   "focus": [
+    0.5,
+    0.8
+   ],
+   "prop": {
+    "id": "front_door_snowy",
+    "x": 0.5,
+    "y": 0.9,
+    "h": 0.42
+   }
+  },
+  {
+   "cue": "One farmer found them",
+   "scene": "field",
+   "move": "push",
+   "cast": [
+    {
+     "id": "farmer_1855",
+     "x": 0.32,
+     "y": 0.9,
+     "h": 0.44
+    }
+   ],
+   "prop": {
+    "id": "haystack_snowy",
+    "x": 0.68,
+    "y": 0.8,
+    "h": 0.26
+   }
+  },
+  {
+   "cue": "then again on the",
+   "scene": "field",
+   "move": "panL",
+   "prop": {
+    "id": "haystack_snowy",
+    "x": 0.5,
+    "y": 0.8,
+    "h": 0.28
+   }
+  },
+  {
+   "cue": "The Times called them",
+   "scene": "insert:vault",
+   "move": "push",
+   "prop": {
+    "id": "times_newspaper_1855",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "Theories",
+   "scene": "sill",
+   "move": "hold",
+   "hex": {
+    "mood": "smug"
+   }
+  },
+  {
+   "cue": "An escaped kangaroo",
+   "scene": "insert:field",
+   "move": "hold",
+   "prop": {
+    "id": "kangaroo_snow",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Badgers",
+   "scene": "insert:field",
+   "move": "hold",
+   "prop": {
+    "id": "badger_snow",
+    "anim": "float",
+    "size": 0.5
+   }
+  },
+  {
+   "cue": "Hopping mice",
+   "scene": "insert:field",
+   "move": "hold",
+   "prop": {
+    "id": "wood_mouse_hopping",
+    "anim": "jitter",
+    "size": 0.45
+   }
+  },
+  {
+   "cue": "A balloon dragging its",
+   "scene": "field",
+   "move": "rise",
+   "prop": {
+    "id": "balloon_shackles",
+    "x": 0.4,
+    "y": 0.42,
+    "h": 0.3,
+    "anim": "drift",
+    "walk": [
+     0.12,
+     0
+    ]
+   }
+  },
+  {
+   "cue": "Wait",
+   "scene": "sill",
+   "move": "pushFast",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "Researcher Mike Dash gathered",
+   "scene": "vault",
+   "move": "push",
+   "cast": [
+    {
+     "id": "researcher_archive",
+     "x": 0.5,
+     "y": 0.9,
+     "h": 0.5
+    }
+   ]
+  },
+  {
+   "cue": "and no single answer",
+   "scene": "insert:vault",
+   "move": "hold",
+   "prop": {
+    "id": "letters_pile_1855",
+    "anim": "float",
+    "size": 0.55
+   }
+  },
+  {
+   "cue": "Best guess: animals and",
+   "scene": "field",
+   "move": "push",
+   "cast": [
+    {
+     "id": "hoaxer_1855",
+     "x": 0.64,
+     "y": 0.9,
+     "h": 0.42
+    }
+   ],
+   "prop": {
+    "id": "badger_snow",
+    "x": 0.3,
+    "y": 0.86,
+    "h": 0.12
+   }
+  },
+  {
+   "cue": "Still unsolved",
+   "scene": "sill",
+   "move": "hold",
+   "hex": {
+    "mood": "smug"
+   }
+  },
+  {
+   "cue": "If it snows tonight",
+   "scene": "rooftops",
+   "move": "push"
+  },
+  {
+   "cue": "Because in 1855",
+   "scene": "rooftops",
+   "move": "pushFast",
+   "prop": {
+    "id": "hoofprint_closeup",
+    "x": 0.5,
+    "y": 0.8,
+    "h": 0.22
+   }
+  }
+ ],
+ "applied_insights": []
+}
