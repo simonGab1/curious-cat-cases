@@ -1,0 +1,536 @@
+{
+ "id": "011-dyatlov-pass-1959",
+ "test": false,
+ "publish_at": null,
+ "title": "Why Did They Cut Open Their Own Tent? #shorts",
+ "description": "In February 1959 nine hikers in the Ural Mountains cut their way out of their tent and fled into minus 25 degrees. A 2021 study suggests a delayed slab avalanche.\n\nSources:\nEPFL: Using science to explore a 60-year-old Russian mystery https://longread.epfl.ch/en/dossier/q\nThe Moscow Times (AFP): Study Sheds New Light on Russia's Dyatlov Pass Mountain Mystery https://www.themoscowtimes.com/2021/01/28/study-sheds-new-light-on-russias-dyatlov-pass-mountain-mystery-a72771\n\n#mystery #shorts",
+ "tags": [
+  "mystery",
+  "unsolved",
+  "true story",
+  "history",
+  "shorts",
+  "curious cat cases",
+  "dyatlov pass",
+  "ural mountains",
+  "1959",
+  "avalanche"
+ ],
+ "keywords": [
+  "tent",
+  "hikers",
+  "Ural",
+  "midnight",
+  "canvas",
+  "forest",
+  "clothes",
+  "fractures",
+  "yeti",
+  "weapons",
+  "avalanche",
+  "proof"
+ ],
+ "script": "Nine hikers cut their own tent open. Ural Mountains, February 1959. Minus twenty-five. After midnight, something made them slash through the canvas and run for the forest, a kilometer away, without proper clothes. Searchers found the tent weeks later. Some of the nine had chest and skull fractures. Theories? A yeti. A secret weapons test. Wait. In 2021, scientists modelled a small slab avalanche, released hours after they dug into the slope. A best guess, not proof. Avalanche, or something else? Nobody came back to explain why",
+ "sources": [
+  {
+   "title": "EPFL: Using science to explore a 60-year-old Russian mystery",
+   "url": "https://longread.epfl.ch/en/dossier/q"
+  },
+  {
+   "title": "The Moscow Times (AFP): Study Sheds New Light on Russia's Dyatlov Pass Mountain Mystery",
+   "url": "https://www.themoscowtimes.com/2021/01/28/study-sheds-new-light-on-russias-dyatlov-pass-mountain-mystery-a72771"
+  }
+ ],
+ "thumbnail": {
+  "text": "WHY CUT THEIR OWN TENT?",
+  "gold": [
+   "TENT"
+  ],
+  "shot": 0
+ },
+ "new_elements": [
+  {
+   "id": "sky_winter_night_mountains",
+   "kind": "sky",
+   "prompt": "a clear frozen winter night sky, deep indigo and teal, dense small stars, a thin bright crescent moon high on the right, a faint pale cold haze low near the horizon line; sky only, no land, no mountains, no trees",
+   "tags": [
+    "night",
+    "winter",
+    "stars",
+    "moon",
+    "clear",
+    "cold"
+   ],
+   "time": "night",
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  {
+   "id": "far_ural_ridge_night",
+   "kind": "far",
+   "ref": "sky_winter_night_mountains",
+   "prompt": "distant low rounded snow-covered mountain ridges of the northern Ural Mountains under moonlight, a dark band of conifer forest at the foot of the slopes far below, all small in the distance sitting on the horizon line",
+   "tags": [
+    "mountains",
+    "ural",
+    "snow",
+    "ridge",
+    "forest",
+    "night",
+    "russia"
+   ],
+   "time": "night",
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_snowy_slope_night",
+   "kind": "ground",
+   "ref": "sky_winter_night_mountains",
+   "prompt": "a wide bare snow-covered mountain slope falling gently away toward the horizon at night, wind-carved snow ridges, a few dark rocks poking through the snow; no tent, no people, no footprints",
+   "tags": [
+    "slope",
+    "snow",
+    "mountain",
+    "night",
+    "winter"
+   ],
+   "time": "night",
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  {
+   "id": "near_snow_rock_ledge",
+   "kind": "near",
+   "ref": "sky_winter_night_mountains",
+   "seat": true,
+   "prompt": "a broad flat-topped granite boulder capped with snow seen close up in the foreground, its flat snowy top just below the middle of the frame, its solid rock face running all the way down to the very bottom edge of the frame and from the left edge to the right edge, no gap and no ground visible beneath it",
+   "tags": [
+    "rock",
+    "boulder",
+    "snow",
+    "ledge",
+    "seat",
+    "night"
+   ],
+   "time": "night",
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  {
+   "id": "far_ural_ridge_dawn",
+   "kind": "far",
+   "ref": "sky_winter_dawn",
+   "prompt": "distant low rounded snow-covered mountain ridges of the northern Ural Mountains in morning light, a dark band of conifer forest at the foot of the slopes far below, all small in the distance sitting on the horizon line",
+   "tags": [
+    "mountains",
+    "ural",
+    "snow",
+    "ridge",
+    "forest",
+    "dawn",
+    "russia"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  },
+  {
+   "id": "ground_snowy_slope_dawn",
+   "kind": "ground",
+   "ref": "sky_winter_dawn",
+   "prompt": "a wide bare snow-covered mountain slope falling gently away toward the horizon in morning light, wind-carved snow ridges, a few dark rocks poking through the snow; no tent, no people, no footprints",
+   "tags": [
+    "slope",
+    "snow",
+    "mountain",
+    "dawn",
+    "winter"
+   ],
+   "time": "dawn",
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows",
+   "horizon": 0.44,
+   "camera": "eye level"
+  }
+ ],
+ "new_cast": [
+  {
+   "id": "hikers_fleeing_1959",
+   "prompt": "a small group of generic 1950s hikers seen from behind and far away, hurrying downhill in a loose line through deep snow, in sweaters and socks without coats or boots, faces not visible",
+   "tags": [
+    "hikers",
+    "1959",
+    "group",
+    "snow",
+    "fleeing"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  {
+   "id": "searchers_skis_1959",
+   "prompt": "a small 1959 Soviet search party of three men on wooden skis in padded jackets and fur hats, one pointing ahead, seen in three-quarter view",
+   "tags": [
+    "searchers",
+    "rescue",
+    "1959",
+    "skis",
+    "soviet"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  }
+ ],
+ "new_props": [
+  {
+   "id": "torn_tent_1959",
+   "prompt": "a long low canvas ridge tent of 1959, sagging and half buried in snow, its side wall slashed open from the inside with long ragged vertical cuts, torn canvas flaps hanging loose; the tent alone on a plain empty background, no ground, no sky, no landscape",
+   "tags": [
+    "tent",
+    "torn",
+    "slashed",
+    "canvas",
+    "1959",
+    "snow"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  {
+   "id": "tent_dug_in_1959",
+   "prompt": "a long low canvas ridge tent of 1959, pitched and intact, its uphill side set into a cut bank of snow, guy ropes taut, a faint warm glow inside; the tent alone on a plain empty background, no ground, no sky, no landscape",
+   "tags": [
+    "tent",
+    "intact",
+    "canvas",
+    "1959",
+    "snow"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  {
+   "id": "canvas_slits",
+   "prompt": "a piece of heavy canvas tent wall with two long jagged knife slits cut straight through it, the torn edges curling outward; the canvas alone on a plain empty background, no ground, no sky, no landscape",
+   "tags": [
+    "canvas",
+    "slit",
+    "cut",
+    "tent",
+    "knife"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  {
+   "id": "thermometer_minus25",
+   "prompt": "an old glass alcohol thermometer on a wooden backing, frosted with ice, its red column at minus 25 on a Celsius scale marked from minus 40 to plus 20",
+   "tags": [
+    "thermometer",
+    "cold",
+    "minus 25",
+    "frost"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  {
+   "id": "gear_left_behind",
+   "prompt": "a heap of abandoned 1950s winter gear: felt boots, a padded jacket, a fur hat, wool mittens and a pair of wooden skis, dusted with snow; the gear alone on a plain empty background, no ground, no sky, no landscape",
+   "tags": [
+    "boots",
+    "coats",
+    "gear",
+    "abandoned",
+    "snow"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  {
+   "id": "case_file_1959",
+   "prompt": "a typed 1959 Soviet case file page on yellowed paper with a faded purple ink stamp and a paper clip, dense lines of tiny typewritten text, no legible words",
+   "tags": [
+    "file",
+    "report",
+    "document",
+    "1959",
+    "soviet"
+   ],
+   "light": "low pink-gold dawn sun from the left, cool blue snow shadows"
+  },
+  {
+   "id": "yeti_storybook",
+   "prompt": "a tall shaggy white yeti with a dark face standing upright, arms raised, a slightly comical storybook look; the yeti alone on a plain empty background, no ground, no sky, no landscape",
+   "tags": [
+    "yeti",
+    "monster",
+    "theory",
+    "snow"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  {
+   "id": "rocket_trail_night",
+   "prompt": "a glowing orange rocket streaking upward at an angle, trailing a long bright curving plume of smoke and sparks; the rocket and its trail alone on a plain empty background, no ground, no landscape",
+   "tags": [
+    "rocket",
+    "missile",
+    "weapons test",
+    "theory",
+    "trail"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  },
+  {
+   "id": "snow_slab_breaking",
+   "prompt": "a thick slab of packed snow breaking away along one sharp crack and starting to slide, crumbling snow blocks at its front edge, powder puffing up; the snow slab alone on a plain empty background, no mountain, no sky",
+   "tags": [
+    "avalanche",
+    "slab",
+    "snow",
+    "crack"
+   ],
+   "light": "cold blue moonlight from the upper right, deep indigo shadows, faint gold starlight accents"
+  }
+ ],
+ "scenes": {
+  "found": {
+   "sky": "sky_winter_dawn",
+   "far": "far_ural_ridge_dawn",
+   "ground": "ground_snowy_slope_dawn"
+  },
+  "night": {
+   "sky": "sky_winter_night_mountains",
+   "far": "far_ural_ridge_night",
+   "ground": "ground_snowy_slope_night"
+  },
+  "rock": {
+   "sky": "sky_winter_night_mountains",
+   "far": "far_ural_ridge_night",
+   "ground": "ground_snowy_slope_night",
+   "near": "near_snow_rock_ledge"
+  },
+  "lab": {
+   "ground": "room_dating_lab_modern"
+  }
+ },
+ "scenes_light": {
+  "found": "dawn",
+  "night": "night",
+  "rock": "night",
+  "lab": "day"
+ },
+ "shots": [
+  {
+   "cue": "Nine hikers cut",
+   "scene": "found",
+   "move": "pushFast",
+   "prop": {
+    "id": "torn_tent_1959",
+    "x": 0.5,
+    "y": 0.82,
+    "h": 0.34
+   }
+  },
+  {
+   "cue": "Ural Mountains",
+   "scene": "rock",
+   "move": "push",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "Minus twenty-five",
+   "scene": "insert:night",
+   "move": "hold",
+   "prop": {
+    "id": "thermometer_minus25",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "After midnight, something made",
+   "scene": "night",
+   "move": "push",
+   "prop": {
+    "id": "tent_dug_in_1959",
+    "x": 0.5,
+    "y": 0.84,
+    "h": 0.28
+   }
+  },
+  {
+   "cue": "slash through the canvas",
+   "scene": "insert:night",
+   "move": "hold",
+   "prop": {
+    "id": "canvas_slits",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "and run for the",
+   "scene": "night",
+   "move": "push",
+   "cast": [
+    {
+     "id": "hikers_fleeing_1959",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 0.22
+    }
+   ]
+  },
+  {
+   "cue": "without proper clothes",
+   "scene": "insert:night",
+   "move": "hold",
+   "prop": {
+    "id": "gear_left_behind",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "Searchers found the tent",
+   "scene": "found",
+   "move": "push",
+   "cast": [
+    {
+     "id": "searchers_skis_1959",
+     "x": 0.32,
+     "y": 0.9,
+     "h": 0.42
+    }
+   ],
+   "prop": {
+    "id": "torn_tent_1959",
+    "x": 0.7,
+    "y": 0.8,
+    "h": 0.24
+   }
+  },
+  {
+   "cue": "Some of the nine",
+   "scene": "insert:found",
+   "move": "hold",
+   "prop": {
+    "id": "case_file_1959",
+    "anim": "float",
+    "size": 0.6
+   }
+  },
+  {
+   "cue": "Theories",
+   "scene": "rock",
+   "move": "hold",
+   "hex": {
+    "mood": "smug"
+   }
+  },
+  {
+   "cue": "A yeti",
+   "scene": "night",
+   "move": "hold",
+   "prop": {
+    "id": "yeti_storybook",
+    "x": 0.5,
+    "y": 0.86,
+    "h": 0.5
+   }
+  },
+  {
+   "cue": "A secret weapons test",
+   "scene": "night",
+   "move": "rise",
+   "prop": {
+    "id": "rocket_trail_night",
+    "x": 0.6,
+    "y": 0.38,
+    "h": 0.4,
+    "anim": "drift"
+   }
+  },
+  {
+   "cue": "Wait",
+   "scene": "rock",
+   "move": "pushFast",
+   "hex": {
+    "mood": "wide"
+   }
+  },
+  {
+   "cue": "In 2021, scientists modelled",
+   "scene": "lab",
+   "move": "push",
+   "cast": [
+    {
+     "id": "lab_scientist_modern",
+     "x": 0.5,
+     "y": 0.92,
+     "h": 0.55
+    }
+   ]
+  },
+  {
+   "cue": "a small slab avalanche",
+   "scene": "night",
+   "move": "push",
+   "prop": {
+    "id": "snow_slab_breaking",
+    "x": 0.5,
+    "y": 0.76,
+    "h": 0.34
+   }
+  },
+  {
+   "cue": "released hours after they",
+   "scene": "night",
+   "move": "push",
+   "zoom": 1.2,
+   "focus": [
+    0.5,
+    0.78
+   ],
+   "prop": {
+    "id": "tent_dug_in_1959",
+    "x": 0.5,
+    "y": 0.84,
+    "h": 0.3
+   }
+  },
+  {
+   "cue": "A best guess, not proof",
+   "scene": "rock",
+   "move": "hold",
+   "hex": {
+    "mood": "smug"
+   }
+  },
+  {
+   "cue": "Avalanche, or something else",
+   "scene": "night",
+   "move": "hold",
+   "prop": {
+    "id": "snow_slab_breaking",
+    "x": 0.5,
+    "y": 0.76,
+    "h": 0.34
+   }
+  },
+  {
+   "cue": "Nobody came back to",
+   "scene": "found",
+   "move": "push",
+   "prop": {
+    "id": "torn_tent_1959",
+    "x": 0.5,
+    "y": 0.82,
+    "h": 0.34
+   }
+  }
+ ],
+ "applied_insights": []
+}
