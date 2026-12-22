@@ -64,6 +64,20 @@
       "size": "1536x1536",
       "style": "Colourful chalk drawing style: bold chalky strokes and smudged pastel shading, hand-drawn look.",
       "prompt": "A fluffy black cat with yellow eyes clinging on with its claws, scared, fur puffed up. Full body, centred."
+    },
+    {
+      "id": "gingerbread-cocoa",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "style": "Claymation style: handmade plasticine models, soft matte clay texture with faint fingerprints, warm studio light.",
+      "prompt": "A cheerful gingerbread man cookie with white icing details, sinking waist-deep into a big mug of steaming hot cocoa with whipped cream, arms up, worried face. The whole mug visible. Centred. A classic folk-tale gingerbread cookie, generic, not resembling any film or TV character, no gumdrop buttons. Comically panicked, not crying."
+    },
+    {
+      "id": "elf-tongue-pole",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "style": "Hand-carved, hand-painted wooden toy style: visible wood grain, glossy enamel paint, simple rounded shapes, warm workshop light.",
+      "prompt": "A young adult Christmas elf in a red-and-green patchwork tunic, striped stockings and a pointy hat with a bell, tongue stuck to a frozen red-and-white striped North Pole post with a blank wooden sign, eyes crossed, comically surprised, not crying or in pain. The whole post visible. Centred. Generic elf, not resembling any film character."
     }
   ],
   "voice": "RVdyKCVrUbml5wWND689",

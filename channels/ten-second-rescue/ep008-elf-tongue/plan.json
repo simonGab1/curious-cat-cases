@@ -22,12 +22,6 @@
       "prompt": "Outside a cosy toy workshop on a snowy Christmas night: warm glowing windows, snow-covered roof, a pine tree with lights, snow on the ground, a clear empty patch of snow in the lower middle. No characters, no poles, no text. No flagpole, no school, no children."
     },
     {
-      "id": "puppy",
-      "kind": "cutout",
-      "size": "1536x1536",
-      "prompt": "A young adult Christmas elf in a red-and-green patchwork tunic, striped stockings and a pointy hat with a bell, tongue stuck to a frozen red-and-white striped North Pole post with a blank wooden sign, eyes crossed, comically surprised, not crying or in pain. The whole post visible. Centred. Generic elf, not resembling any film character."
-    },
-    {
       "id": "puppy_happy",
       "kind": "cutout",
       "size": "1536x1536",
@@ -111,5 +105,6 @@
     "frame-one hook, ~18 s loop",
     "growth review 2026-12-22: all changes applied (insights/reviews/ep008-elf-tongue.md)"
   ],
-  "status": "approved by growth review"
+  "status": "approved by growth review",
+  "hero": "channels/ten-second-rescue/cast/out/elf-tongue-pole.png"
 }
