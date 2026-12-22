@@ -1,0 +1,115 @@
+{
+  "id": "ep007-gingerbread",
+  "idea": "gingerbread-cocoa",
+  "channel": "Ten Second Rescue",
+  "style": "Claymation style: handmade plasticine models, soft matte clay texture with faint fingerprints, warm studio light.",
+  "hero_size": 560,
+  "fx": "flop",
+  "answer": 3,
+  "why": "The hooked end of a candy cane catches him like a crane hook and lifts him out.",
+  "trap": "The marshmallow: it floats, but it's far too small to carry him and he'd still be soaking.",
+  "item_words": [
+    "marshmallow",
+    "cookie",
+    "candy",
+    "sugar"
+  ],
+  "art": [
+    {
+      "id": "room",
+      "kind": "background",
+      "size": "2048x1824",
+      "prompt": "A cosy Christmas kitchen counter at night: fairy lights, a plate of cookies, a small Christmas tree, a frosty window, a clear empty space in the lower middle of the counter. No characters, no mugs in the middle, no text."
+    },
+    {
+      "id": "puppy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A cheerful gingerbread man cookie with white icing details, sinking waist-deep into a big mug of steaming hot cocoa with whipped cream, arms up, worried face. The whole mug visible. Centred. A classic folk-tale gingerbread cookie, generic, not resembling any film or TV character, no gumdrop buttons. Comically panicked, not crying."
+    },
+    {
+      "id": "puppy_happy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "reference": "puppy",
+      "prompt": "The same gingerbread man from the reference image, same icing face, now hanging safely from a red-and-white candy cane hooked over the rim of the same mug of cocoa, a bit chocolatey, laughing with relief. The whole mug visible, centred."
+    },
+    {
+      "id": "item1",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A big fluffy white marshmallow. Single object, centred."
+    },
+    {
+      "id": "item2",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A metal star-shaped cookie cutter. Single object, centred."
+    },
+    {
+      "id": "item3",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A red-and-white striped candy cane with a hooked top. Single object, centred."
+    },
+    {
+      "id": "item4",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A single white sugar cube. Single object, centred."
+    }
+  ],
+  "voice": "RVdyKCVrUbml5wWND689",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "The gingerbread man is sinking!"
+    },
+    {
+      "id": "items",
+      "text": "A marshmallow... a cookie cutter... a candy cane... or a sugar cube?"
+    },
+    {
+      "id": "tease",
+      "text": "Only one pulls him out."
+    },
+    {
+      "id": "count",
+      "text": "Three... two... one!"
+    },
+    {
+      "id": "reveal",
+      "text": "Number three! Hook the candy cane and lift him right out."
+    },
+    {
+      "id": "win",
+      "text": "Did you get it? Comment your number!"
+    }
+  ],
+  "youtube": {
+    "title": "The Gingerbread Man Is Sinking\u2026 Only 1 Saves Him! \ud83c\udf6a\u2615",
+    "description": "He fell into the hot cocoa and has 10 seconds. Only ONE of these pulls him out. Comment your number before the reveal! \ud83d\udc47\n\n#shorts #christmas #gingerbread #puzzle #brainteaser #tensecondrescue",
+    "tags": [
+      "christmas",
+      "christmas puzzle",
+      "puzzle",
+      "brain teaser",
+      "riddle",
+      "choose the right item",
+      "10 second challenge",
+      "ten second rescue",
+      "gingerbread man",
+      "hot cocoa"
+    ],
+    "publish_at": "2026-12-25T12:00:00-05:00"
+  },
+  "applied_insights": [
+    "seasonal theme (Christmas)",
+    "everyday-item, real-world answer",
+    "tempting wrong answer",
+    "non-animal character (policy watch)",
+    "frame-one hook, ~18 s loop",
+    "growth review 2026-12-22: all changes applied (insights/reviews/ep007-gingerbread.md)"
+  ],
+  "status": "approved by growth review"
+}

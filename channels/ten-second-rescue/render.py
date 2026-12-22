@@ -151,7 +151,7 @@ def smooth(t): t = min(max(t, 0), 1); return t * t * (3 - 2 * t)
 
 # ---------- main ----------
 # plan keys used here: answer, item_words (4 words Emma says, to time each panel's highlight),
-# fx (danger effect: fire | heat | space | wind | flop | sink | none), lines (hook, items, tease, count, reveal, win).
+# fx (danger effect: fire | heat | snow | space | wind | flop | sink | none), lines (hook, items, tease, count, reveal, win).
 def main(d, out_mp4):
     plan = json.load(open(os.path.join(d, 'plan.json')))
     o = os.path.join(d, 'out')
@@ -196,9 +196,9 @@ def main(d, out_mp4):
     for k, t in T.items(): put(clips[k], t, 1.0)
     if fx == 'fire':
         bed = crackle(REVEAL + 0.5); bed[-int(0.5 * SR):] *= np.linspace(1, 0, int(0.5 * SR)); put(bed, 0)
-    elif fx in ('wind', 'space', 'heat'):
+    elif fx in ('wind', 'space', 'heat', 'snow'):
         n = int((REVEAL + 0.5) * SR); b = rng.normal(0, 1, n).astype(np.float32)
-        b = np.convolve(b, np.ones(120) / 120, mode='same') * (0.5 if fx == 'wind' else 0.25)
+        b = np.convolve(b, np.ones(120) / 120, mode='same') * (0.5 if fx in ('wind', 'snow') else 0.25)
         b[-int(0.5 * SR):] *= np.linspace(1, 0, int(0.5 * SR)); put(b, 0)
     for s_ in range(10):
         put(sfx_tick(loud=s_ >= 7), C0 + s_, 1.0)
@@ -337,6 +337,10 @@ def main(d, out_mp4):
                 for i in range(E // 2):
                     a = 0.5 + 0.5 * math.sin(t * 3 + eph[i])
                     cv2.circle(top, (int(ex[i]), int(ey[i])), 2, (255 * a, 255 * a, 255 * a), -1, cv2.LINE_AA)
+            elif fx == 'snow':
+                for i in range(E):
+                    y = (ey[i] + ev[i] * 0.9 * t) % SEAM; x = (ex[i] + 30 * math.sin(t * 1.2 + eph[i]) - 40 * t) % W
+                    cv2.circle(top, (int(x), int(y)), int(er_[i]), (245, 248, 255), -1, cv2.LINE_AA)
             elif fx == 'heat':
                 for i in range(E // 2):
                     y = (ey[i] - ev[i] * 0.5 * t) % SEAM; x = ex[i] + 20 * math.sin(t * 1.5 + eph[i])

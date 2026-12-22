@@ -1,0 +1,115 @@
+{
+  "id": "ep008-elf-tongue",
+  "idea": "elf-tongue-pole",
+  "channel": "Ten Second Rescue",
+  "style": "Hand-carved, hand-painted wooden toy style: visible wood grain, glossy enamel paint, simple rounded shapes, warm workshop light.",
+  "hero_size": 560,
+  "fx": "flop",
+  "answer": 4,
+  "why": "Warm (not hot) water melts the thin layer of ice between tongue and metal, so he comes off without tearing (first-aid advice, e.g. HealthLinkBC).",
+  "trap": "The ice scraper: it's the tool for ice, so it seems right, but scraping would tear his tongue.",
+  "item_words": [
+    "snowball",
+    "ice",
+    "hammer",
+    "warm"
+  ],
+  "art": [
+    {
+      "id": "room",
+      "kind": "background",
+      "size": "2048x1824",
+      "prompt": "Outside a cosy toy workshop on a snowy Christmas night: warm glowing windows, snow-covered roof, a pine tree with lights, snow on the ground, a clear empty patch of snow in the lower middle. No characters, no poles, no text. No flagpole, no school, no children."
+    },
+    {
+      "id": "puppy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A young adult Christmas elf in a red-and-green patchwork tunic, striped stockings and a pointy hat with a bell, tongue stuck to a frozen red-and-white striped North Pole post with a blank wooden sign, eyes crossed, comically surprised, not crying or in pain. The whole post visible. Centred. Generic elf, not resembling any film character."
+    },
+    {
+      "id": "puppy_happy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "reference": "puppy",
+      "prompt": "The same elf from the reference image, same patchwork tunic, stockings and hat, now free from the striped North Pole post, laughing and holding an empty cup, tongue back in his mouth. The whole post visible next to him, centred."
+    },
+    {
+      "id": "item1",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A round snowball. Single object, centred."
+    },
+    {
+      "id": "item2",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A plastic car ice scraper with a flat blade and a handle. Single object, centred."
+    },
+    {
+      "id": "item3",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A big hammer. Single object, centred."
+    },
+    {
+      "id": "item4",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A cup of warm water with one faint wisp of steam. Single object, centred."
+    }
+  ],
+  "voice": "RVdyKCVrUbml5wWND689",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "His tongue's stuck to the North Pole!"
+    },
+    {
+      "id": "items",
+      "text": "A snowball... an ice scraper... a hammer... or warm water?"
+    },
+    {
+      "id": "tease",
+      "text": "Only one gets him free."
+    },
+    {
+      "id": "count",
+      "text": "Three... two... one!"
+    },
+    {
+      "id": "reveal",
+      "text": "Number four! Warm water melts the ice, so his tongue pops free."
+    },
+    {
+      "id": "win",
+      "text": "Did you get it? Comment your number!"
+    }
+  ],
+  "youtube": {
+    "title": "His Tongue Is Stuck to the North Pole\u2026 Only 1 Frees Him! \ud83c\udf84\ud83e\udd76",
+    "description": "His tongue is frozen to the North Pole and the sleigh leaves in 10 seconds. Only ONE of these gets him free. Comment your number before the reveal! \ud83d\udc47\n\n#shorts #christmas #northpole #puzzle #brainteaser #tensecondrescue",
+    "tags": [
+      "christmas",
+      "christmas puzzle",
+      "elf",
+      "north pole",
+      "puzzle",
+      "brain teaser",
+      "riddle",
+      "choose the right item",
+      "10 second challenge",
+      "ten second rescue"
+    ],
+    "publish_at": "2026-12-26T12:00:00-05:00"
+  },
+  "applied_insights": [
+    "seasonal theme (Christmas)",
+    "everyday-item, real-world answer",
+    "tempting wrong answer",
+    "non-animal character (policy watch)",
+    "frame-one hook, ~18 s loop",
+    "growth review 2026-12-22: all changes applied (insights/reviews/ep008-elf-tongue.md)"
+  ],
+  "status": "approved by growth review"
+}
