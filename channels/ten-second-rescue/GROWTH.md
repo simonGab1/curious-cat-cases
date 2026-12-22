@@ -111,7 +111,26 @@ ready.
   start rising to 0.73 at the end; biggest drop in the last quarter (reveal explanation and win line). Both
   comments argued for the tempting wrong answer (1, the bucket). Confidence: low (one video).
 
+- 2026-12-22, after the first batch went live (data from Windsor, 1-3 days old, small samples):
+  - Snowman (claymation, ep001): 1,251 views, 20 likes, 4 followers; stayed proxy 53% (616 of 1,157) vs 32% for test001.
+    The frame-one hook change looks like it worked (confidence: low-medium, one video each side so far).
+  - Santa (vinyl toy, ep006, posted early on Dec 22 by the owner): 237 views and 9 likes in its first hours, the best
+    like rate so far (~3.8%); the owner reports it doing well on TikTok too, with people commenting there.
+  - Space cat 763 views, 0 comments; bunny 12 views after one day (too early).
+  - The two best performers are both seasonal (winter, Christmas) and both answers are real-world logic with everyday
+    items (a coat, butter), not fantasy items. The owner's read: the Christmas theme plus a plausible answer helped.
+  - Snowman comments argue the answer ("the coat keeps the heat in, he'll melt faster"): the counterintuitive-but-true
+    answer is doing its job. Reply to these.
+  - Hypotheses to test next (low confidence): seasonal/holiday themes beat evergreen ones in December; everyday-item,
+    real-world answers beat fantasy-item answers.
+- TikTok: the channel is posting there too, but its TikTok account is not connected to Windsor yet, so its numbers
+  and comments can't be read. Connect it to include TikTok in the analysis.
+- Policy watch (YouTube, July 2026): "inauthentic content" that can't be monetised includes template content with
+  little variation and "off-putting or distressing content", with an animal in distress being rescued as the example.
+  Keep every video clearly a cartoon game (score, jokes, playful host), tone down crying/pleading, and mix in
+  characters that aren't animals (snowman, Santa, robots, people in costumes).
+
 ## Experiments
 
-- Open: stronger first second (panels, timer and question on screen from frame one, hook line under 1 s) and a
+- Open (early result 2026-12-22: snowman stayed proxy 53% vs 32%, promising): stronger first second (panels, timer and question on screen from frame one, hook line under 1 s) and a
   shorter loop-friendly ending (about 18-20 s). Decides on: stayed proxy and average view %. Needs: 3 videos.
