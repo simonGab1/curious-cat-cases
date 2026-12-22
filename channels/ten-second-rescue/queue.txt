@@ -1,1 +1,2 @@
-channels/ten-second-rescue/cast
+channels/ten-second-rescue/ep007-gingerbread
+channels/ten-second-rescue/ep008-elf-tongue
