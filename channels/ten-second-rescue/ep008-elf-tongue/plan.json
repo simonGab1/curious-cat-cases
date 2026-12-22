@@ -32,13 +32,13 @@
       "id": "item1",
       "kind": "cutout",
       "size": "1536x1536",
-      "prompt": "A round snowball. Single object, centred."
+      "prompt": "A round snowball made of white packed snow with a little sparkle, clearly made of snow, not wood. Single object, centred."
     },
     {
       "id": "item2",
       "kind": "cutout",
       "size": "1536x1536",
-      "prompt": "A plastic car ice scraper with a flat blade and a handle. Single object, centred."
+      "prompt": "A bright blue plastic car windshield ice scraper: a wide flat scraping blade on a short grip handle, the kind used to scrape ice off car windows, instantly recognisable. Single object, centred."
     },
     {
       "id": "item3",
