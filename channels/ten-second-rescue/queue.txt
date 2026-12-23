@@ -1,3 +1,2 @@
-channels/ten-second-rescue/ep007-gingerbread
-channels/ten-second-rescue/ep008-elf-tongue
-# rerun 1542: ep007 shorter items line, ep008 clearer items
+channels/ten-second-rescue/ep009-santa-crochet
+# run ep009 crochet santa

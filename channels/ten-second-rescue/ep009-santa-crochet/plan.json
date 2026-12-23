@@ -1,0 +1,122 @@
+{
+  "id": "ep009-santa-crochet",
+  "idea": "santa-icy-roof",
+  "channel": "Ten Second Rescue",
+  "style": "Cute crochet amigurumi style: handmade crocheted yarn figures and scenery, visible stitches, soft wool fuzz, chunky rounded shapes, button-like eyes, cosy warm light. Photographed like a real handmade craft piece, shallow depth of field.",
+  "hero_size": 560,
+  "fx": "snow",
+  "answer": 1,
+  "why": "Sand gives his boots grip on the ice straight away, the same trick people use on icy paths and steps.",
+  "trap": "The umbrella: people picture a parachute, but it can't stop him sliding. Second argument: the candle 'melts the ice', but melting ice makes it wetter and even more slippery, and it takes minutes.",
+  "item_words": [
+    "sand",
+    "umbrella",
+    "balloon",
+    "candle"
+  ],
+  "art": [
+    {
+      "id": "room",
+      "kind": "background",
+      "size": "2048x1824",
+      "prompt": "A snowy rooftop on Christmas night in cute crochet amigurumi style: a sloped roof made of knitted and crocheted yarn tiles with snow on it, a shiny glassy patch of ice across the slope in the lower middle where a character will stand, the roof edge and a drop to the snowy garden visible at one side, a starry yarn sky, warm window light glowing from the house below. No people, no Santa, no reindeer, no animals, no chimney in the centre, no text, no logos."
+    },
+    {
+      "id": "puppy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A cute crocheted amigurumi Santa Claus with a fluffy yarn beard, red suit and black boots, slipping: boots sliding out in front of him, arms flailing for balance, leaning back, comically alarmed, not crying. Full figure, centred. Generic Santa, no logos or brand marks, no reindeer."
+    },
+    {
+      "id": "puppy_happy",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "reference": "puppy",
+      "prompt": "The same crocheted Santa from the reference image, same face, beard and suit, now standing steady with boots planted, laughing, sprinkling sand from a small red bucket onto the ground at his feet with one hand, thumbs up with the other. Full figure, centred."
+    },
+    {
+      "id": "item1",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A small red metal bucket full of golden beach sand, a little heap of loose sand grains spilling out in front, a small scoop resting on top. The sand is clearly loose grains, not yarn. Single object, centred.",
+      "style": "Soft, cosy handmade look with a light crochet yarn texture only on the surface, but the object keeps its real shape, colours and materials so it is recognisable at a glance, even at small size. Warm soft light."
+    },
+    {
+      "id": "item2",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A classic open red umbrella with a curved handle, seen from the side. Single object, centred.",
+      "style": "Soft, cosy handmade look with a light crochet yarn texture only on the surface, but the object keeps its real shape, colours and materials so it is recognisable at a glance, even at small size. Warm soft light."
+    },
+    {
+      "id": "item3",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A shiny red party balloon on a string. Single object, centred.",
+      "style": "Soft, cosy handmade look with a light crochet yarn texture only on the surface, but the object keeps its real shape, colours and materials so it is recognisable at a glance, even at small size. Warm soft light."
+    },
+    {
+      "id": "item4",
+      "kind": "cutout",
+      "size": "1536x1536",
+      "prompt": "A lit white candle with a bright flame, standing in a small brass holder. Single object, centred.",
+      "style": "Soft, cosy handmade look with a light crochet yarn texture only on the surface, but the object keeps its real shape, colours and materials so it is recognisable at a glance, even at small size. Warm soft light."
+    }
+  ],
+  "voice": "RVdyKCVrUbml5wWND689",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Santa's sliding off the roof!"
+    },
+    {
+      "id": "items",
+      "text": "Sand... an umbrella... a balloon... or a candle?"
+    },
+    {
+      "id": "tease",
+      "text": "Only one stops him slipping."
+    },
+    {
+      "id": "count",
+      "text": "Three... two... one!"
+    },
+    {
+      "id": "reveal",
+      "text": "Number one! Sand gives his boots grip, so he stops sliding."
+    },
+    {
+      "id": "win",
+      "text": "Did you get it? Comment your number!"
+    }
+  ],
+  "youtube": {
+    "title": "Santa Is Sliding Off the Roof\u2026 Only 1 Stops Him! \ud83c\udf85\u2744\ufe0f",
+    "description": "Santa hit an icy patch and has 10 seconds before he slides off the roof. Only ONE of these stops him slipping. Comment your number before the reveal! \ud83d\udc47\n\n#shorts #christmas #santa #crochet #puzzle #brainteaser #tensecondrescue",
+    "tags": [
+      "christmas",
+      "christmas puzzle",
+      "santa",
+      "puzzle",
+      "brain teaser",
+      "riddle",
+      "choose the right item",
+      "10 second challenge",
+      "ten second rescue",
+      "crochet",
+      "amigurumi"
+    ],
+    "publish_at": "2026-12-25T12:00:00-05:00"
+  },
+  "status": "approved by growth review",
+  "applied_insights": [
+    "seasonal theme (Christmas Day)",
+    "Santa again after ep006's best start (series)",
+    "everyday-item, real-world answer",
+    "tempting wrong answer (umbrella) + second argument (candle)",
+    "frame-one hook with snow fx, ~18 s loop",
+    "answer in slot 1 (pattern breaker, low confidence)",
+    "items readable, light yarn texture only (elf lesson)",
+    "growth review 2026-12-23: all changes applied (insights/reviews/ep009-santa-crochet.md)"
+  ]
+}
