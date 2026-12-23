@@ -91,8 +91,8 @@
     }
   ],
   "youtube": {
-    "title": "Santa Is Sliding Off the Roof\u2026 Only 1 Stops Him! \ud83c\udf85\u2744\ufe0f",
-    "description": "Santa hit an icy patch and has 10 seconds before he slides off the roof. Only ONE of these stops him slipping. Comment your number before the reveal! \ud83d\udc47\n\n#shorts #christmas #santa #crochet #puzzle #brainteaser #tensecondrescue",
+    "title": "Santa Is Sliding Off the Roof… Only 1 Stops Him! 🎅❄️",
+    "description": "Santa hit an icy patch and has 10 seconds before he slides off the roof. Only ONE of these stops him slipping. Comment your number before the reveal! 👇\n\n#shorts #christmas #santa #crochet #puzzle #brainteaser #tensecondrescue",
     "tags": [
       "christmas",
       "christmas puzzle",
@@ -118,5 +118,10 @@
     "answer in slot 1 (pattern breaker, low confidence)",
     "items readable, light yarn texture only (elf lesson)",
     "growth review 2026-12-23: all changes applied (insights/reviews/ep009-santa-crochet.md)"
-  ]
+  ],
+  "thumb": [
+    "ONLY 1",
+    "STOPS HIM?"
+  ],
+  "hero": "channels/ten-second-rescue/cast/out/santa-crochet-roof.png"
 }
