@@ -1,0 +1,141 @@
+{
+ "counter": "lives",
+ "bed": "ship",
+ "puzzles": {
+  "1": {
+   "banner": "Which door?",
+   "badges": [
+    [
+     0.143,
+     0.41
+    ],
+    [
+     0.383,
+     0.41
+    ],
+    [
+     0.622,
+     0.41
+    ],
+    [
+     0.858,
+     0.41
+    ]
+   ],
+   "sway": 0.5,
+   "water": 0.795,
+   "alarm": true,
+   "grade": [
+    1.35,
+    1.35,
+    1.3
+   ],
+   "layers": [
+    {
+     "file": "p01_strip.png",
+     "role": "clue",
+     "box": [
+      0.21618,
+      0.60523,
+      0.5739,
+      0.19281
+     ]
+    },
+    {
+     "file": "p01_strip_lit.png",
+     "role": "glow",
+     "when": "reveal",
+     "box": [
+      0.21618,
+      0.60523,
+      0.5739,
+      0.19281
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "cue": "See",
+     "box": [
+      0.7,
+      0.615,
+      0.1,
+      0.18
+     ]
+    },
+    {
+     "cue": "I'm",
+     "wide": true
+    }
+   ]
+  }
+ },
+ "cards": {
+  "4": {
+   "lines": [
+    [
+     "LIVES CHECK",
+     110,
+     [
+      255,
+      214,
+      40
+     ]
+    ],
+    [
+     "You started with 5. How many are left?",
+     76,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ]
+  },
+  "8": {
+   "lines": [
+    [
+     "LIVES CHECK",
+     110,
+     [
+      255,
+      214,
+      40
+     ]
+    ],
+    [
+     "8 choices down. Still alive?",
+     80,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ]
+  }
+ },
+ "outro": {
+  "lines": [
+   [
+    "YOU MADE IT!",
+    120,
+    [
+     255,
+     214,
+     40
+    ]
+   ],
+   [
+    "How many lives do you have left?",
+    80,
+    [
+     255,
+     255,
+     255
+    ]
+   ]
+  ]
+ }
+}

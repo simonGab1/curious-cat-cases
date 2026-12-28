@@ -23,3 +23,11 @@ root CLAUDE.md is for the other channel, Curious Cat Cases.)
 - Characters live in the bank: `cast/out/`. Items never get faces.
 - Posting: the owner uploads to YouTube as Private ("not made for kids"); then set title, description, tags and
   `publish_at` through Windsor (YouTube account `209369`), one a day at 12:00 New York time.
+
+## Long riddle videos (owner approved the first two scripts, 2026-12-28)
+- One folder per video: `longNNN-name/` with `script.json` (approved words), `layout.json` (positions, clue layers, zooms) and `out/`.
+- Pictures: Higgsfield `seedream_v5_pro` with `use_unlim: true` (0 credits), made from a chat session. Paint scenes clean; every clue is a separate layer.
+- Voice: ElevenLabs connector (half price while the launch offer lasts), model `eleven_multilingual_v2`, Emma. Word times: faster-whisper in the
+  Higgsfield sandbox (`word@seconds`), then `whisper_to_alignment.py`.
+- Render: `python render_long.py <dir> out.mp4` (parts are kept, so it can resume). Check: `python qa_long.py <dir> out.mp4`. Mistakes: `QA_LIST.md`.
+- Finished files are over GitHub's 100 MB limit: never commit them.
