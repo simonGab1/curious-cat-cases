@@ -1,0 +1,232 @@
+{
+ "id": "long001-faking-injury",
+ "format": "16:9 long",
+ "version": "A: riddle mix",
+ "voice": "RVdyKCVrUbml5wWND689",
+ "style": "Bold comic book style with clean ink outlines and flat bright colours. Adults only, ordinary clothes, detailed faces. No text, no lettering, no watermark.",
+ "title": "One of These Broken Legs Is Fake (+11 More Mysteries)",
+ "thumbnail": {
+  "question": "WHO IS FAKING?",
+  "picture": "Four coworkers with leg casts and crutches, numbered 1 to 4. The grass and mud on cast 3 is really there."
+ },
+ "pinned_comment": "What was your score out of 12? And which one fooled you?",
+ "puzzles": [
+  {
+   "type": "Spot the clue",
+   "scene": "A clinic waiting room. Four coworkers sit with the cast leg up on a stool, soles facing us, crutches beside them.",
+   "choices": [
+    "Man, blue shirt",
+    "Woman, yellow jumper",
+    "Man, green jacket",
+    "Woman, red coat"
+   ],
+   "ask": "One of these four is faking a broken leg! They all swear that foot hasn't touched the ground since Friday. One of them is lying. Who is it? You've got ten seconds!",
+   "answer": [
+    3
+   ],
+   "clue": "Fresh grass and mud on the sole of cast 3 (layer). The other three soles are spotless.",
+   "reveal": "It's number three! Look at the bottom of that cast. That's fresh grass and mud, so he's been walking on it. One point if you caught him! I'm Emma, and there are eleven more. Keep your score, because at the end I'll tell you what kind of detective you are. And watch out for number eleven.",
+   "n": 1
+  },
+  {
+   "type": "Compare",
+   "scene": "A cafe table with an old framed photo of two little girls. Four women stand behind it.",
+   "choices": [
+    "Woman, short black hair",
+    "Woman, long red hair",
+    "Woman, blonde bun",
+    "Woman, brown curls"
+   ],
+   "ask": "Two of these women are sisters who were separated as little girls. All they have left is this old photo. Look at the two girls, then look at the four women. Which two are the sisters?",
+   "answer": [
+    1,
+    4
+   ],
+   "clue": "Layers on faces painted without moles: girl on the left and woman 1 have a mole under the same eye, on the same side; woman 2 has a decoy mole on her chin; the other girl and woman 4 have a white streak in their hair.",
+   "reveal": "One and four! The girl on the left has a tiny mole under her eye, and number one has the same mole in the same place. Number two has one as well, but hers is on her chin. The other girl was born with a white streak in her hair, just like number four. You need both sisters for the point.",
+   "n": 2
+  },
+  {
+   "type": "Find it",
+   "scene": "A mansion hall on a rainy night. An empty jewellery stand, a grand piano, a camera bag, a flower vase, a butler holding a silver teapot.",
+   "choices": [
+    "Piano",
+    "Camera bag",
+    "Flower vase",
+    "Silver teapot"
+   ],
+   "ask": "The necklace is gone! The doors were locked right away, so it's still in this room, and the thief only had a few seconds to hide it. Where is it? Piano, camera bag, vase or teapot?",
+   "answer": [
+    4
+   ],
+   "clue": "A short piece of gold chain hangs out from under the teapot lid (layer).",
+   "reveal": "Number four, the teapot! Look under the lid. There's a little bit of gold chain hanging out. And the butler was just about to pour.",
+   "n": 3
+  },
+  {
+   "type": "Something is missing",
+   "scene": "A street outside a smoking building. Four firefighters stand by the engine, sooty faces and jackets.",
+   "choices": [
+    "Firefighter, moustache",
+    "Firefighter, short hair",
+    "Firefighter, braid",
+    "Firefighter, glasses"
+   ],
+   "ask": "These four say they've just carried people out of that building. One of them never went in. It's a stolen uniform, to sneak past the police. Which firefighter is the impostor?",
+   "answer": [
+    1
+   ],
+   "clue": "Soot layers on the face, gloves and jacket of 2, 3 and 4. Firefighter 1 is clean.",
+   "reveal": "Number one! A clean face I could believe, because firefighters wear masks. But clean gloves and a clean jacket, straight out of all that smoke? Nice try. That's four down, eight to go.",
+   "n": 4
+  },
+  {
+   "type": "Something is missing",
+   "scene": "A grand ballroom with one long mirror behind four elegant guests.",
+   "choices": [
+    "Pale man in a black suit",
+    "Woman in green",
+    "Man in a cream jacket",
+    "Woman in silver"
+   ],
+   "ask": "Okay, this one's a bit spooky. Four guests at a midnight ball. Three are human, and one is a vampire. Forget the teeth, they're all smiling with their mouths closed. Who's the vampire?",
+   "answer": [
+    3
+   ],
+   "clue": "The mirror shows the backs of 1, 2 and 4 (layers). Where guest 3 should be there is only the empty room. Comic-thriller look, not cute.",
+   "reveal": "Number three! Forget the pale one and check the mirror. You can see everybody's back except his. No reflection, no invitation.",
+   "n": 5
+  },
+  {
+   "type": "Spot the clue",
+   "scene": "An office kitchen. A cake with bright blue icing, one slice missing. Four coworkers with straight faces.",
+   "choices": [
+    "Man, tie",
+    "Woman, white blouse",
+    "Man, hoodie",
+    "Woman, grey blazer"
+   ],
+   "ask": "Somebody cut into the boss's birthday cake before the party. They all swear they haven't touched it, and they've all got very innocent faces. But the cake left some evidence behind. Who ate it?",
+   "answer": [
+    2
+   ],
+   "clue": "Blue icing on the cuff of woman 2 (layer). Decoy: a small red ketchup stain on the hoodie of man 3. Nothing else in the scene is blue.",
+   "reveal": "Number two! There's blue icing on her cuff. Number three has a stain too, but that's ketchup, and ketchup isn't a crime. That's halfway! If you've got all six, I'm a little bit scared of you.",
+   "n": 6
+  },
+  {
+   "type": "Logic",
+   "scene": "A stage with one spotlight from above. Four magicians in long capes, arms out.",
+   "choices": [
+    "Magician, purple cape",
+    "Magician, black cape",
+    "Magician, white cape",
+    "Magician, red cape"
+   ],
+   "ask": "Four magicians, and they all claim they can float. Three of them are just standing there in very long capes. Only one has really left the ground. Who's floating?",
+   "answer": [
+    4
+   ],
+   "clue": "All four shadows are layers. 1 to 3 touch the hem of the cape; 4 sits lower with a clear gap. The four stand at slightly different heights.",
+   "reveal": "Number four! Look at the shadows. The first three touch the capes, so those feet are on the floor. The last shadow is way down below, with a gap in between. How does the trick work? Magicians never tell. Believe me, I've asked.",
+   "n": 7
+  },
+  {
+   "type": "Logic",
+   "scene": "Four photo prints pinned to a police board, each a person at home.",
+   "choices": [
+    "Man on a sofa",
+    "Woman cooking",
+    "Man with a guitar",
+    "Woman reading in bed"
+   ],
+   "ask": "A shop was robbed at eleven last night. These four live on the same street, and they all sent a photo to prove they were at home. Every clock says eleven. But one of these photos doesn't prove a thing. Which one?",
+   "answer": [
+    2
+   ],
+   "clue": "A clock at eleven in all four photos (layer). Blue sky in the window behind woman 2. The other three windows are dark.",
+   "reveal": "Number two! Her clock does say eleven. But look at the window behind her. That's blue sky. It's eleven in the morning! So where was she really last night? Four more to go.",
+   "n": 8
+  },
+  {
+   "type": "Spot the clue",
+   "scene": "A bank lobby. Four customers queue at the counter.",
+   "choices": [
+    "Man, cap and headphones round his neck",
+    "Woman, handbag",
+    "Man, briefcase",
+    "Woman, shopping bags"
+   ],
+   "ask": "The police know this bank is about to be robbed, so one of these customers is really an undercover officer. The robber hasn't noticed. Can you? Who's the officer?",
+   "answer": [
+    1
+   ],
+   "clue": "A gold shield badge on the belt of man 1, half covered by his jacket (layer). No text on it, nothing shiny on any other belt.",
+   "reveal": "Number one! Forget the headphones and look at his belt. There's a police badge under the edge of that jacket. Not very undercover, if you ask me.",
+   "n": 9
+  },
+  {
+   "type": "Compare",
+   "scene": "A muddy flower bed with one clear shoe print. Below it, the soles of four shoes.",
+   "choices": [
+    "Shoe 1",
+    "Shoe 2",
+    "Shoe 3",
+    "Shoe 4"
+   ],
+   "ask": "Now it gets tricky. Somebody ran through this garden and left one perfect footprint. Here are the shoes of four suspects. Only one of them made that print. Which shoe is it?",
+   "answer": [
+    3
+   ],
+   "clue": "Vector art, not AI. The print has five bars and a star at the heel. Shoe 1 has a circle, shoe 2 has four bars, shoe 4 has the star at the toe, shoe 3 matches. Soles are the mirror image of the print, all with the same outline.",
+   "reveal": "Shoe three! You need five bars and a star on the heel. Shoe one has a circle, shoe two is missing a bar, and shoe four has its star at the toe. And yes, a footprint is a mirror image of the shoe. I checked.",
+   "n": 10
+  },
+  {
+   "type": "Logic",
+   "scene": "A gallery wall with four paintings of the same sailing ship.",
+   "choices": [
+    "Painting 1",
+    "Painting 2",
+    "Painting 3",
+    "Painting 4"
+   ],
+   "ask": "Three of these paintings are by an old sea captain. One is a fake, by somebody who's never been on a boat, and they made a mistake no sailor would ever make. Which painting is the fake?",
+   "answer": [
+    4
+   ],
+   "clue": "One square-rigged ship, wind from directly behind, sailing right, painted once and reused with four different skies. The flag is a layer: it flies right in 1 to 3 and left in 4.",
+   "reveal": "Number four! The sails are full, so the wind's pushing to the right. But the flag's flying to the left. The wind can't blow both ways at once, and a sea captain would never paint that. If you spotted it, that's the one I'm most impressed by.",
+   "n": 11
+  },
+  {
+   "type": "Elimination",
+   "scene": "A hotel corridor. A tray with three clues: a red thread, a long dark hair, one glove. Suspect 1: red coat, long blonde hair, one bare hand. Suspect 2: red scarf, long dark hair, one bare hand. Suspect 3: blue coat, long dark hair, one bare hand. Suspect 4: red coat, long dark hair, both gloves.",
+   "choices": [
+    "Suspect 1",
+    "Suspect 2",
+    "Suspect 3",
+    "Suspect 4"
+   ],
+   "ask": "Last one, and it takes the most work. The hotel thief dropped three things: a red thread, a long dark hair and one glove. Only one of these four matches all three. Rule them out one at a time. Who's the thief? Your ten seconds start now!",
+   "answer": [
+    2
+   ],
+   "clue": "Only suspect 2 has all three: red, long dark hair, one glove missing.",
+   "reveal": "Number two! Number one's hair is blonde. Number three isn't wearing any red. Number four still has both gloves. That only leaves number two, with a red scarf, dark hair and one very cold hand.",
+   "n": 12
+  }
+ ],
+ "outro": "Okay, scores out of twelve! Ten or more, you're a proper detective. Six to nine, you're the clever sidekick. Five or less, you'd have held the door open for the thief. Tell me your score in the comments, and which one fooled you. The next one is a whole adventure, and wrong answers cost you a life. See you there!",
+ "characters": 4935,
+ "estimated_length": "8:45",
+ "timer_seconds": 10,
+ "counter": "score out of 12, warm palette",
+ "shorts": [
+  1,
+  8,
+  7
+ ],
+ "clue_layers": "Every clue and decoy is its own renderer layer on a clean painting. At the reveal the zoomed clue is held 2 s longer without talking.",
+ "reviewed": "insights/reviews/long001-002.md, all required changes applied 2026-12-28; spoken words made American (elevator, flashlight, right away)."
+}

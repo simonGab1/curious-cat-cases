@@ -1,0 +1,233 @@
+{
+ "id": "long002-sinking-ship",
+ "format": "16:9 long",
+ "version": "B: one survival story",
+ "voice": "RVdyKCVrUbml5wWND689",
+ "style": "Bold comic book style with clean ink outlines and flat bright colours. Adults only, ordinary clothes, detailed faces. No text, no lettering, no watermark. One continuous night story: the same four passengers and the same ship throughout.",
+ "title": "Could You Escape a Sinking Ship? 12 Choices, 5 Lives",
+ "thumbnail": {
+  "question": "WHICH DOOR?",
+  "picture": "A flooding ship corridor, water at knee height, four numbered doors. The glowing strip runs just above the water and ends at door 4."
+ },
+ "pinned_comment": "How many lives did you have left at the end? Which choice got you?",
+ "puzzles": [
+  {
+   "type": "Spot the clue",
+   "scene": "A flooding corridor below deck, four metal doors, emergency light.",
+   "choices": [
+    "Door 1",
+    "Door 2",
+    "Door 3",
+    "Door 4"
+   ],
+   "ask": "The ship is sinking, and you're at the bottom of it! You've got five lives and four doors, and only one door leads to the stairs. The signs have gone dark, but the ship is still trying to show you the way. Which door? Ten seconds!",
+   "answer": [
+    4
+   ],
+   "clue": "A glowing green strip low on the wall, just above the water, ends beside the handle of door 4 and touches no other door (layer). Water rising to knee height.",
+   "reveal": "Door four! See the glowing strip, low on the wall? It runs all the way to that door. Passenger ships have them so you can find the way out when smoke hides the signs. I'm Emma, and a wrong answer costs you a life. If you run out, keep playing, and remember how far you got.",
+   "n": 1
+  },
+  {
+   "type": "Spot the clue",
+   "scene": "A stairwell landing. Four passengers in orange life jackets.",
+   "choices": [
+    "Older man",
+    "Woman, ponytail",
+    "Man, beard",
+    "Woman, headscarf"
+   ],
+   "ask": "You're through! On the landing you find four other passengers, all in life jackets. But one of them has put it on wrong, and it could come off in the water. Who needs help?",
+   "answer": [
+    2
+   ],
+   "clue": "Four identical jackets. The loose waist strap on jacket 2 is a layer.",
+   "reveal": "Number two! That strap's hanging open. A loose jacket can float right up over your head. So clip it, pull it tight, and check your own while you're at it. Off we go.",
+   "n": 2
+  },
+  {
+   "type": "What would you do?",
+   "scene": "A lobby on a tilting deck, lights flickering.",
+   "choices": [
+    "The elevator, open and lit",
+    "A laundry chute",
+    "The stairs, crowded",
+    "Wait here for help"
+   ],
+   "ask": "You need to get up six decks, fast. The elevator is right there, it's empty, and the lights are on. The stairs are packed. What do you take?",
+   "answer": [
+    3
+   ],
+   "clue": "No hidden clue: it is a decision. The empty elevator is the trap.",
+   "reveal": "The stairs! If the power goes, that elevator is a locked box on a sinking ship. That's why you're told not to use them in an emergency. Slow and crowded beats fast and stuck. Hold the rail, because the floor's starting to tilt.",
+   "n": 3
+  },
+  {
+   "type": "What would you do?",
+   "scene": "The next corridor fills with thick smoke from the ceiling down.",
+   "choices": [
+    "Crawl low along the wall",
+    "Hold your breath and run",
+    "Walk upright with a phone light",
+    "Hide in a cabin"
+   ],
+   "ask": "Smoke! There's a fire somewhere on this deck, and this corridor is the only way out. How do you get through?",
+   "answer": [
+    1
+   ],
+   "clue": "The air near the floor is clearly clearer in the picture.",
+   "reveal": "Number one, get low! Smoke rises, so the clearest air is near the floor. Keep one hand on the wall so you don't get lost. And look, there's that glowing strip again, right at your eye level. If there's ever another way out, take that instead.",
+   "n": 4
+  },
+  {
+   "type": "Spot the clue",
+   "scene": "A junction of corridors. Four people in white crew jackets, all waving you towards them.",
+   "choices": [
+    "Crew, clipboard",
+    "Crew, flashlight",
+    "Crew, radio",
+    "Crew, cap"
+   ],
+   "ask": "Four people in crew jackets, and they're all waving at you to follow them. Three know the way. One isn't crew at all, just a scared passenger who grabbed a jacket. Who don't you follow?",
+   "answer": [
+    4
+   ],
+   "clue": "Man 4 has a passenger wristband and hotel slippers, large enough to see. The other three have work boots and bare wrists.",
+   "reveal": "Number four! That's a passenger wristband, and those are hotel slippers. He's not a bad guy, he's just panicking. So let's call him Slippers, bring him along, and follow the real crew.",
+   "n": 5
+  },
+  {
+   "type": "Spot the clue",
+   "scene": "A dry landing. Four parallel passages, each behind a raised step, each with ankle-deep water.",
+   "choices": [
+    "Passage 1",
+    "Passage 2",
+    "Passage 3",
+    "Passage 4"
+   ],
+   "ask": "You're standing on a dry step. There are four ways forward, all flooded up to the ankles. Three are just cold. One could kill you the second you step in. Which one do you stay out of?",
+   "answer": [
+    3
+   ],
+   "clue": "In passage 3 a torn cable hangs down and its end is in the water (layer). No sparks until the reveal.",
+   "reveal": "Stay out of number three! There's a broken cable hanging in the water, and it could still be live. You don't test it, you go another way. Slippers was about to paddle straight in. That's halfway! How many lives have you got left?",
+   "n": 6
+  },
+  {
+   "type": "Spot the clue",
+   "scene": "The open boat deck at night. Four lifeboats seen from the side, hanging from their cranes.",
+   "choices": [
+    "Lifeboat 1",
+    "Lifeboat 2",
+    "Lifeboat 3",
+    "Lifeboat 4"
+   ],
+   "ask": "Fresh air! You made it to the lifeboats. But one of these boats got damaged when the ship tipped, and it won't stay afloat. Which one don't you get into?",
+   "answer": [
+    1
+   ],
+   "clue": "A long split low on the hull of boat 1 (layer).",
+   "reveal": "Number one! Look low down on the side. There's a long split in the hull, and that's the part that sits in the water. Tell the crew, and they'll move everybody to the other three.",
+   "n": 7
+  },
+  {
+   "type": "What would you do?",
+   "scene": "The edge of a low deck, close to the water. A life raft floats beside the figures, not under them.",
+   "choices": [
+    "Dive head first",
+    "Cannonball",
+    "Run and leap as far as you can",
+    "Step off, feet first"
+   ],
+   "ask": "The last lifeboat had one seat left, and you gave it to Slippers. Now it's gone. There's a life raft floating close by, and the crew say it's time to go in. How do you do it?",
+   "answer": [
+    4
+   ],
+   "clue": "Figure 4: body straight, ankles crossed, one hand on nose and mouth, one holding the jacket, looking straight ahead.",
+   "reveal": "Number four! Wait for the crew's word, and check the water's clear. Then step off, feet first, ankles crossed. One hand covers your nose and mouth, and the other holds your jacket down so it can't hit you in the chin. Look straight ahead, not down. It's a last resort, but that's how crews are trained to do it.",
+   "n": 8
+  },
+  {
+   "type": "What would you do?",
+   "scene": "Dark, cold water. A small light on your life jacket. The raft is a little way off, with crew paddling towards you.",
+   "choices": [
+    "Swim hard for the far shore lights",
+    "Hug your knees to your chest",
+    "Take off your heavy clothes",
+    "Wave both arms without stopping"
+   ],
+   "ask": "It's freezing! The raft has drifted, but the crew on board can see your light, and they're paddling back. It'll take about ten minutes. How do you stay alive until then?",
+   "answer": [
+    2
+   ],
+   "clue": "Figure 2 is curled up in the life jacket, arms crossed.",
+   "reveal": "Number two! Pull your knees up, hug your jacket and keep still. You lose heat more slowly like that. Swimming and waving just burn it off. And your clothes are helping, even soaking wet, so keep them on.",
+   "n": 9
+  },
+  {
+   "type": "What would you do?",
+   "scene": "Morning, day three on the raft. Rain clouds, a wet canopy, empty water packs, dry lips.",
+   "choices": [
+    "Seawater strained through a shirt",
+    "A bottle of rum",
+    "Rainwater from the raft roof"
+   ],
+   "ask": "Day three on the raft. The emergency water has run out, and you're so thirsty. You've got three things to drink. Which one's safe?",
+   "answer": [
+    3
+   ],
+   "clue": "No hidden clue. The strained seawater is the trap: the salt stays in.",
+   "reveal": "The rainwater! Let the first rain wash the salt off the roof, then catch the rest. A shirt can catch sand, but it can't catch salt, and salty water makes you even thirstier. So does the rum, sadly.",
+   "n": 10
+  },
+  {
+   "type": "What would you do?",
+   "scene": "A bright, cloudless day. A plane crosses the sky, tiny and far away.",
+   "choices": [
+    "A whistle",
+    "A small mirror",
+    "A white shirt",
+    "A flashlight"
+   ],
+   "ask": "A plane! It's miles away and there isn't a cloud in the sky. You've got time to grab one thing. What's going to get you seen?",
+   "answer": [
+    2
+   ],
+   "clue": "The sun is big and bright, glinting on the mirror. Slippers is not in this scene.",
+   "reveal": "The mirror! On a sunny day, a flash of sunlight can be seen for miles. They'd never hear a whistle up there, and at that distance a flashlight just disappears in the daylight. And look, the plane's rocking its wings. They've seen you!",
+   "n": 11
+  },
+  {
+   "type": "Logic",
+   "scene": "Black night on the water. Four ships, seen only as lights.",
+   "choices": [
+    "White light above a red one",
+    "White light above a green one",
+    "White light above a red and a green one",
+    "One white light"
+   ],
+   "ask": "Final choice, and it's the hardest. It's dark again. The plane has sent help, but there are four ships out there, and only one is heading straight for you. All you can see is their lights. Which one is it? Go!",
+   "answer": [
+    3
+   ],
+   "clue": "Large light glows as layers. Ship 3 has green on the left and red on the right of the picture.",
+   "reveal": "Ship three! Ships carry a red light on their left side and a green one on their right. From the side, you only see one of them. If you can see both at once, you're looking at the front, so it's pointing right at you. Light the flare! They've seen it, and you're saved.",
+   "n": 12
+  }
+ ],
+ "outro": "You made it! Tell me how many lives you had left, and which choice got you. And Slippers? He's fine. He's got a warm blanket, and he won't give that jacket back. If you're ever on a real ship, watch the safety drill. Now you know why. I'll see you in the next one!",
+ "characters": 4977,
+ "estimated_length": "8:48",
+ "timer_seconds": 10,
+ "counter": "five hearts, dark blue night palette",
+ "shorts": [
+  12,
+  10,
+  1
+ ],
+ "not_a_short": [
+  8
+ ],
+ "clue_layers": "Every clue and decoy is its own renderer layer on a clean painting. At the reveal the zoomed clue is held 2 s longer without talking.",
+ "reviewed": "insights/reviews/long001-002.md, all required changes applied 2026-12-28; spoken words made American (elevator, flashlight, right away)."
+}
