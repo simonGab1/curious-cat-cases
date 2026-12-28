@@ -3,3 +3,4 @@ long*/qa/
 long*/*.mp4
 long*/*.mp4.timing.json
 __pycache__/
+test003-gary/out/*.mp4

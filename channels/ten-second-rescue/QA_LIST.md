@@ -16,6 +16,14 @@ who has NOT read the script has done the blind test below.
 | Timer not 10 s, or voice running into it | precaution | timing |
 | Video under 8:10 or over 10:00, missing sound or parts | precaution | length, sound and picture |
 
+## Pace and fun (owner, 2026-12-28: "really slow", "they just seem boring")
+- [ ] First answer within about 16 s of the puzzle starting; about 25-30 s per puzzle (the rejected samples took 43-50 s).
+- [ ] A new picture or a clear camera move every 1-3 s. No long still pictures.
+- [ ] Emma talks at 16 characters a second or faster, and keeps talking during the timer.
+- [ ] Someone to root for, and every wrong choice shows its own funny result.
+- [ ] In close-ups, numbers stay clear of the hearts and timer. Text at the top never covers a face.
+- [ ] Characters move the way the words say (Gary was first painted running down the stairs instead of up).
+
 ## Checked by eye (blind test and contact sheets in <dir>/qa/)
 - [ ] Blind test: look at `blind_NN.jpg` with only the question. Can you find the answer in 10 s? Is there a second answer you could argue for?
 - [ ] The clue does not jump out in the first second (the first ship strip glowed so brightly it gave the answer away).
