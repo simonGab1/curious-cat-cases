@@ -54,3 +54,5 @@ who has NOT read the script has done the blind test below.
 ## Adding a mistake
 Write one line above with the date and who found it. If a machine can catch it, add a `ck(...)` line in `qa_long.py` and run it on the
 video that had the mistake: it must fail there, and pass once fixed.
+
+- **End screen box over the story (2026-12-29, Gary):** the video box started at 7:50 while the story ran to 8:00. Check both start times in the end screen editor (see `LAUNCH_CHECKLIST.md`).

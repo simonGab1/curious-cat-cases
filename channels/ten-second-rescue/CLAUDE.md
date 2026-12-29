@@ -53,3 +53,6 @@ root CLAUDE.md is for the other channel, Curious Cat Cases.)
 2. Studio > Languages > click the language > Manual subtitles > Add > Upload file. Stop at the "With timing" box; don't press Continue (it opens a file picker).
 3. With JavaScript, fetch the .srt from raw.githubusercontent.com and set it on `ytve-captions-editor-upload-dialog input[type=file]`, then send a `change` event. Check the language name and first line, then Publish.
 4. English goes through "Upload manual" and is saved as a draft: open English > the three dots > Edit > Publish.
+
+## Launching a video
+Go through `LAUNCH_CHECKLIST.md` for every video and raise anything missing yourself.
