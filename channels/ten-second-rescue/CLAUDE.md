@@ -31,3 +31,11 @@ root CLAUDE.md is for the other channel, Curious Cat Cases.)
   Higgsfield sandbox (`word@seconds`), then `whisper_to_alignment.py`.
 - Render: `python render_long.py <dir> out.mp4` (parts are kept, so it can resume). Check: `python qa_long.py <dir> out.mp4`. Mistakes: `QA_LIST.md`.
 - Finished files are over GitHub's 100 MB limit: never commit them.
+
+## Choices videos ("Save Gary", owner approved the look, Emma's speed and the script, 2026-12-29)
+- One folder: `long003-gary-ship/` with `script.json`, `layout_a.py` + `layout_b.py` (where things are, which word brings which picture; run `layout_all.py`),
+  `raw/` (pictures), `voice/` (one recording per puzzle + word times) and `thumbnail.py`.
+- Voice: ElevenLabs `eleven_v4`, tags `[excited] [speaking very fast]`, sped up 1.12x. One take per puzzle holds question, timer line, answer and bridge.
+- Render: `python render_choices.py <dir> out.mp4` (about 8 minutes; parts are kept). Check: `python qa_choices.py <dir> out.mp4`, then
+  `python contact.py out.mp4 /tmp/c` and look at every sheet, then a blind test with someone who has not seen the answers.
+- Pictures: at most 2 at a time on the free plan, about 90 s each. Always pass Gary's reference picture. Fix details with an "Edit this picture, change only this" prompt.

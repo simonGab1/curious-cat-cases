@@ -24,6 +24,23 @@ who has NOT read the script has done the blind test below.
 - [ ] In close-ups, numbers stay clear of the hearts and timer. Text at the top never covers a face.
 - [ ] Characters move the way the words say (Gary was first painted running down the stairs instead of up).
 
+## Choices videos (found while making the full Gary video, 2026-12-29; checks in `qa_choices.py`)
+| Mistake | Found by | Check |
+|---|---|---|
+| Voice fades: the last joke of a recording was a third as loud as the first line | machine | every line about equally loud (`level()` evens it out) |
+| One word ("Next!") was silent in the recording although the word list had it | machine | same check; reuse a line with `voice_from` in script.json |
+| Music too loud under a quiet line | machine | Emma clearly louder than the music |
+| Numbers behind the captions, the timer or the answer label | contact sheet | numbers clear of timer, hearts and captions |
+| Answer label on Gary's face | contact sheet | label sits top right |
+| Last seconds of the timer zoomed in, so not all choices were visible | contact sheet | all choices on screen in the last seconds |
+- [ ] Count hands, and count the props: one Gary had three hands, one picture had two minibars and two fish.
+- [ ] What happens on screen matches the words (the crewman "pointing" was not pointing; two of "four directions" were the same).
+- [ ] The story carries on: lost things stay lost (slippers came back), the ending is not given away (the minibar stood in his living room).
+- [ ] The same person looks the same in the question and in the answer (the crewman and the magician changed).
+- [ ] Real-world facts in pictures: a ship moving left shows its red light, a ship moving right its green one.
+- [ ] Every wrong object shows its problem in the picture (the flamingo looked fine until it got a leak).
+- [ ] No rough handling of animals, even as a joke.
+
 ## Checked by eye (blind test and contact sheets in <dir>/qa/)
 - [ ] Blind test: look at `blind_NN.jpg` with only the question. Can you find the answer in 10 s? Is there a second answer you could argue for?
 - [ ] The clue does not jump out in the first second (the first ship strip glowed so brightly it gave the answer away).

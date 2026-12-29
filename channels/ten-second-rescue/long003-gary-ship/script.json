@@ -242,7 +242,10 @@
    "clue": "The ship is leaning over them",
    "fact": "Get clear of a sinking ship",
    "n": 9,
-   "estimated_seconds": 18.1
+   "estimated_seconds": 18.1,
+   "voice_from": {
+    "bridge": 10
+   }
   },
   {
    "act": "Speed round",
