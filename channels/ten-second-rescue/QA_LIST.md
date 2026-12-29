@@ -41,6 +41,36 @@ who has NOT read the script has done the blind test below.
 - [ ] Every wrong object shows its problem in the picture (the flamingo looked fine until it got a leak).
 - [ ] No rough handling of animals, even as a joke.
 
+## PICTURE CHECK (owner, 2026-12-29: "the character need the correct amount of fingers or toes"; required for every picture BEFORE rendering)
+Run `python closeup.py <dir>` and look at every sheet. A picture that fails is repainted (free on Seedream). A small overview is not enough: the
+six-fingered hand passed on the contact sheets. Repaint, then check the new picture again from the top.
+- [ ] **Hands:** two per person; four fingers and one thumb on each; thumb on the correct side; no fingers melted together.
+- [ ] **Feet:** two per person; five toes where all are visible; every leg ends in a foot.
+- [ ] **Face and body:** two eyes, two ears, one nose; arms and legs join the body and bend the right way.
+- [ ] **Holding things:** the hand really grips the object; nothing passes through a hand, a table or a body.
+- [ ] **Count the things:** two shoes, one minibar, one fish, one rabbit. No loose pieces, no copies.
+- [ ] **Nothing floats** or hangs from nowhere, unless it is the joke.
+- [ ] **Clothes and shoes match the last scene:** same colour, same kind, and lost things stay lost.
+- [ ] **Places and objects match** between the question and the answer (same boat, same basket).
+- [ ] **People:** the right number of people, and no accidental twins.
+- [ ] Background people get the same check as the main character.
+
+Found in the published Gary video (all missed by us):
+| Picture | Mistake |
+|---|---|
+| p08_3, phone with no signal | Gary's raised hand has six fingers |
+| p12_1, sea water through a sock | two thumbs on one hand |
+| p10_2, jumping jacks | three slippers: one flying, two on his feet |
+| p04_3, jumping into the pool | the blonde woman's back leg has no foot |
+| p02_2, crawling | a piece of a second fish on Gary's back |
+| p05_1, the fake captain | two captains instead of one |
+| ski, the last joke | ski parts stuck under the minibar |
+| p12_scene, thirsty | tape over his wrist; jars and sheet standing on the sea |
+| p12_3, rain water | a second sheet hanging from the sky |
+| p16_2 and p17_1, island | he wears sandals after Emma says his last slipper is gone |
+| slippers | black, then sandals, then white |
+| p18_4, rescue | the wire basket becomes a rubber bucket |
+
 ## Checked by eye (blind test and contact sheets in <dir>/qa/)
 - [ ] Blind test: look at `blind_NN.jpg` with only the question. Can you find the answer in 10 s? Is there a second answer you could argue for?
 - [ ] The clue does not jump out in the first second (the first ship strip glowed so brightly it gave the answer away).

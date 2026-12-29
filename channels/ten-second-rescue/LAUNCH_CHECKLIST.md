@@ -2,6 +2,7 @@
 Owner's request, 2026-12-29: he is new to YouTube, so Claude brings these up, not him.
 
 ## Before it goes public
+- [ ] Every picture passed the PICTURE CHECK in `QA_LIST.md` (fingers, toes, copies, floating things)
 - [ ] Title, description with chapters, tags, category, video language
 - [ ] "Not made for kids" answered; AI use question answered; paid promotion answered
 - [ ] Long video: 3 thumbnails under Experiments. A/B test = one winner (teaches us most). Dynamic Thumbnails = different picture per viewer, no winner. Only one can run at a time.

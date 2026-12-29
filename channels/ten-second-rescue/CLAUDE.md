@@ -56,3 +56,6 @@ root CLAUDE.md is for the other channel, Curious Cat Cases.)
 
 ## Launching a video
 Go through `LAUNCH_CHECKLIST.md` for every video and raise anything missing yourself.
+
+## Pictures
+No render before every picture has passed the PICTURE CHECK in `QA_LIST.md` with the close-up sheets from `closeup.py`.
