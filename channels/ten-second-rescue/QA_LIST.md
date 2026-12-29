@@ -71,6 +71,26 @@ Found in the published Gary video (all missed by us):
 | slippers | black, then sandals, then white |
 | p18_4, rescue | the wire basket becomes a rubber bucket |
 
+### Ten-reviewer test on the published Gary video (2026-12-29, owner's idea)
+Eight agents took one section each, one followed the story, one was a first-time viewer. They worked from our own file, never the YouTube page (no fake views).
+They found 8 of the 12 mistakes we already knew, and many new ones. Missed: the six-fingered hand at 3:31, the woman without a foot, the second hanging
+sheet, the ski parts under the minibar. So: **two reviewers per picture for hands and feet, and the main session confirms the serious ones.** About 2 million tokens for ten.
+Worst new finds: three arms (0:43) | seven fingers (0:17) | three hands on the minibar (6:11) | six fingers on the fork (1:39) | legs through the basket (7:40) |
+rabbit, minibar and fish hanging in the air (4:27) | rain misses his mouth (5:02) | "He's lost too" about a woman (2:09) | two slippers for "last slipper" (6:25).
+Added checks:
+- [ ] Count ARMS as well as hands: follow each sleeve to a shoulder.
+- [ ] An object in the question looks the same in the answer (hairdryer, karaoke machine, mirror, vest, shelter, ship, fish bowl).
+- [ ] Same time of day and weather in question, answers and bridge.
+- [ ] Side characters: he/she in the script matches the picture; same person, hat and clothes in question and answer.
+- [ ] Captions, hearts, labels and the timer stay off Gary's face, also during zooms.
+- [ ] Gary only carries what he picked (he held the phone after choosing the bag).
+- [ ] A scene change is explained (ship arrives, then suddenly a helicopter).
+- [ ] Difficulty: the first-time viewer must get some wrong. Gary was 18 of 18: too easy. Aim for 12 to 14.
+
+### Review plan for the next video
+1. After painting, BEFORE rendering: 3 agents on hands, arms and feet (every picture seen by two) and 1 on continuity. Repaint, check again.
+2. After rendering: 1 agent on words against picture and text placement, 1 first-time viewer.
+
 ## Checked by eye (blind test and contact sheets in <dir>/qa/)
 - [ ] Blind test: look at `blind_NN.jpg` with only the question. Can you find the answer in 10 s? Is there a second answer you could argue for?
 - [ ] The clue does not jump out in the first second (the first ship strip glowed so brightly it gave the answer away).
