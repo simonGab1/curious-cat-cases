@@ -47,3 +47,9 @@ root CLAUDE.md is for the other channel, Curious Cat Cases.)
 - Save Gary is video `WjAbWsdirs8` on `177103`: title, description, tags and translations (es, fr, hi, pt-BR) set 2026-12-29.
   A private copy, `ymBBvYWlV8w`, is still on `238514`: never publish both.
 - Languages page there: Add language > pick > fill title and description > Update.
+
+## Adding subtitles to a YouTube video (works in the built-in browser, 2026-12-29)
+1. `long003-gary-ship/subtitles/make_srt.py` builds one .srt per language from `<lang>.txt` (one line per line of `lines.json`). Commit the .srt files so the browser can load them.
+2. Studio > Languages > click the language > Manual subtitles > Add > Upload file. Stop at the "With timing" box; don't press Continue (it opens a file picker).
+3. With JavaScript, fetch the .srt from raw.githubusercontent.com and set it on `ytve-captions-editor-upload-dialog input[type=file]`, then send a `change` event. Check the language name and first line, then Publish.
+4. English goes through "Upload manual" and is saved as a draft: open English > the three dots > Edit > Publish.
