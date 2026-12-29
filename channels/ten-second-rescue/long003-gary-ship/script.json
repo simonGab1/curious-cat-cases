@@ -1,0 +1,494 @@
+{
+ "id": "long003-gary-ship",
+ "title": "The Ship Is Sinking. Can You Save Gary? 18 Choices, 5 Lives",
+ "format": "16:9 long, 3D look",
+ "voice": "RVdyKCVrUbml5wWND689",
+ "voice_model": "eleven_v4, fast, excited",
+ "character": "Gary: clearly about 50, tall and skinny, big brown moustache, grey temples, pale yellow bathrobe, always hugging a small white minibar full of tiny bottles. Collects a fish (puzzle 1) and a magician's rabbit (puzzle 5). The fish rides in his robe pocket in 1-3, then in a glass jar of water from the end of 3.",
+ "rules": "A picture for every wrong choice. Nobody dies or gets hurt. Every clue visible from the first second. Never a new picture later than 3 seconds.",
+ "thumbnail": "Text: WHICH DOOR? Gary big in front, hugging the minibar in waist-deep water, four large numbered doors behind. The strip is not the brightest thing.",
+ "pinned_comment": "How many lives did you have left? And did you want him to keep the minibar?",
+ "puzzles": [
+  {
+   "act": "Below deck",
+   "scene": "Flooding corridor, four doors",
+   "choices": [
+    "Smoking door",
+    "Leaking door",
+    "Spotless door",
+    "Rusty door, green glow"
+   ],
+   "answer": 4,
+   "timer_seconds": 10,
+   "setup": "Gary's ship is sinking! Four doors, three terrible ideas. Save him! Ten seconds!",
+   "timer": "One's smoking! Two's leaking! Three's spotless! Four's rusty, with a creepy green glow. Five seconds! Gary, put the minibar down!",
+   "reveal": "One? Fire! Two? Ocean! Three? Elevator shaft, no elevator! It's four! On ships, low glowing strips lead to the exit. Go, Gary!",
+   "bridge": "Wrong door? Lose a life. You've got five. Gary's already used his.",
+   "pictures": [
+    "Fire bursts out, moustache smoking",
+    "Wave and fish; the fish ends up in his pocket",
+    "Hangs from the elevator cable",
+    "Runs up the stairs with the minibar"
+   ],
+   "clue": "Elevator call button beside door 3. The green strip starts in the gap between doors 3 and 4 and touches only door 4",
+   "fact": "IMO: escape route lighting low on the wall leads to the exit door",
+   "n": 1,
+   "estimated_seconds": 29.3
+  },
+  {
+   "act": "Below deck",
+   "scene": "Corridor filling with thick smoke from the ceiling down",
+   "choices": [
+    "Sprint",
+    "Crawl",
+    "Hairdryer",
+    "Luggage cart"
+   ],
+   "answer": 2,
+   "timer_seconds": 10,
+   "setup": "Smoke! And the only exit's at the far end. How does Gary get through?",
+   "timer": "One, sprint! Two, crawl! Three, blow it away with a hairdryer! Four, luggage cart! Gary, where did you plug that in?",
+   "reveal": "Sprint? Hello, wall! Hairdryer? Now it's warm smoke! Luggage cart? No brakes! Crawl! The cleaner air's down by the floor.",
+   "bridge": "The fish is crawling too. Yes, he kept the fish.",
+   "pictures": [
+    "Flattened against a wall",
+    "Hair blown back, smoke everywhere",
+    "Cart flying down the corridor",
+    "Crawls low, fish on his back"
+   ],
+   "clue": "Air near the floor is visibly clear",
+   "fact": "Smoke rises, clearest air is near the floor",
+   "n": 2,
+   "estimated_seconds": 27.1
+  },
+  {
+   "act": "Below deck",
+   "scene": "Ship kitchen, a small frying pan on fire",
+   "choices": [
+    "Metal lid",
+    "Bucket of water",
+    "Bathrobe",
+    "Minibar whiskey"
+   ],
+   "answer": 1,
+   "timer_seconds": 10,
+   "setup": "Great, the kitchen. And somebody left the bacon on! It's on fire! What puts it out?",
+   "timer": "A metal lid! A bucket of water! His fluffy bathrobe! Or whiskey from the minibar! Gary, that is not a fire extinguisher!",
+   "reveal": "Water on burning grease? Fireball! Bathrobe? Now there's two fires! Whiskey? That's basically fuel! The lid! Slide it on, heat off, and leave it on!",
+   "bridge": "No bacon. But the fish gets a nice big jar.",
+   "pictures": [
+    "Fireball to the ceiling, Gary ducking behind the minibar",
+    "Gary in vest and boxers, holding up a smoking bathrobe",
+    "Tall blue flames, empty tiny bottle in his hand",
+    "Lid on the pan, flames out, fish in a big glass jar of water under his arm"
+   ],
+   "clue": "The lid hangs right beside the pan",
+   "fact": "Fire services: slide a lid over a small pan fire, heat off, never water",
+   "n": 3,
+   "estimated_seconds": 29.5
+  },
+  {
+   "act": "Below deck",
+   "scene": "Loud alarm in the hallway, passengers confused",
+   "choices": [
+    "Dinner is ready",
+    "Go to your meeting point",
+    "Jump overboard",
+    "Just a drill"
+   ],
+   "answer": 2,
+   "timer_seconds": 10,
+   "setup": "Finally, an alarm! Seven short blasts, then a long one. What does it mean?",
+   "timer": "Dinner's ready! Go to your meeting point! Jump overboard! Or it's just a drill, back to bed! Gary's hoping for dinner.",
+   "reveal": "Dinner? It's swimming away! Jump? Nobody said jump! A drill? Tell that to the water! Meeting point! Seven short, one long is the emergency signal.",
+   "bridge": "They told him on day one. He was at the bar.",
+   "pictures": [
+    "Chases a floating lobster with a fork",
+    "Holds his nose and jumps, straight into the ship's swimming pool",
+    "Asleep on a drifting mattress",
+    "Hurries with other passengers to the meeting point"
+   ],
+   "clue": "Other passengers in the back are putting on life jackets",
+   "fact": "General emergency signal: seven or more short blasts and one long",
+   "n": 4,
+   "estimated_seconds": 28.8,
+   "sound": "Play the real signal quickly under the timer"
+  },
+  {
+   "act": "Below deck",
+   "scene": "A junction, four people in uniform pointing different ways",
+   "choices": [
+    "The captain",
+    "The one in pajamas",
+    "The one with a radio",
+    "The one with a rabbit"
+   ],
+   "answer": 3,
+   "timer_seconds": 10,
+   "setup": "Four people, four directions! Only one is real crew. Who does Gary follow?",
+   "timer": "The captain! The one in pajamas! The one with a radio! Or the one with a rabbit! Somebody's still got a price tag on!",
+   "reveal": "The captain? That's a costume! Pajamas? He's lost too! The rabbit? That's the magician! Follow three! Radio, life jacket, and he's pointing along the green strip!",
+   "bridge": "The rabbit's coming with us.",
+   "pictures": [
+    "Fake captain with a price tag, party hat",
+    "Two lost men in pyjamas",
+    "Magician makes the exit door vanish",
+    "Follows the crewman outside"
+   ],
+   "clue": "Price tag on the captain hat; green strip behind man 3",
+   "fact": "Follow crew and the escape route markings",
+   "n": 5,
+   "estimated_seconds": 28.8
+  },
+  {
+   "act": "On deck",
+   "scene": "Open deck, a rack with four orange life jackets",
+   "choices": [
+    "Plain one",
+    "Small one",
+    "Shiny new one",
+    "Vintage one"
+   ],
+   "answer": 1,
+   "timer_seconds": 10,
+   "setup": "Fresh air! Gary needs a life jacket. Three of these won't save him!",
+   "timer": "One's boring! Two's cute! Three's brand new! Four's vintage! Check them properly, Gary. It's not a fashion show!",
+   "reveal": "Cute? That's for a toddler! Brand new? No buckle! Vintage? It's mostly moths! One! Right size, clip it, pull it tight. Boring floats!",
+   "bridge": "He looks awful. He looks alive.",
+   "pictures": [
+    "Toddler-size jacket stuck on his head",
+    "New jacket slides off his shoulders to the deck",
+    "Cloud of moths and stuffing",
+    "Plain jacket clipped tight, thumbs up, unhappy face"
+   ],
+   "clue": "Jacket 2 is half the size; 3 has a strap with no buckle; 4 is losing stuffing; 1 is whole and has a buckle",
+   "fact": "Life jacket must be fastened and tight",
+   "n": 6,
+   "estimated_seconds": 26.6
+  },
+  {
+   "act": "On deck",
+   "scene": "Four boats hanging at the rail",
+   "choices": [
+    "Shiny white boat",
+    "Swan pedal boat",
+    "Ugly patched orange boat",
+    "Inflatable flamingo"
+   ],
+   "answer": 3,
+   "timer_seconds": 10,
+   "setup": "Lifeboats! Last four! Which one keeps Gary dry?",
+   "timer": "One's gorgeous! Two's a swan! Three's mostly patches! Four's a flamingo! Check the bottoms, Gary! Of the boats!",
+   "reveal": "Gorgeous? There's a hole in it! The swan? No floor! He's jogging! The flamingo? Meet the seagull! Three! It's ugly, but every hole's been fixed.",
+   "bridge": "Ugly and reliable. Gary feels seen.",
+   "pictures": [
+    "Captain pose while water spurts in",
+    "Gary's bare legs run along under the swan",
+    "Seagull pops the flamingo",
+    "Sits in the ugly boat, content"
+   ],
+   "clue": "Hole low on boat 1; daylight through the swan's missing floor; a seagull sits on the flamingo, beak out; every patch on boat 3 is sealed",
+   "fact": "Choose the sound hull",
+   "n": 7,
+   "estimated_seconds": 26.3
+  },
+  {
+   "act": "On deck",
+   "scene": "One free space left in the boat",
+   "choices": [
+    "Boring orange bag",
+    "Karaoke machine",
+    "Phone, 2% battery",
+    "A second minibar"
+   ],
+   "answer": 1,
+   "timer_seconds": 10,
+   "setup": "There's room for one more thing! What saves Gary's life later?",
+   "timer": "The boring orange bag! A karaoke machine! A phone on two percent! Or a second minibar! Nobody needs two minibars, Gary!",
+   "reveal": "Karaoke? No plug! The phone? No signal, and now no battery! Second minibar? Greedy! The bag! Look inside. Gary's going to need every single thing.",
+   "bridge": "Remember what's in there.",
+   "pictures": [
+    "Sings alone to an unplugged machine",
+    "Holds a dead phone up to the sky",
+    "Boat sags under two minibars",
+    "The open bag: blanket, small mirror, flashlight, whistle, matches, one flare"
+   ],
+   "clue": "The bag is half open; the flare and mirror stick out",
+   "fact": "A survival kit beats luxuries",
+   "n": 8,
+   "estimated_seconds": 26.7
+  },
+  {
+   "act": "Speed round",
+   "scene": "Lifeboat beside the tilting ship",
+   "choices": [
+    "Selfie",
+    "Row away",
+    "Go back for his slipper",
+    "Tie on to the ship"
+   ],
+   "answer": 2,
+   "timer_seconds": 5,
+   "setup": "Speed round! Five seconds each! The ship's going down. What now?",
+   "timer": "Selfie, row away, get the slipper, or tie on?",
+   "reveal": "Selfie? Phone's gone! Slipper? There goes his dignity! Tie on? It's sinking, Gary! Row! Get clear of the ship!",
+   "bridge": "Next!",
+   "pictures": [
+    "Phone falls into the sea",
+    "Swimming after one slipper",
+    "Boat tilting on a rope",
+    "Rowing hard, fish as cox"
+   ],
+   "clue": "The ship is leaning over them",
+   "fact": "Get clear of a sinking ship",
+   "n": 9,
+   "estimated_seconds": 18.1
+  },
+  {
+   "act": "Speed round",
+   "scene": "Night, everyone soaked and shivering",
+   "choices": [
+    "Whiskey",
+    "Jumping jacks",
+    "Sit in the minibar",
+    "Blanket and huddle"
+   ],
+   "answer": 4,
+   "timer_seconds": 5,
+   "setup": "Gary's freezing! What warms him up?",
+   "timer": "Whiskey, jumping jacks, minibar, or a blanket?",
+   "reveal": "Whiskey? Feels warm, loses heat! Jumping jacks? Man overboard! The minibar? It's a fridge, Gary! The blanket! Wrap up and huddle!",
+   "bridge": "Next!",
+   "pictures": [
+    "Red nose, icicles on moustache",
+    "Boat flips him over the side",
+    "Folded into the fridge",
+    "Wrapped with fish and rabbit"
+   ],
+   "clue": "The fridge light is on",
+   "fact": "Alcohol increases heat loss; insulation and huddling keep heat",
+   "n": 10,
+   "estimated_seconds": 17.5
+  },
+  {
+   "act": "Speed round",
+   "scene": "A shark fin circles the boat",
+   "choices": [
+    "Sit still, hands in",
+    "Punch it",
+    "Feed it",
+    "Ride it"
+   ],
+   "answer": 1,
+   "timer_seconds": 5,
+   "setup": "Shark! It's just circling. What does Gary do?",
+   "timer": "Sit still, punch it, feed it, or ride it?",
+   "reveal": "Punch it? Rude! Feed it? Now there's five! Ride it? Great for two seconds! Sit still! Hands inside the boat.",
+   "bridge": "It wasn't even looking at Gary. It wanted the fish.",
+   "pictures": [
+    "Shark looks offended",
+    "Five fins with napkins",
+    "Rodeo pose in mid-air",
+    "Sits stiff, eyes wide, hands in lap"
+   ],
+   "clue": "The fin is just circling",
+   "fact": "Stay in the boat, hands and feet in",
+   "n": 11,
+   "estimated_seconds": 19.8
+  },
+  {
+   "act": "Lost at sea",
+   "scene": "Day three, a rain cloud just passing, dry lips",
+   "choices": [
+    "Seawater through a sock",
+    "Olive juice",
+    "Rainwater from the cover",
+    "His own tears"
+   ],
+   "answer": 3,
+   "timer_seconds": 10,
+   "setup": "Day three. The water's gone, and Gary's tongue feels like carpet. What can he drink?",
+   "timer": "Seawater, through a sock! The olive jar! Rainwater off the cover! Or his own tears! Three of these have the same problem!",
+   "reveal": "The sock? It stops sand, not salt! And it's Gary's sock! Olive juice? Salt! Tears? Salt, and sad! Rainwater! Let the first bit rinse the cover, then drink up.",
+   "bridge": "The rabbit had some first. Manners.",
+   "pictures": [
+    "Green face holding a dripping sock",
+    "Olive jar empty, face like a raisin",
+    "Crying into a cup",
+    "Head back, mouth open in the rain"
+   ],
+   "clue": "Rain clouds and water pooling on the cover",
+   "fact": "Never drink seawater; rinse salt off the catch first. Olive brine and tears are salty too",
+   "n": 12,
+   "estimated_seconds": 29.7
+  },
+  {
+   "act": "Lost at sea",
+   "scene": "Blue sky, a plane far away",
+   "choices": [
+    "Whistle",
+    "Small mirror",
+    "Flashlight",
+    "Interpretive dance"
+   ],
+   "answer": 2,
+   "timer_seconds": 10,
+   "setup": "A plane! It's miles away. How does Gary get noticed?",
+   "timer": "A whistle! The little mirror! A flashlight! Or interpretive dance! It's a sunny day, Gary! Not the hips!",
+   "reveal": "Whistle? They've got engines! Flashlight? In that sun? The dance? They saw. They left! The mirror! A flash of sunlight can be seen for miles.",
+   "bridge": "They've seen him! And here comes the weather.",
+   "pictures": [
+    "Purple face blowing a whistle",
+    "Tiny flashlight under a huge sun",
+    "Dramatic dance pose, animals embarrassed",
+    "Blinding flash off the mirror"
+   ],
+   "clue": "Big bright sun",
+   "fact": "Signal mirrors can be seen for miles in sun",
+   "n": 13,
+   "estimated_seconds": 27.1
+  },
+  {
+   "act": "Lost at sea",
+   "scene": "Huge storm waves",
+   "choices": [
+    "Turn sideways",
+    "Umbrella as a sail",
+    "Stand up, be brave",
+    "Nose into the waves"
+   ],
+   "answer": 4,
+   "timer_seconds": 10,
+   "setup": "Storm! Waves like buildings! What does Gary do?",
+   "timer": "Turn sideways! Sail with an umbrella! Stand up and be brave! Or point the nose at the waves! Quick, he's being brave!",
+   "reveal": "Sideways? Now the boat's a hat! Umbrella? There he goes! Brave? He's a flag! Nose into the waves, at an angle, and everybody sits low!",
+   "bridge": "And that wave just threw him at an island!",
+   "pictures": [
+    "Boat upside down on their heads like a hat",
+    "Lifted into the sky by the umbrella",
+    "Blown out flat, holding on to an oar",
+    "Boat climbs the wave nose first, everyone low, holding on"
+   ],
+   "clue": "Waves come from one side of the picture; the pointed bow faces them only in choice 4",
+   "fact": "Boating courses: bow into the waves at about 45 degrees; side-on can roll the boat",
+   "n": 14,
+   "estimated_seconds": 26.1
+  },
+  {
+   "act": "Lost at sea",
+   "scene": "Four places to land on an island",
+   "choices": [
+    "Pebble beach",
+    "Perfect white beach",
+    "Waterfall",
+    "Cozy cave"
+   ],
+   "answer": 1,
+   "timer_seconds": 10,
+   "setup": "Land! Four places to stop, and three are already taken!",
+   "timer": "One's pebbles! Two's paradise! Three's got a waterfall! Four's a cozy cave! Look for eyes, Gary. Anything with eyes!",
+   "reveal": "Paradise? Those logs have teeth! The waterfall? Those rocks are hippos! The cave? That's somebody's bedroom! Pebbles! Bad for feet, but nobody's hungry.",
+   "bridge": "That was his last slipper. Moment of silence.",
+   "pictures": [
+    "Crocodiles with bibs",
+    "Hippos surface under the boat, lifting it",
+    "Bear in a matching bathrobe, Gary backing out",
+    "Hops barefoot over the pebbles, delighted"
+   ],
+   "clue": "Eyes in the water at beach 2, on the waterfall rocks and in the cave; none at beach 1",
+   "fact": "Observation puzzle",
+   "n": 15,
+   "estimated_seconds": 28.0
+  },
+  {
+   "act": "Lost at sea",
+   "scene": "Evening on the island, dry wood in piles",
+   "choices": [
+    "One fire",
+    "Two fires",
+    "Three in a triangle",
+    "One enormous fire"
+   ],
+   "answer": 3,
+   "timer_seconds": 10,
+   "setup": "Night two on the island. Gary's got matches! How does he say help?",
+   "timer": "One little fire! Two fires! Three in a triangle! Or one gigantic one! Which one says help, and not barbecue?",
+   "reveal": "One? Looks like camping! Two? Camping with friends! Gigantic? There goes the shelter! Three in a triangle! That's a known distress signal.",
+   "bridge": "And somebody saw it!",
+   "pictures": [
+    "Rescuers wave and fly on",
+    "Tourists join with marshmallows",
+    "Hut on fire, rabbit unimpressed",
+    "Three neat fires seen from above"
+   ],
+   "clue": "None in the picture: knowledge question",
+   "fact": "Three fires in a triangle is the international distress signal",
+   "n": 16,
+   "estimated_seconds": 26.1
+  },
+  {
+   "act": "Lost at sea",
+   "scene": "Black sea, three ships seen only as lights",
+   "choices": [
+    "Red light",
+    "Red and green lights",
+    "Green light"
+   ],
+   "answer": 2,
+   "timer_seconds": 10,
+   "setup": "Three ships in the dark! Only one is coming for Gary. Which one gets his only flare?",
+   "timer": "Ships have red on the left, green on the right! One shows red! Two shows both! Three shows green! Who's facing Gary?",
+   "reveal": "One? That's its side. Sailing past! Three? The other side. Also past! Two! If you see both colors, you're looking at the front!",
+   "bridge": "It's coming! One last problem.",
+   "pictures": [
+    "Ship sails past, passengers waving",
+    "Another ship sails past with a disco",
+    "Big ship bow lit by the red flare"
+   ],
+   "clue": "Seen from the front: green on the left, red on the right",
+   "fact": "Sidelights: both visible only from ahead",
+   "n": 17,
+   "estimated_seconds": 27.3
+  },
+  {
+   "act": "Lost at sea",
+   "scene": "Rescue basket on a rope, straining",
+   "choices": [
+    "The rabbit",
+    "The fish",
+    "The life jacket",
+    "The minibar"
+   ],
+   "answer": 4,
+   "timer_seconds": 10,
+   "setup": "The rescue basket's too heavy! Gary has to leave one thing behind. Last choice. Does he get home?",
+   "timer": "The rabbit! The fish! The life jacket! Or, no. Not the minibar! Not after everything! Five seconds, Gary!",
+   "reveal": "The rabbit? Monster! The fish? He's family! The life jacket? Over the sea? Never! It's the minibar. Let go, Gary. He did it! He's going home!",
+   "bridge": "",
+   "pictures": [
+    "Rabbit glares",
+    "Fish in its jar, one tear",
+    "Gary dangles from the basket by his bathrobe belt",
+    "Minibar floats away at sunrise, Gary salutes"
+   ],
+   "clue": "The rope is fraying over the heaviest thing",
+   "fact": "Keep the life jacket on over water; drop dead weight",
+   "n": 18,
+   "estimated_seconds": 27.1
+  }
+ ],
+ "outro": "So, how many lives have you got left? None? Then you're Gary. Tell me which choice got you! He's home, he's dry, and look what just washed up on his beach. The minibar! Next, he's booked a ski trip. Bring a helmet!",
+ "characters": 6322,
+ "estimated_length": "8:15",
+ "lives_cards": [
+  5,
+  11,
+  14
+ ],
+ "outro_pictures": [
+  "Gary at home on the sofa with fish and rabbit",
+  "The minibar washed up on the beach"
+ ],
+ "voice_pace": "Owner approved the speed of the first Gary test (eleven_v4, then 1.12x), 2026-12-29",
+ "reviewed": "insights/reviews/long003-gary-ship.md, all required changes applied 2026-12-29"
+}
