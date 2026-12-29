@@ -39,3 +39,8 @@ root CLAUDE.md is for the other channel, Curious Cat Cases.)
 - Render: `python render_choices.py <dir> out.mp4` (about 8 minutes; parts are kept). Check: `python qa_choices.py <dir> out.mp4`, then
   `python contact.py out.mp4 /tmp/c` and look at every sheet, then a blind test with someone who has not seen the answers.
 - Pictures: at most 2 at a time on the free plan, about 90 s each. Always pass Gary's reference picture. Fix details with an "Edit this picture, change only this" prompt.
+
+## Which YouTube channel (owner, 2026-12-29)
+- **Everything new (long videos and Shorts) goes to the new "Ten Second Rescue" channel: Windsor YouTube account `238514`**, channel id
+  `UCG1SJ0R07Lw7s4pbwgykxAg`. The old channel (Windsor `209369`, also called "Ten Second Rescue") can't use custom thumbnails; don't post there.
+  Older notes that say `209369` are about the old channel.
