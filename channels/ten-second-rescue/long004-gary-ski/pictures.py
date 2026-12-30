@@ -148,6 +148,6 @@ P["p08_fix"] = dict(prompt=KEEP + "remove the small minibar that stands between 
 MIT = KEEP + "both red gloves become simple smooth thick rounded red mittens: one big rounded shape for the whole hand and one thumb, no separate fingers, no finger bumps. No text."
 P["p03_2_fix"] = dict(prompt=KEEP + "remove all three small wooden signs with symbols and their posts; show only snow, trees and sky there. No signs anywhere. No text.", refs=["p03_2"])
 P["p03_4_fix"] = dict(prompt=KEEP + "remove the two gray furry round ears from the sides of the white helmet; the helmet is smooth and has no ears. The two skis in the snow become plain red skis with a painted orange flame pattern. No text.", refs=["p03_4"])
-for k in ("p05_3", "p02_2", "p05_2", "p04_1", "p06_2", "p06_1", "p08_1"): P[k + "_fix"] = dict(prompt=MIT, refs=[k])
+for k in ("p05_3", "p02_2", "p05_2", "p04_1", "p06_2", "p06_1", "p08_1", "p12_4"): P[k + "_fix"] = dict(prompt=MIT, refs=[k])
 json.dump(P, open("prompts.json", "w"), indent=1, ensure_ascii=False)
 if __name__ == "__main__": print(len(P), "pictures", sum(k.endswith("scene") for k in P), "questions", max(len(v["prompt"]) for v in P.values()), "longest")
