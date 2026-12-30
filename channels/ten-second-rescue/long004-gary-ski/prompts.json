@@ -7,12 +7,8 @@
   ]
  },
  "p01_1": {
-  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. The snowman with its orange carrot nose has tipped over the edge at the top left and leans far out, looking straight down at Gary with a surprised face. A thick red rope is tied around the snowman's belly and hangs down. Below, large, Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, hangs on that red rope: one arm is stretched straight up and its red mitten grips the red rope tightly above his head, the other arm hugs his small white minibar (open front, no door, one shelf of tiny brown bottles). He looks up in horror, some snow falls on his helmet. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
-  "refs": [
-   "p01_scene",
-   "G",
-   "R"
-  ]
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Close view from slightly below of the snowy edge of a high cliff on a bright cold morning, blue sky. A cute snowman with coal eyes, coal buttons, twig arms and an orange carrot nose is tipping forward over the snowy edge, leaning far out, with a very surprised face, looking down towards us. A thick red rope is tied around its round belly like a belt and pulls tight straight down out of the picture. Bits of snow fall. Funny. No people. No text, no letters, no numbers, no logos.",
+  "refs": []
  },
  "p01_2": {
   "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Close view of the top of the cliff: the brown goat with short horns stands in the snow at the edge, happily chewing the frayed end of a thick yellow rope and staring straight at us with a bored face. The yellow rope hangs from its mouth down over the edge. No people in the picture. No text, no letters, no numbers, no logos.",
