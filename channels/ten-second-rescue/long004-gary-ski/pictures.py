@@ -1,6 +1,7 @@
 """Every picture of the ski trip, one prompt each. python pictures.py -> prompts.json {name: {"prompt", "refs"}}
 refs: G = refs gary_ski, R = refs rabbit_fish_minibar, or the name of a picture that is painted first."""
 import json
+KEEP = "Edit the first reference image. Keep everything exactly the same: same place, same light, same person, same objects. Only this changes: "
 ST = "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. "
 GA = "Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots"
 MB = "his small white minibar (open front, no door, one shelf of tiny brown bottles)"
@@ -60,13 +61,13 @@ scene(7, f"The frozen lake at dusk, seen from the front, slightly above. In the 
 ans(7, 2, f"{GA}, pushes forward through the thin gray ice towards the shore on the right like a small icebreaker ship, chest first, a long line of broken ice behind him, chunks of ice around him, surprised face.")
 ans(7, 3, f"The white minibar rolls over in the water of the hole like a log with a splash, and only the two brown boots and dark blue trouser legs of Gary stick up out of the water, his head and body are under the splash. Funny.", refs=("G", "R"), e=" Exactly two boots. No text, no letters, no numbers, no logos.")
 ans(7, 4, f"Close view: {GA}, still in the hole up to his chest, icicles hang from his big brown moustache and helmet, blue nose, deadpan. On the ice edge stands {FI} looking worried at him.")
-ans(7, 1, f"{GA}, slides out of the hole on his belly onto the solid blue ice on the left, right beside his own line of boot prints, legs kicking in the water, relieved. {MB[0].upper()+MB[1:]} already stands on the ice.")
+P["p07_1"] = dict(prompt=ST + f"A frozen lake at dusk, blue light, seen from the side. On the right a round hole in the ice with dark water. {GA}, has just pulled himself out of the hole to the left: he lies on his belly on solid smooth blue ice, sliding to the left away from the hole, his face to the left, both arms stretched out in front of him, only his boots still over the water behind him, relieved smile. Right beside him a line of boot prints in a thin dusting of snow leads to the left. No other objects, no animals." + E1, refs=["G"])
 # 8 leaving the hole
 scene(8, f"The frozen lake at dusk, blue light. {GA}, wet, lies flat on his belly on the ice right beside a round hole with dark water, thin cracks run through the ice all around the hole. He looks at us, unsure. {MB[0].upper()+MB[1:]} stands on the ice a bit away, next to {RB}. In the far background on the shore a small wooden hut with a glowing window.")
 ans(8, 1, f"{GA}, is back in the hole up to his chest in the dark water, arms crossed, very annoyed, looking at us.")
 ans(8, 2, f"{GA}, stands on tiptoe with one leg, his other leg has gone through the ice up to the knee, arms spread for balance, frozen grin.")
 ans(8, 4, f"{GA}, in the middle of a big jump high above the cracked ice, knees up, arms up, happy; {RB} below covers its eyes with both paws.")
-ans(8, 3, f"{GA}, rolls away over the ice like a log, lying stretched out flat on his side, arms close to his body, away from the hole; beside him {RB} rolls exactly the same way.")
+P["p08_3"] = dict(prompt=ST + f"A frozen lake at dusk, blue light. {GA}, lies stretched out flat on his back on the smooth blue ice, arms pressed to his sides, rolling over the ice like a log with small curved motion lines of snow dust, his whole body seen from the side, normal undistorted face turned to us with a proud smile. Next to him {RB} lies on its back on the ice in the same way, paws at its sides. Behind them far away a round dark hole in the ice." + E1, refs=["G", "R"])
 # 9 hut, fingers (bare hands)
 HUT = "Inside a small cozy wooden fishing hut at night: a black iron stove with a glowing fire and a pot on it, a simple wooden bed, one window with falling snow outside. "
 B9 = " Only one Gary. His hands are bare in this picture: exactly two arms and two hands, each hand with exactly four fingers and one thumb. No text, no letters, no numbers, no logos."
@@ -75,7 +76,7 @@ scene(9, HUT + f"{G9}, sits on a stool in front of the stove and holds up his tw
 ans(9, 1, f"{G9}, holds a heap of snow in his two cupped bare hands in front of him, sad shivering face, lower lip out.", e=B9)
 ans(9, 2, f"{G9}, leans towards the hot glowing stove with his arms stretched out, but {RB} behind him pulls him back by the belt of his bathrobe with all its strength, feet against the floor. His bare hands do not touch the stove.", e=B9)
 ans(9, 3, f"{G9}, rubs his two bare hands against each other very hard in front of his chest, pained face; {RB} beside him slowly shakes its head.", e=B9)
-ans(9, 4, f"{G9}, sits on the stool, arms crossed in front of his chest with both hands hidden completely in his armpits inside the bathrobe, no fingers visible, very smug smile.", e=" Only one Gary, exactly two arms. No text, no letters, no numbers, no logos.")
+P["p09_4"] = dict(prompt=KEEP + "the man now holds his arms crossed tightly over his chest with both hands pushed deep under his own armpits inside the yellow bathrobe, so that no hand and no finger can be seen at all; only the yellow sleeves are visible. He smiles smugly with half closed eyes. No text.", refs=["p09_scene"])
 # 10 hut, thirsty
 scene(10, "Same small wooden hut as in the first reference image. " + HUT + f"{GA}, sits at the small table with an empty tin cup in front of him, tongue out, thirsty. {MB[0].upper()+MB[1:]} is frozen inside a thick block of frost and icicles. {FI[0].upper()+FI[1:]} stands on the table. Icicles hang outside the window. A pot stands on the stove.", refs=("p09_scene", "G", "R"))
 ans(10, 1, f"Close view: {GA}, shivers, his moustache and chin covered with snow like a big white snow beard, a handful of snow in one mitten.")
@@ -141,12 +142,12 @@ extra("home", f"Inside a night bus, warm dim light: in one row of seats all asle
 extra("camp", f"Night in a dark pine forest, a small glowing orange tent, the shadow of a huge round bear with round ears falls on the tent from behind; in front of the tent stand only {MB} and {RB}, who looks at us with wide eyes. Funny, not scary.", refs=("R",))
 extra("thumb1", f"YouTube thumbnail picture. Very large in the center and right: {GA}, hangs in front of a snowy cliff in bright daylight, screaming in panic with a wide open mouth and huge eyes, one arm stretched up holding a grey rope end, the other arm hugging {MB}. Deep blue valley far below. The left third and the top of the picture are plain icy wall and sky with empty space.", refs=("G", "R"), e=E1)
 # edits of pictures that were almost right (refs = the job that is edited; the result replaces the picture)
-KEEP = "Edit the first reference image. Keep everything exactly the same: same place, same light, same person, same objects. Only this changes: "
 P["p03_fix"] = dict(prompt=KEEP + "remove all fire and flames around the boots completely. The skis are normal plain red skis with a painted orange flame pattern lying on the snow. No fire anywhere. No text.", refs=["p03_kling"])
 P["p07_fix"] = dict(prompt=KEEP + "the dark water in the hole is higher and reaches up to the middle of the man's chest; his belt, legs and boots are completely hidden under dark water and not visible at all. The loose block of ice in front of him is gone, his two red mittens rest on the solid ice edge of the hole in front of him. No text.", refs=["p07_scene"])
 P["p08_fix"] = dict(prompt=KEEP + "remove the small minibar that stands between the rabbit and the big minibar on the right; show only smooth blue ice there. Exactly one minibar stays, the big one on the right. No text.", refs=["p08_scene"])
 MIT = KEEP + "both red gloves become simple smooth thick rounded red mittens: one big rounded shape for the whole hand and one thumb, no separate fingers, no finger bumps. No text."
 P["p03_2_fix"] = dict(prompt=KEEP + "remove all three small wooden signs with symbols and their posts; show only snow, trees and sky there. No signs anywhere. No text.", refs=["p03_2"])
+P["p03_4_fix"] = dict(prompt=KEEP + "remove the two gray furry round ears from the sides of the white helmet; the helmet is smooth and has no ears. The two skis in the snow become plain red skis with a painted orange flame pattern. No text.", refs=["p03_4"])
 for k in ("p05_3", "p02_2", "p05_2", "p04_1", "p06_2", "p06_1"): P[k + "_fix"] = dict(prompt=MIT, refs=[k])
 json.dump(P, open("prompts.json", "w"), indent=1, ensure_ascii=False)
 if __name__ == "__main__": print(len(P), "pictures", sum(k.endswith("scene") for k in P), "questions", max(len(v["prompt"]) for v in P.values()), "longest")
