@@ -710,5 +710,23 @@
   "refs": [
    "p08_scene"
   ]
+ },
+ "p05_3_fix": {
+  "prompt": "Edit the first reference image. Keep everything exactly the same: same place, same light, same person, same objects. Only this changes: both red gloves become simple smooth thick rounded red mittens: one big rounded shape for the whole hand and one thumb, no separate fingers, no finger bumps. No text.",
+  "refs": [
+   "p05_3"
+  ]
+ },
+ "p02_2_fix": {
+  "prompt": "Edit the first reference image. Keep everything exactly the same: same place, same light, same person, same objects. Only this changes: both red gloves become simple smooth thick rounded red mittens: one big rounded shape for the whole hand and one thumb, no separate fingers, no finger bumps. No text.",
+  "refs": [
+   "p02_2"
+  ]
+ },
+ "p05_1_fix": {
+  "prompt": "Edit the first reference image. Keep everything exactly the same: same place, same light, same person, same objects. Only this changes: both red gloves become simple smooth thick rounded red mittens: one big rounded shape for the whole hand and one thumb, no separate fingers, no finger bumps. No text.",
+  "refs": [
+   "p05_1"
+  ]
  }
 }
