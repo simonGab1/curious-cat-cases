@@ -146,6 +146,6 @@ P["p03_fix"] = dict(prompt=KEEP + "remove all fire and flames around the boots c
 P["p07_fix"] = dict(prompt=KEEP + "the dark water in the hole is higher and reaches up to the middle of the man's chest; his belt, legs and boots are completely hidden under dark water and not visible at all. The loose block of ice in front of him is gone, his two red mittens rest on the solid ice edge of the hole in front of him. No text.", refs=["p07_scene"])
 P["p08_fix"] = dict(prompt=KEEP + "remove the small minibar that stands between the rabbit and the big minibar on the right; show only smooth blue ice there. Exactly one minibar stays, the big one on the right. No text.", refs=["p08_scene"])
 MIT = KEEP + "both red gloves become simple smooth thick rounded red mittens: one big rounded shape for the whole hand and one thumb, no separate fingers, no finger bumps. No text."
-for k in ("p05_3", "p02_2", "p05_1"): P[k + "_fix"] = dict(prompt=MIT, refs=[k])
+for k in ("p05_3", "p02_2", "p05_2", "p04_1"): P[k + "_fix"] = dict(prompt=MIT, refs=[k])
 json.dump(P, open("prompts.json", "w"), indent=1, ensure_ascii=False)
 if __name__ == "__main__": print(len(P), "pictures", sum(k.endswith("scene") for k in P), "questions", max(len(v["prompt"]) for v in P.values()), "longest")
