@@ -24,3 +24,8 @@ Owner's request, 2026-12-29: he is new to YouTube, so Claude brings these up, no
 - [ ] Second long video out: playlist, info cards, end screen points to the other video
 - [ ] 500 subscribers + Partner Program: Hype
 - [ ] Every month: search for new YouTube Studio features and add the useful ones here
+
+## Answers we already know
+- AI use question: **No** for fully animated 3D cartoons with Emma (YouTube Help 14328491: non-realistic content needs no disclosure; Emma imitates no real person). **Yes** if anything looks real, copies a real person's voice, or AI music is the main focus. Checked 2026-12-29.
+- End screen: Studio > Details > End screen > click the box > type the start time > Save, then reopen and read it.
+- Long004 (ski trip) script accepted by the owner 2026-12-29.
