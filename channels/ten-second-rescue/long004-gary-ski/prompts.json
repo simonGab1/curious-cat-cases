@@ -1,0 +1,710 @@
+{
+ "p01_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. A high snowy cliff seen from the side front on a bright cold morning, blue sky, mountains far behind. Along the flat snowy top edge of the cliff, in the upper quarter of the picture, four things stand far apart from left to right: a snowman with a carrot nose, a brown goat with short horns chewing, one big thick pine tree, and an empty patch of snow with a small wooden stump. Below, in the lower middle of the picture, Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, dangles in the air in front of the smooth icy cliff wall, one arm stretched straight up holding a short thick grey rope end above his head, the other arm hugging his small white minibar (open front, no door, one shelf of tiny brown bottles). Terrified face. There is a large empty area of plain icy wall between him and the top. No other ropes anywhere. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ },
+ "p01_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. The snowman has tipped over the edge at the top left and leans far out, looking straight down at Gary with a surprised face. Below, large, Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, hangs on a red rope with one hand and hugs his small white minibar (open front, no door, one shelf of tiny brown bottles) with the other arm, looking up in horror, some snow falling on his helmet. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p01_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p01_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Close view of the top of the cliff: the brown goat with short horns stands in the snow at the edge, happily chewing the frayed end of a thick yellow rope and staring straight at us with a bored face. The yellow rope hangs from its mouth down over the edge. No people in the picture. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p01_scene"
+  ]
+ },
+ "p01_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Large, from the chest up: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, in front of the icy wall, a loose thick green rope has fallen and lies in loops over his helmet and shoulders, he looks at us, deadpan and fed up. One mitten holds a short grey rope end above him, the other arm hugs his small white minibar (open front, no door, one shelf of tiny brown bottles). Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p01_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p01_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. At the top edge of the cliff beside the big thick pine tree with a thick blue rope tied tightly around its trunk: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, crawls up over the edge on his belly onto the snow, both hands gripping the blue rope, huge relieved smile. His small white minibar (open front, no door, one shelf of tiny brown bottles) stands safely on the snow next to him. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p01_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p02_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Inside a cozy wooden ski rental hut, warm lamp light, a wide plain wooden wall seen straight from the front. On the wall hang exactly four pairs of skis, upright, far apart, each ski long and clearly visible from tip to tail, both skis of a pair side by side. First pair from the left: shiny silver skis, the right ski is clearly much shorter than the left one. Second pair: red skis with orange flames, slightly scratched, both exactly the same length, both with a black binding in the middle. Third pair: old brown wooden skis, the left ski has a black binding in the middle, the right ski has no binding at all, just bare wood. Fourth pair: neon pink skis, both with bindings, one ski has a big jagged black crack across it. No people. In front stands only a low wooden bench with his small white minibar (open front, no door, one shelf of tiny brown bottles). No text, no letters, no numbers, no logos.",
+  "refs": [
+   "R"
+  ]
+ },
+ "p02_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Outside the wooden ski hut on a sunny snowy slope. Seen from above at an angle: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on one long and one much shorter shiny silver ski, spins in a tight circle, round ski tracks in the snow under him, dizzy crossed eyes, arms out. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p02_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p02_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Outside the wooden ski hut on a sunny snowy slope. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, stands on one leg on the snow, the other boot in the air, arms out, and looks in shock after one old brown wooden ski that slides away down the slope without him. The other wooden ski is under his standing boot. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p02_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p02_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Outside the wooden ski hut on a sunny snowy slope. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, stands on neon pink skis; one of them has snapped in the middle and folds up in a V shape under his boot, he sinks in the snow, sad deadpan face. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p02_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p02_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Outside the wooden ski hut on a sunny snowy slope. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, slides proudly down on red skis with orange flames, chest out, big smile. The small white rabbit with a black bow tie sits on his shoulders holding on to the helmet. Under his left arm the round yellow fish in its wide round glass jar with a small red scarf tied around the neck of the jar. On his back his small white minibar (open front, no door, one shelf of tiny brown bottles), tied on with a rope like a backpack. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p02_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p03_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. A snowy trail junction high on a sunny mountain between pine trees. In a row across the picture, evenly spaced, exactly four wooden sign posts, each with one big square white wooden board showing only one simple painted symbol, all boards the same size and clearly readable: first a solid green circle, second a solid blue square, third one solid black diamond, fourth two solid black diamonds side by side. Behind them only trees and sky, no slopes visible. In the lower middle, small, seen from behind: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on red skis with orange flames, scratching his helmet, looking up at the signs, his small white minibar (open front, no door, one shelf of tiny brown bottles) on his back, the small white rabbit with a black bow tie on his shoulders. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ },
+ "p03_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. A steeper ski run. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on red flame skis, races straight down out of control, screaming with a wide open mouth, and right beside him the small white rabbit with a black bow tie slides down on its belly at the same speed, also screaming. Snow flies. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p03_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p03_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. A very steep white slope that drops away. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on red flame skis, stands sideways completely frozen with fear in the middle of it, knees together, eyes huge, not moving. The small white rabbit with a black bow tie stands calmly next to him and looks down. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p03_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p03_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on red flame skis, hugs the wooden sign post with the board with two solid black diamonds with both arms and both legs and will not let go, eyes shut tight. Behind him a huge dark drop with rocks. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p03_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p03_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. A wide, gentle, sunny ski run. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on red flame skis, wobbles slowly down, arms out, proud nervous smile, beside three adult beginners in colorful ski suits and helmets who ski just as slowly. A wooden sign with a solid green circle stands at the side. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p03_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p04_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. View from a snowy mountain ridge at four different snowy slopes side by side, separated by dark rock ribs with pine trees, all four clearly visible at the same size, late sunny morning. First slope on the left: steep and very smooth, with two long thin dark cracks running across the snow near its top. Second slope: steep, with a giant overhanging lip of snow curling out over the top of it. Third slope: clearly much lower and flatter, a wide gentle valley path curving away, nothing steep above it. Fourth slope on the right: steep with deep fluffy snow at the top and a big pile of broken snow blocks at the bottom. No people, no animals. No text, no letters, no numbers, no logos.",
+  "refs": []
+ },
+ "p04_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. On the steep smooth slope: a long jagged crack shoots across the snow right in front of the ski tips of Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on red flame skis, he leans back, eyes huge. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p04_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p04_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on red flame skis, stands small on the slope and looks up over his shoulder; a giant curling lip of overhanging snow hangs high above him and throws a big shadow on him. Worried smile. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p04_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p04_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on red flame skis, stands on top of a big pile of broken snow blocks at the bottom of the steep slope, looks at the blocks under him, slowly understanding, one eyebrow up. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p04_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p04_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on red flame skis, glides slowly down the low, wide, gentle valley path in the sun, completely bored, chin on his mitten. The small white rabbit with a black bow tie sits on his shoulders, asleep. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p04_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p05_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Seen from below on a wide open snowy slope: a huge rolling white cloud of snow, an avalanche, rushes down the middle of the slope with clear edges on both sides; on the right side calm snow with quiet pine trees that the snow does not reach. In front of it, lower middle, Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on red flame skis, racing towards us, screaming, his small white minibar (open front, no door, one shelf of tiny brown bottles) tied on his back. Dramatic but funny. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ },
+ "p05_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, without skis, runs on top of the rolling white snow cloud like on a barrel, legs a blur, arms waving, panic. Only two legs. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p05_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p05_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. After the snow has stopped: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, and his small white minibar (open front, no door, one shelf of tiny brown bottles) stand side by side stuck in snow up to his waist, snow on his helmet, arms crossed, very annoyed. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p05_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p05_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. A big round snowball rolls down the slope; out of it stick only the head of Gary in the white ski helmet with the black goggles, with his big brown moustache, looking dizzy at us, and one red mitten waving. The small white rabbit with a black bow tie watches from the side. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p05_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p05_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on red flame skis, shoots sideways out to the right towards the calm pine trees, leaning hard, relieved, while the huge white snow cloud rushes past behind him on the left. His small white minibar (open front, no door, one shelf of tiny brown bottles) tied on his back. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p05_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p06_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. A big frozen mountain lake at dusk, purple and orange sky, seen from the shore. Four wide straight lanes of ice lead from the front of the picture to the far shore, clearly different and separated by low ridges of white snow. First lane on the left: milky white ice full of small bubbles with patches of snow. Second lane: clear smooth transparent blue ice, solid, dark deep water visible below. Third lane: dull gray wet slushy ice with puddles. Fourth lane on the right: ice with six brown ducks, with a patch of open water at its edge where some of them swim. In front in the middle, small, from behind: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, without skis, carrying his small white minibar (open front, no door, one shelf of tiny brown bottles) in both arms, the small white rabbit with a black bow tie standing beside him. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ },
+ "p06_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. On the milky white bubbly ice: the ice sags and cracks under one brown boot of Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, he stands stiff with arms out. The small white rabbit with a black bow tie backs away on tiptoe. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p06_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p06_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. On the dull gray slushy ice: one brown boot of Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, has sunk into wet gray slush up to the ankle, he pulls at his leg with both hands, disgusted face. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p06_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p06_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, stands up to his knees in open water among six brown ducks that swim happily around him, one duck sits on his helmet, he looks at us deadpan. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p06_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p06_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, tiptoes carefully over smooth transparent clear blue ice, carrying his small white minibar (open front, no door, one shelf of tiny brown bottles) in both arms; through the ice below his boots one single small gray fish looks up at him curiously. The small white rabbit with a black bow tie follows on tiptoe. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p06_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p07_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. The frozen lake at dusk, seen from above at an angle. In the middle a hole in the ice with dark water; in it Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, up to his chest in the water, both mittens on the ice edge, shivering, blue nose, shocked face; his small white minibar (open front, no door, one shelf of tiny brown bottles) floats in the water beside him. From the left edge of the picture to the hole one single line of boot prints in a thin dusting of snow on solid blue ice. To the right of the hole thin gray cracked wet ice, and close behind it the shore with trees. No animals. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ },
+ "p07_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, pushes forward through the thin gray ice towards the shore on the right like a small icebreaker ship, chest first, a long line of broken ice behind him, chunks of ice around him, surprised face. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p07_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p07_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. The white minibar rolls over in the water of the hole like a log with a splash, and only the two brown boots and dark blue trouser legs of Gary stick up out of the water, his head and body are under the splash. Funny. Exactly two boots. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p07_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p07_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Close view: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, still in the hole up to his chest, icicles hang from his big brown moustache and helmet, blue nose, deadpan. On the ice edge stands the round yellow fish in its wide round glass jar with a small red scarf tied around the neck of the jar looking worried at him. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p07_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p07_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, slides out of the hole on his belly onto the solid blue ice on the left, right beside his own line of boot prints, legs kicking in the water, relieved. His small white minibar (open front, no door, one shelf of tiny brown bottles) already stands on the ice. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p07_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p08_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. The frozen lake at dusk, blue light. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, wet, lies flat on his belly on the ice right beside a round hole with dark water, thin cracks run through the ice all around the hole. He looks at us, unsure. His small white minibar (open front, no door, one shelf of tiny brown bottles) stands on the ice a bit away, next to the small white rabbit with a black bow tie. In the far background on the shore a small wooden hut with a glowing window. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ },
+ "p08_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, is back in the hole up to his chest in the dark water, arms crossed, very annoyed, looking at us. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p08_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p08_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, stands on tiptoe with one leg, his other leg has gone through the ice up to the knee, arms spread for balance, frozen grin. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p08_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p08_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, in the middle of a big jump high above the cracked ice, knees up, arms up, happy; the small white rabbit with a black bow tie below covers its eyes with both paws. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p08_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p08_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, rolls away over the ice like a log, lying stretched out flat on his side, arms close to his body, away from the hole; beside him the small white rabbit with a black bow tie rolls exactly the same way. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p08_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p09_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Inside a small cozy wooden fishing hut at night: a black iron stove with a glowing fire and a pot on it, a simple wooden bed, one window with falling snow outside. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, no mittens, brown lace-up snow boots, sits on a stool in front of the stove and holds up his two bare hands with pale white fingers, spread, palms towards us, looking at them worried. The small white rabbit with a black bow tie sits beside him. His small white minibar (open front, no door, one shelf of tiny brown bottles) covered in frost stands by the wall. Only one Gary. His hands are bare in this picture: exactly two arms and two hands, each hand with exactly four fingers and one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ },
+ "p09_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, no mittens, brown lace-up snow boots, holds a heap of snow in his two cupped bare hands in front of him, sad shivering face, lower lip out. Only one Gary. His hands are bare in this picture: exactly two arms and two hands, each hand with exactly four fingers and one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p09_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p09_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, no mittens, brown lace-up snow boots, leans towards the hot glowing stove with his arms stretched out, but the small white rabbit with a black bow tie behind him pulls him back by the belt of his bathrobe with all its strength, feet against the floor. His bare hands do not touch the stove. Only one Gary. His hands are bare in this picture: exactly two arms and two hands, each hand with exactly four fingers and one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p09_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p09_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, no mittens, brown lace-up snow boots, rubs his two bare hands against each other very hard in front of his chest, pained face; the small white rabbit with a black bow tie beside him slowly shakes its head. Only one Gary. His hands are bare in this picture: exactly two arms and two hands, each hand with exactly four fingers and one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p09_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p09_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, no mittens, brown lace-up snow boots, sits on the stool, arms crossed in front of his chest with both hands hidden completely in his armpits inside the bathrobe, no fingers visible, very smug smile. Only one Gary, exactly two arms. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p09_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p10_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Inside a small cozy wooden fishing hut at night: a black iron stove with a glowing fire and a pot on it, a simple wooden bed, one window with falling snow outside. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, sits at the small table with an empty tin cup in front of him, tongue out, thirsty. His small white minibar (open front, no door, one shelf of tiny brown bottles) is frozen inside a thick block of frost and icicles. The round yellow fish in its wide round glass jar with a small red scarf tied around the neck of the jar stands on the table. Icicles hang outside the window. A pot stands on the stove. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ },
+ "p10_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Close view: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, shivers, his moustache and chin covered with snow like a big white snow beard, a handful of snow in one mitten. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p10_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p10_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, holds one huge icicle like a popsicle in both mittens in front of his face and shivers, blue nose. His mouth does not touch it. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p10_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p10_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Close view over the table: the round yellow fish in its wide round glass jar with a small red scarf tied around the neck of the jar glares very angrily at Gary, who bends down to it with one drinking straw in his mitten and an innocent smile. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p10_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p10_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, sits happily beside the glowing stove with snow melting in the pot on it, and sips from a steaming tin cup held in both mittens, eyes closed, blissful. The small white rabbit with a black bow tie leans on him. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p10_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p11_empty": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Inside a small cozy wooden fishing hut at night: a black iron stove with a glowing fire and a pot on it, a simple wooden bed, one window with falling snow outside. Seen straight from the front, wide, calm evening light from the stove. The bed stands on the right with a dark blue blanket, the stove with its long pipe in the middle, a small table on the left under the window, a wooden door at the far left, a wide clean wooden floor. The room is empty: no people, no animals, no kettle, no clothes, no jars, no loose objects at all. No text, no letters, no numbers, no logos.",
+  "refs": []
+ },
+ "p11_sleep": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same wooden bed with the dark blue blanket as in the first reference image, close side view: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, sleeps on his back in the bed under the blanket, mouth open, snoring, helmet on. Hands under the blanket. Only one Gary. No text.",
+  "refs": [
+   "p11_empty",
+   "G"
+  ]
+ },
+ "p11_props": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Prop sheet on a plain flat light green background, seven separate things with wide empty space between them, nothing overlapping: one old dented blue metal kettle; one single red mitten; one small red knitted scarf; one wide round glass jar of water with a round yellow fish in it, no scarf; one small white rabbit sitting, front view, with a black bow tie; the same white rabbit sitting, front view, bare neck without bow tie, one paw touching its neck, one eyebrow raised; one small white minibar with an open front and tiny brown bottles. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "R"
+  ]
+ },
+ "p11_waiter": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. A thin man about 40 with neat black hair and a thin black moustache, wearing a green knitted scarf wrapped high around his neck and a long black coat, seen through a small frosty wooden hut window at night from inside, peeking in sneakily, snow falling behind him. Straight front view of the window only. No text, no letters, no numbers, no logos.",
+  "refs": []
+ },
+ "p11_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same wooden hut as the first reference image, now in cold bright morning light. Close view of the bed: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, sleeps in the bed under the dark blue blanket, an old dented blue metal kettle sits upside down on top of his helmet. Hands under the blanket. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p11_empty",
+   "G"
+  ]
+ },
+ "p11_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same wooden hut as the first reference image, now in cold bright morning light. Close view of the black stove: one single red mitten hangs on the long stove pipe, drying. No people. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p11_empty"
+  ]
+ },
+ "p11_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same wooden hut as the first reference image, now in cold bright morning light. Close view of the floor beside the bed: a small red knitted scarf sticks out from under the wooden bed. No people. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p11_empty"
+  ]
+ },
+ "p11_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same wooden hut as the first reference image, now in cold bright morning light. Close view: the small white rabbit sits on the wooden floor, touches its bare white neck with one paw, one eyebrow raised, deeply offended. No bow tie anywhere. No people. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p11_empty",
+   "R"
+  ]
+ },
+ "p12_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. A wide view from the door step of a small wooden hut over a big clean open field of fresh untouched snow in bright morning light, seen from above at an angle. Far away: at the back left dark forest, in the back middle one single big round pine tree standing alone, at the back right the snow ends at a sharp edge with sky behind it, and between the tree and the edge far away a road with a small yellow blank road sign. The snow is perfectly smooth, no tracks, no footprints, no people, no animals. No text, no letters, no numbers, no logos.",
+  "refs": []
+ },
+ "p12_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. At the edge of the dark forest: a big gray wolf and Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, stand face to face, very close, both equally surprised, eyes wide. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p12_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p12_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, walks around the single big round pine tree following a circle of his own boot prints in the snow, scratches his helmet, confused. The small white rabbit, bare neck with no bow tie sits and watches him with a tired look. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p12_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p12_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. At a sharp snowy edge high above a valley: two parallel ski tracks in the snow stop at the edge; Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, leans far back with waving arms, just in time. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p12_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p12_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, walks happily along a straight line of boot prints in the snow towards a snowy road with a small yellow blank road sign, carrying his small white minibar (open front, no door, one shelf of tiny brown bottles) on his back, the small white rabbit, bare neck with no bow tie beside him. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p12_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p13_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. A snowy mountainside in a beginning snow storm at late dusk, blue light, seen from the front. Four places next to each other, clearly visible. Far left: a small cave dug in a snow bank with a small round hole in its roof through which a little light falls. Second: a bigger rock cave with a soft cozy bed of dry leaves inside, a line of big round paw prints in the snow leads into it, none lead out. Third: a big pine tree bent down under very heavy snow, a fresh pile of fallen snow under one of its branches. Fourth, far right: a high bare ridge with snow blowing off it in the wind. No people, no animals. No text, no letters, no numbers, no logos.",
+  "refs": []
+ },
+ "p13_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Inside the dark cozy rock cave with leaves: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, sits in front, content, with the small white rabbit, bare neck with no bow tie, and behind him in the dark two big sleepy yellow eyes have just opened. Funny, not scary. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p13_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p13_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Under the bent pine tree: the tree has dropped all its snow; out of the big snow pile sticks only the head of Gary with the white ski helmet, black goggles and big brown moustache, very annoyed. The small white rabbit, bare neck with no bow tie stands dry beside the pile. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p13_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p13_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. On the high bare ridge: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, leans forward at a steep angle into the strong wind, the bottom of his bathrobe blown up over his face, only his moustache peeking out, snow flying sideways. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p13_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p13_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Inside a small snow cave with a small round hole in the roof, warm lantern light: squeezed tightly next to each other under one blanket: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, asleep with a smile, the small white rabbit, bare neck with no bow tie, the round yellow fish in its wide round glass jar with a small red scarf tied around the neck of the jar, and his small white minibar (open front, no door, one shelf of tiny brown bottles). Cozy. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p13_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p14_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. A snowy mountain road on a clear morning. An old red pickup truck stands on the road, seen from behind at an angle, buried in snow: snow up to the side windows, snow covering the windshield, a big snow drift against the back; just the tip of the metal tailpipe sticks out of the snow at the back. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, stands beside the driver door, shivering, happy, his small white minibar (open front, no door, one shelf of tiny brown bottles) at his feet, the small white rabbit, bare neck with no bow tie on the hood. No license plate. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ },
+ "p14_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Inside the cab of the old red pickup truck, seen from the front through the windshield side, snow behind the windows. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on the driver seat stretches one mitten to the round heater button on the dashboard, and the small white rabbit, bare neck with no bow tie on the dashboard stops his hand with both paws, very serious. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p14_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p14_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Inside the cab of the old red pickup truck, seen from the front through the windshield side, snow behind the windows. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, on the driver seat turns the window crank to close the side window, happy; on the seat beside him the round yellow fish in its wide round glass jar with a small red scarf tied around the neck of the jar, the fish shakes its head with a worried face. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p14_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p14_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Outside in front of the truck: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, wipes one tiny round hole in the thick snow on the windshield with his mitten and peeks in; the small white rabbit, bare neck with no bow tie sits on the hood and looks bored. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p14_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p14_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. At the back of the truck: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, kneels in the snow and digs out the metal tailpipe with both mittens, snow flying, the round pipe opening is now free. The small white rabbit, bare neck with no bow tie digs too. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p14_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p15_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. The same kind of snowy mountain road in the morning, an old red pickup truck covered with snow stands on the right side. A huge brown moose with big antlers stands in the middle of the road, ears laid back flat, hair raised on its neck, looking down at us. In front of it, small, from behind: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, standing still, the small white rabbit, bare neck with no bow tie beside him, his small white minibar (open front, no door, one shelf of tiny brown bottles) on the snow. No license plate. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ },
+ "p15_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, stands with both arms spread wide holding his bathrobe open like wings to look big, still in his dark blue long underwear; the huge moose right in front of him snorts a strong breath into his face, his moustache is blown flat back over his cheeks. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p15_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p15_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, lies flat on his back in the snow with arms straight beside him pretending to be dead, one eye open; the big moose bends down, its nose just above his face, sniffing his moustache. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p15_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p15_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. The huge moose has its whole nose deep inside his small white minibar (open front, no door, one shelf of tiny brown bottles), carrots fall out; Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, stands beside it with one carrot in his mitten, regretting it. The small white rabbit, bare neck with no bow tie is furious. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p15_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p15_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. From behind the old red pickup truck peek out, one above the other: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, the small white rabbit, bare neck with no bow tie, and the round yellow fish in its wide round glass jar with a small red scarf tied around the neck of the jar, all with big careful eyes; in the background the moose walks away. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p15_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p16_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. A snowy mountain road in the afternoon, wide open snow around. A red and white rescue helicopter hovers in the sky at the upper right, facing us. In the lower left Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, stands in the snow, seen from behind at an angle, arms hanging down, looking up at it. The small white rabbit, bare neck with no bow tie and his small white minibar (open front, no door, one shelf of tiny brown bottles) beside him. No text on the helicopter. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ },
+ "p16_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, stands with exactly one arm straight up and the other arm pointing down, in shock, while the red and white helicopter turns around and flies away. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p16_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p16_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Close view of the cockpit of the red and white helicopter: a friendly woman pilot with a white helmet waves back happily at us through the window. Far below on the snow a tiny waving Gary in a yellow bathrobe. The pilot has exactly two arms and two hands, each hand with four fingers and one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p16_scene",
+   "G"
+  ]
+ },
+ "p16_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Seen from above: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, lies on his back in the snow in the middle of a perfect snow angel, arms and legs spread, proud smile. Beside him the small white rabbit, bare neck with no bow tie has made a tiny snow angel too. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p16_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p16_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, stands still and upright facing us with both arms stretched straight up and outward like a big letter Y, hopeful smile; behind him the red and white helicopter lands on the snow, snow swirling. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p16_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p17_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. A cozy ski lodge lounge in the evening with a big stone fireplace in the background, warm light. Four adults sit in four armchairs in a row facing us, each with both legs up on a footstool so that the two soles of their shoes point straight at us, large and clearly visible, all soles completely plain, flat and smooth light brown without any pattern. From left to right: a round chef with a white chef hat and white clogs; a sporty woman ski instructor in a red ski jacket and ski boots; a thin waiter about 40 with neat black hair, a thin black moustache, black vest and a green knitted scarf wrapped high around his neck, black boots; an old lady with white hair and glasses who is knitting, pink slippers. In front of them an empty spot on the carpet. No animals. Exactly four people, each with two arms, two hands, two legs and two feet; each hand has four fingers and one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p11_waiter"
+  ]
+ },
+ "p17_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Close view of only the round chef with the white chef hat in his armchair, insulted face, one leg up, he shows us the bottom of one white clog, the sole large, flat, smooth and plain light brown without any pattern. Exactly two arms, two hands and two legs per person, each hand with four fingers and one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p17_scene"
+  ]
+ },
+ "p17_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Close view of only the woman ski instructor in the red ski jacket in her armchair, eyebrows up, one leg up, she shows us the bottom of one ski boot, the sole large, flat, smooth and plain light brown without any pattern. Exactly two arms, two hands and two legs per person, each hand with four fingers and one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p17_scene"
+  ]
+ },
+ "p17_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Close view of only the old knitting lady with white hair and glasses in her armchair, sweet smile, one leg up, she shows us the bottom of one pink slipper, the sole large, flat, smooth and plain light brown without any pattern. In her hands a finished yellow knitted hat with a pompom. Exactly two arms, two hands and two legs per person, each hand with four fingers and one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p17_scene"
+  ]
+ },
+ "p17_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Close view of only the thin waiter in his armchair, caught, frightened face; his green knitted scarf has slipped down and under it he wears a small black bow tie on his bare collar. Both his hands are up in surrender. Exactly two arms, two hands and two legs per person, each hand with four fingers and one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p17_scene"
+  ]
+ },
+ "p18_scene": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Night in a snowy mountain village with warm lights and stars, seen from the side. On the left Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, sits at the front of a wooden sled racing to the right down a snowy street, behind him on the sled the small white rabbit with a black bow tie, the round yellow fish in its wide round glass jar with a small red scarf tied around the neck of the jar and his small white minibar (open front, no door, one shelf of tiny brown bottles). Straight ahead to the right the main street drops down steeply to a sharp bend with the big glowing window of a bakery. In the middle a small side road branches off and clearly climbs up a hill to a bus stop with a small lamp. One lamp post stands at the street. Bakery and signs without any letters. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ },
+ "p18_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, dark blue long underwear, red mittens, brown lace-up snow boots, sits on the racing sled and holds his open pale yellow bathrobe with both hands above him like a sail full of wind, freezing face. The small white rabbit with a black bow tie behind him. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p18_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p18_3": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. On the racing sled Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, the small white rabbit with a black bow tie and the round yellow fish in its wide round glass jar with a small red scarf tied around the neck of the jar all hold on tightly to his small white minibar (open front, no door, one shelf of tiny brown bottles) in the middle and glare straight at us, offended. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p18_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p18_4": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Inside a cozy bakery at night: the wooden sled stands in the middle of the shop, on it Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, and the small white rabbit with a black bow tie, and his small white minibar (open front, no door, one shelf of tiny brown bottles), all completely covered with white flour, blinking, a croissant on his helmet. Bread flies. Nobody is hurt. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p18_scene",
+   "G",
+   "R"
+  ]
+ },
+ "p18_2": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. The wooden sled has stopped softly at the top of the little side road at a bus stop with a small lamp; on it Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, both arms up, cheering, with the small white rabbit with a black bow tie, the round yellow fish in its wide round glass jar with a small red scarf tied around the neck of the jar and his small white minibar (open front, no door, one shelf of tiny brown bottles). Below them the village lights. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p18_scene",
+   "G",
+   "R"
+  ]
+ },
+ "home": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Inside a night bus, warm dim light: in one row of seats all asleep leaning on each other: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, the small white rabbit with a black bow tie, the round yellow fish in its wide round glass jar with a small red scarf tied around the neck of the jar on his lap, and his small white minibar (open front, no door, one shelf of tiny brown bottles) with a seat belt around it. Snow behind the window. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ },
+ "camp": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Night in a dark pine forest, a small glowing orange tent, the shadow of a huge round bear with round ears falls on the tent from behind; in front of the tent stand only his small white minibar (open front, no door, one shelf of tiny brown bottles) and the small white rabbit with a black bow tie, who looks at us with wide eyes. Funny, not scary. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "R"
+  ]
+ },
+ "thumb1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. YouTube thumbnail picture. Very large in the center and right: Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, hangs in front of a snowy cliff in bright daylight, screaming in panic with a wide open mouth and huge eyes, one arm stretched up holding a grey rope end, the other arm hugging his small white minibar (open front, no door, one shelf of tiny brown bottles). Deep blue valley far below. The left third and the top of the picture are plain icy wall and sky with empty space. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "G",
+   "R"
+  ]
+ }
+}
