@@ -1,0 +1,514 @@
+{
+ "id": "long004-gary-ski",
+ "title": "Trapped on a Frozen Mountain. Can You Save Gary? 18 Choices, 5 Lives",
+ "format": "16:9 long, 3D look",
+ "voice": "RVdyKCVrUbml5wWND689",
+ "voice_model": "eleven_v4, fast, excited, 1.12x",
+ "character": "Gary: about 50, tall and skinny, big brown moustache, grey temples. ONE outfit for the whole video: white ski helmet with black goggles pushed up, pale yellow bathrobe over dark blue long underwear (arms and legs covered), red mittens, brown lace-up snow boots with plain soles. Bare hands only in puzzle 9. Minibar: small, white, one shelf of tiny bottles, no door. Rabbit: white, black bow tie (gone from the morning picture of puzzle 11 through 17, back from 18). Fish: round, yellow, in a wide glass jar with a small red scarf around the neck of the jar. From puzzle 9 on, the bathrobe and boots are dry copies that look the same.",
+ "why_this_outfit": "Mittens, boots and a helmet avoid most of the finger, toe and hair mistakes of the first Gary video.",
+ "rules": "A picture for every wrong choice, painted from the question picture (same objects, place, light and weather). Nobody gets hurt. Every clue visible from the first second. All four choices are named in the first 5 seconds of a 10 second timer. A new picture every 3 seconds or faster.",
+ "thumbnail": "Text: WHICH ROPE? Gary big in front, hanging off a snowy cliff and hugging the minibar. Four thick colored ropes with numbers above him, in the badge colors (1 red, 2 yellow, 3 blue, 4 green), leaving the top of the frame.",
+ "pinned_comment": "Which one got you: the ice, the helicopter, or the thief? No spoilers for the others!",
+ "puzzles": [
+  {
+   "n": 1,
+   "act": "Top of the mountain",
+   "scene": "Gary hangs off a snowy cliff by one ragged rope end, minibar under one arm. Four crossing ropes run up to four things at the top",
+   "choices": [
+    "Red rope",
+    "Yellow rope",
+    "Blue rope",
+    "Green rope"
+   ],
+   "answer": 3,
+   "timer_seconds": 10,
+   "setup": "Gary's hanging off a cliff! And it's day one of his ski trip! Four ropes. Only one's tied to something solid!",
+   "timer": "Red! Yellow! Blue! Green! Follow each one all the way up. They cross! Take your time, Gary. Actually, don't!",
+   "reveal": "Red? That's tied to a snowman! Yellow? A goat's eating it! Green? It isn't tied to anything! Blue! Right around the big tree. Pull!",
+   "bridge": "Wrong rope? Lose a life. You've got five. Gary's on his ninth.",
+   "pictures": [
+    "Snowman tips over the edge and looks down at him",
+    "Goat chews the rope end and stares",
+    "Loose rope end drops on his helmet",
+    "Climbs up over the edge beside the tree"
+   ],
+   "clue": "The ropes cross twice, so each must be traced. Rope colors match the number badges: 1 red, 2 yellow, 3 blue, 4 green. The goat holds the yellow end in its mouth; it is not tied to the goat",
+   "fact": "Anchor to something solid",
+   "difficulty": "medium",
+   "estimated_seconds": 30.9
+  },
+  {
+   "n": 2,
+   "act": "Top of the mountain",
+   "scene": "Ski rental hut, four pairs of skis on the wall",
+   "choices": [
+    "Shiny silver pair",
+    "Flame pair",
+    "Old wooden pair",
+    "Neon pair"
+   ],
+   "answer": 2,
+   "timer_seconds": 10,
+   "setup": "He's up! His skis aren't. Four pairs left to rent. Which pair has nothing wrong with it?",
+   "timer": "Silver! Flames! Wooden! Neon! Look at both skis in every pair. And no, Gary, flames don't make them faster!",
+   "reveal": "Silver? One's shorter! He's going in circles! Wooden? One's got no binding! Neon? That one's cracked! The flames! Same length, both whole.",
+   "bridge": "The rabbit and the fish are coming too. Long story.",
+   "pictures": [
+    "Skis in a tight circle, dizzy",
+    "One wooden ski leaves without him",
+    "Neon ski folds in half under him",
+    "Slides off proudly on the flame pair, rabbit on his shoulders, fish jar under his arm"
+   ],
+   "clue": "Silver: one ski clearly shorter. Wooden: one has no binding. Neon: crack across one ski. Flames: a bit scratched, but identical, both bindings",
+   "fact": "Matching length and working bindings",
+   "difficulty": "medium",
+   "estimated_seconds": 29.3
+  },
+  {
+   "n": 3,
+   "act": "Top of the mountain",
+   "scene": "Trail junction with four wooden signs, symbols only",
+   "choices": [
+    "Green circle",
+    "Blue square",
+    "Black diamond",
+    "Two black diamonds"
+   ],
+   "answer": 1,
+   "timer_seconds": 10,
+   "setup": "Gary's skied for four minutes in his whole life. Which sign does he follow?",
+   "timer": "Green circle! Blue square! Black diamond! Or two black diamonds! Gary thinks two diamonds means the fancy hotel.",
+   "reveal": "Two diamonds? That's experts only! One diamond? Still a cliff with a name! Blue? That's the middle one! Green circle! In America, that's the easiest.",
+   "bridge": "And the green run is closed. Of course it is.",
+   "pictures": [
+    "Skis straight past a sliding rabbit, both screaming",
+    "Stands on a very steep slope, not moving",
+    "Hugs the sign pole and won't let go",
+    "Wobbles down the gentle run beside adult beginners in helmets"
+   ],
+   "clue": "Nothing in the picture gives it away: this one is knowledge",
+   "fact": "North American trail signs: green circle is easiest, blue square harder, black diamond hardest (NSAA; New Hampshire RSA 225-A:23)",
+   "difficulty": "easy",
+   "estimated_seconds": 28.7
+  },
+  {
+   "n": 4,
+   "act": "Top of the mountain",
+   "scene": "Four snowy slopes side by side, seen from the ridge",
+   "choices": [
+    "The smooth one",
+    "The one with a view",
+    "The long way round",
+    "The deep powder"
+   ],
+   "answer": 3,
+   "timer_seconds": 10,
+   "setup": "Four ways down. Three of them could turn into an avalanche. Which one's the safest?",
+   "timer": "Smooth! Great view! The long way round! Or deep, fresh powder! Gary says the long way's for cowards.",
+   "reveal": "Smooth? See the long cracks? The view? There's a giant lip of snow above it! Powder? That slope already slid once! The long way! Low, with nothing steep above it.",
+   "bridge": "Safe! So he cuts across the one next door. For the view.",
+   "pictures": [
+    "Crack shoots across the snow in front of his skis",
+    "Looks up as a huge lip of snow shadows him",
+    "Stands on a pile of old snow blocks",
+    "Slides down the low, wide slope, bored"
+   ],
+   "clue": "Slope 1: long thin cracks. Slope 2: overhanging lip above. Slope 4: broken blocks at the bottom from an old slide. Slope 3: clearly flatter, and nothing steep above it",
+   "fact": "Most slides start on slopes of 30 to 45 degrees; cracks, recent slides and overhanging snow are warning signs (avalanche.org, Avalanche Canada)",
+   "difficulty": "hard",
+   "estimated_seconds": 30.9
+  },
+  {
+   "n": 5,
+   "act": "Top of the mountain",
+   "scene": "A cloud of snow rolls down behind Gary on his skis, seen from below",
+   "choices": [
+    "Race it straight down",
+    "Hide behind the minibar",
+    "Curl up small",
+    "Get off to the side"
+   ],
+   "answer": 4,
+   "timer_seconds": 10,
+   "setup": "Avalanche! It's right behind him! What does Gary do?",
+   "timer": "Race it straight down! Hide behind the minibar! Curl up small! Or get off to the side! He's fast. Is he that fast?",
+   "reveal": "Race it? It's faster! Hide? It's a minibar, not a mountain! Curl up? Now he's a snowball! Off to the side! Get out of its path!",
+   "bridge": "It took his skis. It left the minibar. Even snow has limits.",
+   "pictures": [
+    "Gary's legs running on top of the snow cloud",
+    "Gary and minibar stand waist-deep in snow, both annoyed",
+    "Rolls past as a snowball with a helmet, waving",
+    "Shoots sideways out of the path as the snow passes"
+   ],
+   "clue": "The slide has clear edges, with calm trees to the side",
+   "fact": "Get off to the side, don't try to outrun it (Avalanche Canada, avalanche.org)",
+   "difficulty": "medium",
+   "estimated_seconds": 26.7
+  },
+  {
+   "n": 6,
+   "act": "The frozen lake",
+   "scene": "Frozen lake at dusk, four different paths of ice across it",
+   "choices": [
+    "Snowy white ice",
+    "Clear blue ice",
+    "Gray ice",
+    "Ice with ducks on it"
+   ],
+   "answer": 2,
+   "timer_seconds": 10,
+   "setup": "No skis, and the only way on is across the lake. Which ice is the strongest?",
+   "timer": "Snowy white! Clear blue! Gray! Or the one with ducks on it! The ducks look very relaxed. Gary trusts ducks.",
+   "reveal": "White? Full of air, about half as strong! Gray? That's rotting! Ducks? Ducks float, Gary! Clear blue! New, clear ice is the strongest kind.",
+   "bridge": "But no ice is ever totally safe. Crack. Gary, how heavy is that minibar?",
+   "pictures": [
+    "Ice sags under one boot, rabbit backs away",
+    "Boot sinks in gray slush",
+    "Ducks swim, Gary stands knee-deep among them",
+    "Tiptoes over clear blue ice, a small gray fish below looks up at him"
+   ],
+   "clue": "White: bubbles. Gray: wet and slushy. Ducks: open water at the edge. Blue: clear and solid",
+   "fact": "New clear ice is strongest, white ice about half as strong, gray ice unsafe, and no ice is 100% safe (Minnesota DNR, Maine IF&W)",
+   "difficulty": "hard",
+   "estimated_seconds": 29.9
+  },
+  {
+   "n": 7,
+   "act": "The frozen lake",
+   "scene": "Gary up to his chest in a hole in the ice, minibar floating beside him. His boot prints lead to the hole from one side",
+   "choices": [
+    "Back the way he came",
+    "Forward, the shore is closer",
+    "Climb on the minibar",
+    "Float and wait"
+   ],
+   "answer": 1,
+   "timer_seconds": 10,
+   "setup": "He's in! And it's freezing! Which way does Gary get out?",
+   "timer": "Back the way he came! Forward, the shore's closer! Up on the minibar! Or float and wait! Hurry, he's turning blue!",
+   "reveal": "Forward? Crack! Crack! Crack! The minibar? It rolls! Wait? In that water? Back the way he came! That ice already held him.",
+   "bridge": "Kick your legs, slide up on your belly.",
+   "pictures": [
+    "Breaks the ice in a long line like a small ship",
+    "Minibar spins like a log, Gary's boots in the air",
+    "Icicles on his moustache, fish looks worried",
+    "Slides out on his belly beside his own boot prints"
+   ],
+   "clue": "His boot prints in a thin dusting of snow show the way he came. The near shore is ahead, with thin gray ice. Rabbit and fish jar are not in the question picture",
+   "fact": "Turn toward the direction you came: that ice held you (Minnesota DNR, US Army Corps of Engineers)",
+   "difficulty": "hard",
+   "estimated_seconds": 25.3
+  },
+  {
+   "n": 8,
+   "act": "Speed round",
+   "scene": "Gary flat on the ice beside the hole",
+   "choices": [
+    "Stand up and run",
+    "Tiptoe",
+    "Roll",
+    "Jump"
+   ],
+   "answer": 3,
+   "timer_seconds": 6,
+   "setup": "Speed round! He's out! How does he leave the hole?",
+   "timer": "Run, tiptoe, roll, or jump?",
+   "reveal": "Run? Back in! Tiptoe? Still heavy! Jump? Gary, no! Roll! Stay flat, and spread your weight.",
+   "bridge": "A hut! With a stove, dry boots, and the exact same bathrobe!",
+   "pictures": [
+    "Back in the hole up to his chest, arms crossed, annoyed",
+    "One foot through the ice",
+    "Mid-jump, rabbit covers its eyes",
+    "Rolls away like a log, rabbit rolls too"
+   ],
+   "clue": "Cracks around the hole",
+   "fact": "Lie flat and roll away from the hole (Minnesota DNR)",
+   "difficulty": "medium",
+   "estimated_seconds": 20.2
+  },
+  {
+   "n": 9,
+   "act": "Speed round",
+   "scene": "Inside a small wooden fishing hut, stove glowing, Gary's bare white fingers",
+   "choices": [
+    "Rub them with snow",
+    "Hold them to the stove",
+    "Rub them really hard",
+    "Under his armpits"
+   ],
+   "answer": 4,
+   "timer_seconds": 6,
+   "setup": "His fingers are white and numb! What warms them up?",
+   "timer": "Snow, stove, rub them hard, or armpits?",
+   "reveal": "Snow? Makes it worse! The stove? He can't feel it burn! Rubbing? That hurts the skin! Armpits! Gentle body heat.",
+   "bridge": "Then get them checked. Next!",
+   "pictures": [
+    "Holds two handfuls of snow, sad face",
+    "Rabbit pulls him away from the stove by his belt",
+    "Rubs his hands, rabbit shakes its head",
+    "Arms crossed, hands in his armpits, smug"
+   ],
+   "clue": "Stove looks tempting on purpose",
+   "fact": "Warm (not hot) water is the first choice; without it, use body heat such as an armpit. Don't rub, don't use snow, don't use a stove: numb skin burns (CDC)",
+   "difficulty": "hard",
+   "estimated_seconds": 19.5
+  },
+  {
+   "n": 10,
+   "act": "Speed round",
+   "scene": "Same hut, empty cup, minibar covered in frost, snow outside the window",
+   "choices": [
+    "Eat snow",
+    "Melt snow",
+    "Suck an icicle",
+    "The fish's water"
+   ],
+   "answer": 2,
+   "timer_seconds": 6,
+   "setup": "He's thirsty, and the minibar's frozen solid! What now?",
+   "timer": "Eat snow, melt snow, icicle, or the fish's water?",
+   "reveal": "Eat it? Now he's colder! The icicle? That's snow with a point! The fish's water? Excuse me! Melt it first, on the stove!",
+   "bridge": "Goodnight, everyone! Nobody locked the door.",
+   "pictures": [
+    "Shivers with a snow beard",
+    "Holds a huge icicle like a popsicle, shivering",
+    "Fish glares at him from its jar, Gary holds a straw",
+    "Sips from a steaming cup by the stove"
+   ],
+   "clue": "A pot stands on the stove",
+   "fact": "Eating snow lowers body temperature: melt it first (National Weather Service)",
+   "difficulty": "medium",
+   "estimated_seconds": 21.4
+  },
+  {
+   "n": 11,
+   "act": "The lost hut",
+   "scene": "The hut in the evening (shown first), then the same hut next morning from the same angle",
+   "choices": [
+    "The kettle",
+    "Gary's mitten",
+    "The fish's scarf",
+    "The rabbit's bow tie"
+   ],
+   "answer": 4,
+   "timer_seconds": 10,
+   "setup": "Look around the hut. Remember it! Now it's morning, and somebody was here. What's missing?",
+   "timer": "The kettle! A mitten! The fish's scarf! Or the rabbit's bow tie! Three of them only moved!",
+   "reveal": "The kettle? Gary's wearing it! The mitten? The stove's got it! The scarf? Under the bed! The rabbit's bow tie! It's gone!",
+   "bridge": "The rabbit isn't angry. The rabbit's going to find him.",
+   "pictures": [
+    "Kettle on Gary's head as he sleeps",
+    "Mitten hanging on the stove pipe",
+    "Scarf sticks out from under the bed",
+    "Rabbit touches his bare neck, one eyebrow up"
+   ],
+   "clue": "Evening picture holds for 3 seconds, with all four objects easy to see. In the morning picture the other three are visible in new places, the rabbit's bare neck is visible, and one wet star print is on the floor by the door",
+   "fact": "Memory puzzle",
+   "difficulty": "hard",
+   "estimated_seconds": 28.5
+  },
+  {
+   "n": 12,
+   "act": "The lost hut",
+   "scene": "Fresh snow outside the hut, four sets of tracks leading away",
+   "choices": [
+    "Big paw prints",
+    "Plain boot prints",
+    "Star boot prints",
+    "Ski tracks"
+   ],
+   "answer": 3,
+   "timer_seconds": 10,
+   "setup": "Four sets of tracks! Nobody knows Gary's out here, so he has to find people. Which ones does he follow?",
+   "timer": "Big paws! Plain boots! Boots with a star! Or ski tracks! Look where they go, not where they start!",
+   "reveal": "Paws? Those aren't people! Plain boots? That's Gary, ten minutes ago! In a circle! Ski tracks? They just stop! The star boots! Straight to the road!",
+   "bridge": "Nice boots. Whoever you are.",
+   "pictures": [
+    "A wolf and Gary look at each other, both surprised",
+    "Follows his own prints around a tree, scratches his helmet",
+    "Ski tracks stop at an edge, Gary leans back",
+    "Walks along star prints toward a road sign"
+   ],
+   "clue": "Plain prints form a circle back to the hut and match Gary's soles. Ski tracks stop at an edge. Star prints pass a road sign far away",
+   "fact": "Observation",
+   "difficulty": "hard",
+   "estimated_seconds": 29.4
+  },
+  {
+   "n": 13,
+   "act": "The lost hut",
+   "scene": "Storm coming back, four places to hide",
+   "choices": [
+    "The drafty cave",
+    "The cozy cave",
+    "Under the big tree",
+    "Up on the ridge"
+   ],
+   "answer": 1,
+   "timer_seconds": 10,
+   "setup": "The storm's back! He won't reach the road tonight. Where does Gary hide?",
+   "timer": "The drafty cave! The cozy cave! Under the big tree! Or up on the ridge, where people can see him! It's getting dark!",
+   "reveal": "Cozy? Prints go in, none come out! The tree? There goes its snow! The ridge? Way too windy! The drafty one! That hole lets fresh air in.",
+   "bridge": "Four in a bed, and the minibar snores.",
+   "pictures": [
+    "Two sleepy eyes open behind Gary",
+    "Tree drops its snow, helmet and moustache stick out, annoyed",
+    "Leans into the wind at 45 degrees, bathrobe over his face",
+    "All squeezed in the snow cave, warm light"
+   ],
+   "clue": "Paw prints go into cave 2 and none come out. Tree 3 is bent under snow, with a fresh pile below one branch. Snow blows off ridge 4. Cave 1 has a small hole in the roof",
+   "fact": "Snow shelter out of the wind, with an air hole",
+   "difficulty": "medium",
+   "estimated_seconds": 27.2
+  },
+  {
+   "n": 14,
+   "act": "The way home",
+   "scene": "An old pickup truck buried in snow to the windows, keys inside",
+   "choices": [
+    "Turn up the heater",
+    "Clear the tailpipe",
+    "Shut every window",
+    "Clear the windshield"
+   ],
+   "answer": 2,
+   "timer_seconds": 10,
+   "setup": "Morning! The road! And a truck, with the keys in it! He just wants to get warm. What comes first?",
+   "timer": "Turn up the heater! Clear the tailpipe! Shut every window! Or clear the windshield! Gary can't feel his moustache.",
+   "reveal": "Heater? Not yet! Shut the windows? That's even worse! Windshield? He's not driving! The tailpipe! If snow blocks it, poison gas gets inside.",
+   "bridge": "Ten minutes an hour, window open a crack. Then it ran out of gas.",
+   "pictures": [
+    "Rabbit stops his hand on the heater button",
+    "Winds the window up, fish shakes its head",
+    "Wipes a tiny hole in the windshield snow, rabbit looks bored",
+    "Digs out the tailpipe with his mittens"
+   ],
+   "clue": "The back of the truck is buried and the tailpipe tip just shows",
+   "fact": "Clear the exhaust pipe before running the engine, open a window a little (National Weather Service, CDC)",
+   "difficulty": "hard",
+   "estimated_seconds": 30.9
+  },
+  {
+   "n": 15,
+   "act": "The way home",
+   "scene": "A huge moose stands on the road, ears back",
+   "choices": [
+    "Look big and yell",
+    "Play dead",
+    "Offer it a carrot",
+    "Get behind the truck"
+   ],
+   "answer": 4,
+   "timer_seconds": 10,
+   "setup": "Finally, somebody to talk to! It's a moose, and its ears are back. What now?",
+   "timer": "Look big and yell! Play dead! Offer it a carrot! Or get behind the truck! Gary once read half a page about bears.",
+   "reveal": "Yell? Now it's angry! Play dead? It's sniffing his moustache! A carrot? Now it wants the whole bag! Behind the truck! Something big and solid.",
+   "bridge": "The moose got bored and left. The rabbit was ready to fight.",
+   "pictures": [
+    "Arms wide in his bathrobe, moose snorts, moustache blown flat",
+    "Gary flat on his back, moose nose above his face",
+    "Moose with its head in the minibar",
+    "Gary, rabbit and jar peek from behind the truck"
+   ],
+   "clue": "Ears laid back, hair up on the neck",
+   "fact": "Give a moose space and get behind something solid like a tree or vehicle; never feed it (Alaska Department of Fish and Game)",
+   "difficulty": "easy",
+   "estimated_seconds": 29.3
+  },
+  {
+   "n": 16,
+   "act": "The way home",
+   "scene": "Helicopter over the road, Gary standing in the snow",
+   "choices": [
+    "Both arms up",
+    "One arm up, one down",
+    "Wave like crazy",
+    "Snow angel"
+   ],
+   "answer": 1,
+   "timer_seconds": 10,
+   "setup": "A helicopter! And they've spotted him! Which signal says, yes, I need help?",
+   "timer": "Both arms up! One up, one down! Wave like crazy! Or a really good snow angel! Only one of these is official!",
+   "reveal": "One up, one down? That means no thanks! Waving? Could be hello! Snow angel? Nine out of ten! Both arms up, like a Y! Yes, I need help!",
+   "bridge": "They're dropping him at the ski lodge. With the minibar.",
+   "pictures": [
+    "Helicopter turns around, Gary in shock",
+    "Pilot waves back happily",
+    "Pilot holds up a card with a 9",
+    "Stands still, arms in a Y, helicopter lands"
+   ],
+   "clue": "Knowledge puzzle: waving is the tempting wrong answer. It is not the agreed signal",
+   "fact": "Both arms up in a Y means yes, I need help; one arm up and one down means no help needed (Teton County Search and Rescue, Met Office)",
+   "difficulty": "hard",
+   "estimated_seconds": 28.5
+  },
+  {
+   "n": 17,
+   "act": "The way home",
+   "scene": "Cozy lodge lounge, an empty spot on the carpet. Four people sit by the fire with their feet up, soles toward us",
+   "choices": [
+    "The chef",
+    "The ski instructor",
+    "The waiter",
+    "The knitting lady"
+   ],
+   "answer": 3,
+   "timer_seconds": 10,
+   "setup": "The minibar's gone! And one of these four was in the hut that night. Who took it?",
+   "timer": "The chef! The ski instructor! The waiter! Or the lady who's knitting! Gary suspects the lady. She's too nice.",
+   "reveal": "The chef? Circles on his soles! The instructor? Stripes! The knitting lady? Hearts! The waiter! There's that star! And look under his scarf!",
+   "bridge": "He needed a bow tie for work. And a snack.",
+   "pictures": [
+    "Chef lifts a clog with circles on the sole, insulted",
+    "Ski instructor lifts a boot with stripes on the sole",
+    "Knitting lady shows a slipper with hearts, has knitted Gary a hat",
+    "Waiter's scarf falls: the rabbit's bow tie"
+   ],
+   "clue": "Four soles, four patterns: circles, stripes, star, hearts, all the same size and equally clear. Only the star matches puzzle 12. No print on the carpet. The waiter wears the scarf from the hut window in puzzle 11",
+   "fact": "Memory and observation",
+   "difficulty": "hard",
+   "estimated_seconds": 28.3
+  },
+  {
+   "n": 18,
+   "act": "The way home",
+   "scene": "Night, Gary and friends on a sled racing down to the village, brakes gone, sharp bend and a shop window ahead",
+   "choices": [
+    "Bathrobe parachute",
+    "The little side road",
+    "Throw out the minibar",
+    "Grab a lamppost"
+   ],
+   "answer": 2,
+   "timer_seconds": 10,
+   "setup": "Last ride! The sled to the village. And the brakes just fell off! Last choice. What stops it?",
+   "timer": "Bathrobe parachute! The little side road! Throw out the minibar! Or grab a lamppost! Don't you look at that minibar!",
+   "reveal": "Parachute? Brave! And chilly! The lamppost? Round, and round, and wow, a bakery! The minibar? Not this time! The side road! It goes uphill, and that's a brake.",
+   "bridge": "He did it! And he kept the minibar!",
+   "pictures": [
+    "Holds his bathrobe open like a sail, in his long underwear",
+    "Everybody holds on to the minibar and glares at the viewer",
+    "Sled inside a bakery, everyone covered in flour",
+    "Sled runs up the side road and stops softly at the bus stop"
+   ],
+   "clue": "The side road clearly climbs; the main road drops to a sharp bend and a bakery window",
+   "fact": "Skiers and sledders lose speed by turning uphill",
+   "difficulty": "medium",
+   "estimated_seconds": 29.9
+  }
+ ],
+ "lives_cards": [
+  5,
+  12,
+  16
+ ],
+ "lives_card_text": "How many lives left? (no full hearts shown)",
+ "outro": "So, how many lives have you got left? Tell me which one got you! Then watch that first night in the hut again, and look at the window. Gary's safe, he's warm, and he's booked something nice and calm. A camping trip. In bear country.",
+ "outro_pictures": [
+  "On the bus home: everyone asleep, rabbit wearing his bow tie again",
+  "A tent with a huge shadow behind it, minibar in front"
+ ],
+ "easter_egg": "In the evening picture of puzzle 11, the waiter is outside the hut window with his scarf. The outro tells everyone to look there.",
+ "reviewed": "insights/reviews/long004-gary-ski.md, all required changes applied 2026-12-29",
+ "estimated_length": "8:48"
+}
