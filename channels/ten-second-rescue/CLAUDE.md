@@ -63,3 +63,4 @@ No render before every picture has passed the PICTURE CHECK in `QA_LIST.md` with
 - The custom thumbnail upload works for Shorts on this channel (`short_thumbs.py`).
 - Scheduled 2026-12-30 through Windsor `publish_at` (seen in Studio): doors Dec 30 5 PM, kitchen Jan 1 4 PM, raft Jan 2 4 PM ET. Owner's time zone is Toronto (Eastern).
 - Cliffhanger Short (test, owner asked 2026-12-30): `render_cliff.py`, stops before the answer of choice 17. Don't give the answer in the description or comments. Compare how many viewers it sends to the full video with the three normal Shorts.
+- Cliffhanger is `gOGTx_b-1Z0`: all info set, scheduled Dec 30 7 AM ET (owner's choice).
