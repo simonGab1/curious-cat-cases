@@ -61,3 +61,5 @@ Go through `LAUNCH_CHECKLIST.md` for every video and raise anything missing your
 No render before every picture has passed the PICTURE CHECK in `QA_LIST.md` with the close-up sheets from `closeup.py`.
 - Gary Shorts on `177103` (private, uploaded 2026-12-30): doors `ZzV0jkrCyaU`, kitchen `ao_rkMSkor4`, raft `Qv7CBUmhZGQ`. Title, description, tags, English, AI "No", paid promotion "No", related video `WjAbWsdirs8` and 4 translations set in Studio. Text: `long003-gary-ship/shorts/upload.json`. Plan: Dec 30 5 PM, Jan 1 4 PM, Jan 2 4 PM ET; ski long video target Jan 3 10 AM ET.
 - The custom thumbnail upload works for Shorts on this channel (`short_thumbs.py`).
+- Scheduled 2026-12-30 through Windsor `publish_at` (seen in Studio): doors Dec 30 5 PM, kitchen Jan 1 4 PM, raft Jan 2 4 PM ET. Owner's time zone is Toronto (Eastern).
+- Cliffhanger Short (test, owner asked 2026-12-30): `render_cliff.py`, stops before the answer of choice 17. Don't give the answer in the description or comments. Compare how many viewers it sends to the full video with the three normal Shorts.
