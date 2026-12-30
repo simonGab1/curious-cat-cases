@@ -2,10 +2,10 @@
 - Free models (use_unlim, 0 credits): kling_image_4_0 (best mittens), seedream_v4_5 (best for edits), seedream_v5_lite. seedream_v5_pro is no longer free (2.5 credits). Max 8 at once; the queue is slow.
 - How: sandbox `python3 ~/ski/b.py "<name=job id>" name:s name:l name` writes ~/ski/r.json (s = seedream 4.5, l = lite, none = kling), then generate_image_batch with {"ref": "sandbox:~/ski/r.json#/requests"}. After changing pictures.py: run it, push, curl prompts.json into the sandbox. Save with `python get.py name=hf_..._<job id>`.
 - Never overwrite the hand fixes: p01_scene (grey rope erased), p01_3 and p01_4 (cropped), p08_scene (extra minibar erased).
-- Good: all question pictures (p11 is built from p11_empty + layers), p01_2-4, p02_1-4, p03_1-3, p04_1-4, p05_1-4, p06_1-4, p07_2-4, p08_2, p08_4, p09_1, p09_2, p13_2.
-- p01_1: make by hand from p01_scene (tip our own snowman over the edge, red rope around its belly). Do NOT paint a snowman: it came out like a film character.
+- Good: all question pictures (p11 is built from p11_empty + layers), p01_2-4, p02_1-4, p03_1-3, p04_1-4, p05_1-4, p06_2-4, p07_2-4, p08_2, p08_4, p09_1, p09_3, p10_1, p10_2, p13_2.
+- Submit next: p01_1:s (new prompt, our own snowman with a top hat; reject it if it looks like a film character), p03_4_fix:s (p03_4=40d673f8-44ea-4d35-ba39-c0fe864afa3a), p07_1:s, p08_3, p08_1_fix:s (p08_1=2ce02196-fa7b-4163-a3ab-e23c826c49eb, hand-fixed), p09_2 with kling (the old one has 3 fingers), p09_4:s
 - p08_scene in the sandbox is the hand-fixed picture (media id abf01c98-d480-4bc1-8bbe-8e244938882b).
-- In the queue 15:58 UTC: p08_3 a4ef166b, p07_1 4f10922e, p08_1 f97c4fc3, p09_3 95305ad3, p09_4 2b1e61b4, p10_2 8752a551, p03_4 and p10_1 (seedream 4.5, newest two)
+- In the queue 16:30 UTC: p06_1_fix d4856f2d-0678-4239-bac2-9b3888f29eba, p10_3 7d145775-8717-424b-8796-99cadb2a9009, p10_4 e2463f2c-a331-41c4-9270-42a446d9d6e6, p11_sleep 99c04719-53c0-41d0-8d7b-d092e257a9c8, p11_props 7ad60a91-f029-4917-9c96-585569ffac8b, p12_1 8657e5d3-aa42-424b-9b19-bd625cb26b27, p12_2 09f7a25d-55d3-47c1-a997-079f7080bc32, p12_4 fe394ec3-a9a0-4cab-a088-505e51d84ffb
 - seedream_v5_lite often blocks harmless pictures ("nsfw"): use it only for hut and cosy scenes, else kling or seedream 4.5.
-- Then: p10_3-4, p11_sleep p11_props p11_1-4, p12_1-4, p13_1 p13_3 p13_4, p14_1-4, p15_1-4, p16_1-4, p17_1-4, p18_1-4, home, camp, thumb1.
+- Then: p11_1-4, p12_3, p13_1 p13_3 p13_4, p14_1-4, p15_1-4, p16_1-4, p17_1-4, p18_1-4, home, camp, thumb1.
 - After that: close-up check (closeup.py), the four review agents (owner approved), then Emma's voice.

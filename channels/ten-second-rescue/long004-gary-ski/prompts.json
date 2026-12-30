@@ -6,6 +6,12 @@
    "R"
   ]
  },
+ "p01_1": {
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Close side view of the snowy top edge of the same cliff as in the reference image, bright morning. Exactly the same plain old-fashioned snowman as in the reference image: three perfectly round snow balls stacked on each other, two small coal dots as eyes, a mouth made of a row of small coal dots, carrot nose, three coal buttons, two thin twigs as arms, no eyebrows, no teeth, no hair, no legs, no feet. He wears an old black top hat. He tips forward stiffly over the edge like a falling tower, his hat slipping off. A thick red rope is tied around his lowest snow ball and goes tightly straight down over the edge out of the picture. No people, no goat. No text, no letters, no numbers, no logos.",
+  "refs": [
+   "p01_scene"
+  ]
+ },
  "p01_2": {
   "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Close view of the top of the cliff: the brown goat with short horns stands in the snow at the edge, happily chewing the frayed end of a thick yellow rope and staring straight at us with a bored face. The yellow rope hangs from its mouth down over the edge. No people in the picture. No text, no letters, no numbers, no logos.",
   "refs": [
