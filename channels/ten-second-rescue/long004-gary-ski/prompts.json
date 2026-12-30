@@ -212,7 +212,7 @@
   ]
  },
  "p06_4": {
-  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, stands up to his knees in open water among six brown ducks that swim happily around him, one duck sits on his helmet, he looks at us deadpan. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
+  "prompt": "Polished 3D animated family film look, wide 16:9, rich soft light, everything sharp. Same place, same light, same weather and same objects as the first reference image, a moment later. Gary, exactly the man of the reference sheet: tall skinny man about 50, big brown moustache, grey temples, white ski helmet with black ski goggles pushed up on it, pale yellow bathrobe tied over dark blue long underwear, red mittens, brown lace-up snow boots, stands up to his knees in open water among four brown ducks that swim happily around him, one duck sits on his helmet, he looks at us deadpan. Only one Gary. He has exactly two arms, two hands and two legs, each red mitten has one thumb. No text, no letters, no numbers, no logos.",
   "refs": [
    "p06_scene",
    "G",
@@ -709,6 +709,24 @@
   "refs": [
    "G",
    "R"
+  ]
+ },
+ "p03_fix": {
+  "prompt": "Edit the first reference image. Keep everything exactly the same: same place, same light, same person, same objects. Only this changes: remove all fire and flames around the boots completely. The skis are normal plain red skis with a painted orange flame pattern lying on the snow. No fire anywhere. No text.",
+  "refs": [
+   "p03_kling"
+  ]
+ },
+ "p07_fix": {
+  "prompt": "Edit the first reference image. Keep everything exactly the same: same place, same light, same person, same objects. Only this changes: the dark water in the hole is higher and reaches up to the middle of the man's chest; his belt, legs and boots are completely hidden under dark water and not visible at all. The loose block of ice in front of him is gone, his two red mittens rest on the solid ice edge of the hole in front of him. No text.",
+  "refs": [
+   "p07_scene"
+  ]
+ },
+ "p08_fix": {
+  "prompt": "Edit the first reference image. Keep everything exactly the same: same place, same light, same person, same objects. Only this changes: remove the small minibar that stands between the rabbit and the big minibar on the right; show only smooth blue ice there. Exactly one minibar stays, the big one on the right. No text.",
+  "refs": [
+   "p08_scene"
   ]
  }
 }
